@@ -2,7 +2,7 @@
 layout: post
 title: "What The Good Samaritan Really Teaches Us About Safety, Trust and Asking for Help"
 date: 2026-04-15 10:40:00 +0100
-last_modified_at: 2026-04-15 10:40:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/04/what-the-good-samaritan-really-teaches-us.html
 description: "A parent-focused look at how The Good Samaritan helps children think about safety, trust, asking for help, and recognising safe behaviour through actions not just words."
 tags:
@@ -15,6 +15,8 @@ tags:
   - asking for help
   - emotional regulation
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 The story of the Good Samaritan is often taught as a lesson about kindness.
 
@@ -133,7 +135,7 @@ In [Little Red Riding Hood](https://blog.learnwithoutlimitscic.org/2026/04/what-
 
 In [The Fox and the Crow](https://blog.learnwithoutlimitscic.org/2026/04/what-the-fox-and-the-crow-teaches-us.html), not all attention or praise is safe.
 
-In [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/what-the-emperors-new-clothes-teaches-us.html), people may stay silent even when something is wrong.
+In [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/), people may stay silent even when something is wrong.
 
 The Good Samaritan adds another important layer:
 
@@ -233,3 +235,13 @@ The Good Samaritan is not just a story about kindness.
 It is about recognising real help when it is offered, and understanding that safety is not defined by titles, uniforms, or expectations.
 
 It is defined by how someone responds when it matters.
+
+## Putting the lesson into practice
+
+Kindness alone does not establish that someone is safe. Teach children to seek help through accessible, agreed routes and not to put themselves in danger when helping others.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
