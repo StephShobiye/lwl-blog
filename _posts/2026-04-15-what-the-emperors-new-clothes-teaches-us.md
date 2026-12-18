@@ -322,7 +322,7 @@ If anything in this article feels relevant, support is available through:
 
 ## If you want to revisit the story together
 
-[A simple illustrated version is available here](https://www.amazon.co.uk/dp/072327276X)
+[The Emperor’s New Clothes (Read It Yourself with Ladybird)](https://www.penguin.co.uk/books/179513/the-emperors-new-clothes---read-it-yourself-with-ladybird/9780723272762)
 
 [Read The Emperor’s New Clothes as part of Hans Christian Andersen’s collection on Project Gutenberg](https://www.gutenberg.org/ebooks/1597)
 
