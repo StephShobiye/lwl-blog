@@ -118,7 +118,11 @@ Share relevant information and ask for a practical safety plan:
 
 Where transport is involved, ask whether the local authority’s transport team or operator needs to participate.
 
-Preserve relevant messages or screenshots. Don’t wait until your child stops attending before raising concerns.
+Preserve relevant non-sexual messages or screenshots where safe. Do not download, copy, screenshot or forward suspected indecent images of children. Report these concerns promptly to the appropriate authorities and seek police advice if material is already on a device. If a child is in immediate danger, call 999. Do not wait for a school meeting before reporting suspected abuse or significant harm.
+
+Our detailed guide to [requesting a practical school safety plan in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) includes an example plan, support for children who cannot recognise or communicate danger, specialist bullying and harassment resources, and advice on reporting online harm.
+
+Don’t wait until your child stops attending before raising concerns.
 
 ### When school costs are a barrier
 
