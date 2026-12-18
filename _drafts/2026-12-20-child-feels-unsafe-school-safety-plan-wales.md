@@ -519,12 +519,12 @@ Specialist support is available.
 | Organisation | Support available |
 |---|---|
 | [SurvivorsUK](https://www.survivorsuk.org/young-people/) | Specialist support for eligible boys and young people aged 13–18 who have experienced unwanted sexual behaviour. Its national helpline also supports concerned family members. Some therapeutic services have geographical restrictions. |
-| [New Pathways](https://www.newpathways.org.uk/) | Specialist sexual violence support in Wales, including support for boys and young men. |
+| [New Pathways](https://www.newpathways.org.uk/) | Specialist sexual violence support in Wales, including support for boys and young men. See also the [NHS Wales guide to sexual assault referral centres](https://pthb.nhs.wales/services/safeguarding-public-protection-vawdasv/safeguarding-public-protection/sexual-abuse-violence-sarcs/). |
 | [NHS Wales Sexual Assault Referral Centres (SARCs)](https://pthb.nhs.wales/services/safeguarding-public-protection-vawdasv/safeguarding-public-protection/sexual-abuse-violence-sarcs/) | Specialist healthcare and support following sexual assault. |
 | [Childline](https://www.childline.org.uk/) | Confidential support for children and young people under 19. |
-| [NSPCC Helpline](https://www.nspcc.org.uk/keeping-children-safe/reporting-abuse/nspcc-helpline/) | Advice for adults concerned about a child's welfare. |
+| [NSPCC Helpline](https://www.nspcc.org.uk/about-us/our-services/nspcc-helpline/) | Advice for adults concerned about a child's welfare, including Welsh-language assistance. |
 
-SurvivorsUK offers national helpline and UK-wide group support, subject to eligibility. Individual counselling is London-based and advocacy has London-related eligibility requirements. A partner referral route offers online counselling in England and Wales, subject to eligibility. Check the service's current requirements before applying.
+SurvivorsUK offers national helpline and UK-wide group support, subject to eligibility. Individual counselling is London-based and advocacy has London-related eligibility requirements. Check the service's current requirements before applying.
 
 Following a sexual assault, families can seek specialist healthcare without first having to make a police report. Safeguarding responsibilities relating to children still apply.
 
@@ -746,7 +746,7 @@ Different reporting services perform different functions. Reporting an incident 
 | [Report Harmful Content](https://reportharmfulcontent.com/) | An online safety reporting and advice service that may assist with eligible unresolved platform reports. It is not a police service. |
 | [CEOP Safety Centre](https://www.ceop.police.uk/Safety-Centre/) | Specialist Child Protection Advisors within the National Crime Agency assess reports of online sexual abuse and exploitation. |
 | [Internet Watch Foundation](https://www.iwf.org.uk/) | Specialist analysts assess reports of suspected online child sexual abuse material and work towards removal where appropriate. |
-| [Childline Report Remove](https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/) | Childline and the Internet Watch Foundation help eligible young people seek removal of sexual images of themselves. |
+| [Childline Report Remove](https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/) | Childline and the Internet Watch Foundation help eligible young people seek removal of sexual images of themselves, including AI-generated fakes. They cannot remove material from private devices or encrypted messaging networks. |
 | [Police UK](https://www.police.uk/) | Police receive reports of suspected criminal offences, including threats, assault, harassment and exploitation. |
 
 If a child is in immediate danger, call 999. For non-emergency police reporting, call 101 or use the appropriate police online reporting service.
@@ -998,7 +998,7 @@ A child may find it helpful to speak to someone who is not directly involved in 
 
 The [NSPCC](https://www.nspcc.org.uk/keeping-children-safe/) provides safeguarding information for families and professionals.
 
-Adults concerned about a child's welfare can also seek advice through the [NSPCC Helpline](https://www.nspcc.org.uk/keeping-children-safe/reporting-abuse/nspcc-helpline/).
+Adults concerned about a child's welfare can also seek advice through the [NSPCC Helpline](https://www.nspcc.org.uk/about-us/our-services/nspcc-helpline/).
 
 ### Understanding confidentiality
 
