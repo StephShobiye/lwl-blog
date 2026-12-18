@@ -392,7 +392,7 @@ If you are not sure where to start, you can also reach out in our community.
 ## If you want to revisit the story together
 
 If you would like to explore the story with your child, a familiar Ladybird edition is available here:  
-[Little Red Riding Hood (Ladybird edition) on Amazon](https://www.amazon.co.uk/Little-Red-Riding-Hood-Favourite/dp/1409306313/)
+[Little Red Riding Hood (Ladybird First Favourite Tales)](https://www.penguin.co.uk/books/178848/little-red-riding-hood-ladybird-first-favourite-tales/9781409306313)
 
 For families who cannot easily get to a library, a free version is available via Project Gutenberg:  
 [Free Little Red Riding Hood via Project Gutenberg](https://www.gutenberg.org/ebooks/31868)
