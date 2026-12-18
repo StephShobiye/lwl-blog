@@ -7,11 +7,14 @@ author: Learn Without Limits CIC
 categories: [ALN, Wales, IDP]
 tags: [IDP, ALP, communication, prevention, independence]
 date: 2026-11-20 22:25:46 +0000
-last_modified_at: 2026-11-20 22:25:46 +0000
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2026/11/20/idp-support-not-happening-wales/
 excerpt: "When IDP support is not working, start with early communication, clarify responsibilities and agree practical next steps before problems become a crisis."
 ---
 
+**Last reviewed and updated: 18 December 2026.**
+
+Rechecked NHS complaints, transport, social care and IDP review sources. Added the school-meeting checklist and refreshed clickable references while retaining the practical guidance.
 
 You worked with the school to put an Individual Development Plan in place. But something doesn’t seem to be working.
 
@@ -24,6 +27,8 @@ Perhaps equipment isn’t available, sessions have been missed or your child say
 This guide focuses on school and college situations in Wales. Its practical steps are suggestions, not hurdles you must complete before seeking further help.
 
 For an immediate safety or safeguarding concern, contact the setting’s safeguarding lead or the relevant emergency or safeguarding service. If education has stopped or is seriously disrupted, contact the setting’s leadership and the responsible local authority promptly.
+
+If a meeting is needed, our [attendance and ALN meeting checklist]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) helps you prepare the learner’s views, examples and agreed actions.
 
 ## 1. Aim for a shared solution
 
@@ -192,26 +197,26 @@ A useful conversation brings together the young person’s experience, the famil
 
 **Start early, stay curious and focus on whether support helps the young person access education and grow.**
 
-### About this guidance
+## Guidance disclaimer
 
 Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
 
-### References
+## References
 
-<span id="ref-1"></span>[1] Welsh Government, [*The Additional Learning Needs Code for Wales 2021*](https://www.gov.wales/additional-learning-needs-code), 2021, chs. 4, 12, 16, 21, 23, 25 and 32. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-1).
+<span id="ref-1"></span>[1] Welsh Government, [“The Additional Learning Needs Code for Wales 2021”](https://www.gov.wales/additional-learning-needs-code), chapters 4, 12, 16, 21, 23, 25 and 32. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
 
-<span id="ref-2"></span>[2] Welsh Government, [“Additional learning needs (ALN): decision-making and communication”](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html), updated Nov. 4, 2026, “Resolving disputes, reconsiderations and rights to appeal.” [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-2).
+<span id="ref-2"></span>[2] Welsh Government, [“Additional learning needs (ALN): decision-making and communication”](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html), updated Nov. 4, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
 
-<span id="ref-3"></span>[3] Welsh Government, [“Listening to people: NHS Wales complaints, incidents and redress process for organisations”](https://www.gov.wales/listening-people-nhs-wales-complaints-incidents-and-redress-process-organisations), updated Jun. 25, 2026. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-3).
+<span id="ref-3"></span>[3] Welsh Government, [“Listening to people: NHS Wales complaints, incidents and redress process for organisations”](https://www.gov.wales/listening-people-nhs-wales-complaints-incidents-and-redress-process-organisations), updated Jun. 25, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
 
-<span id="ref-4"></span>[4] Llais, [“Listening to People, the new NHS complaints system”](https://www.llaiswales.org/have-your-say/making-complaint/listening-to-people). [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-4).
+<span id="ref-4"></span>[4] Llais, [“Listening to People, the new NHS complaints system”](https://www.llaiswales.org/have-your-say/making-complaint/listening-to-people). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
 
-<span id="ref-5"></span>[5] Welsh Government, [“Toolkit for parents and carers of children with additional learning needs”](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html), “Designated education clinical lead officer.” [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-5).
+<span id="ref-5"></span>[5] Welsh Government, [“Toolkit for parents and carers of children with additional learning needs”](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html), updated Aug. 6, 2026, DECLO section. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-5).
 
-<span id="ref-6"></span>[6] Welsh Government, [*Learner Travel: Statutory Provision and Operational Guidance*](https://www.gov.wales/sites/default/files/publications/2018-03/learner-travel-statutory-provision-and-operational-guidance-june-2014.pdf), Jun. 2014, particularly paras. 1.65–1.68. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-6).
+<span id="ref-6"></span>[6] Welsh Government, [“Learner Travel: Statutory Provision and Operational Guidance”](https://www.gov.wales/sites/default/files/publications/2018-03/learner-travel-statutory-provision-and-operational-guidance-june-2014.pdf), Jun. 2014, particularly paras. 1.65–1.68. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
 
-<span id="ref-7"></span>[7] Welsh Government, [“Further education transport costs”](https://www.gov.wales/further-education-transport-costs). [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-7).
+<span id="ref-7"></span>[7] Welsh Government, [“Further education transport costs”](https://www.gov.wales/further-education-transport-costs). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
 
-<span id="ref-8"></span>[8] [*Social Services and Well-being (Wales) Act 2014*](https://www.legislation.gov.uk/anaw/2014/4/data.html), ss. 3, 19 and 21. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-8).
+<span id="ref-8"></span>[8] Senedd Cymru, [“Social Services and Well-being (Wales) Act 2014”](https://www.legislation.gov.uk/anaw/2014/4/data.html), sections 3, 19 and 21. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-8).
 
-<span id="ref-9"></span>[9] Education Tribunal for Wales, [*Appeal Guidance*, ETW02](https://educationtribunal.gov.wales/sites/educationtribunal/files/2021-08/ETW02-appeal-guidance.pdf), 2021, “Time-limits.” [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-9).
+<span id="ref-9"></span>[9] Education Tribunal for Wales, [“Appeal Guidance, ETW02”](https://educationtribunal.gov.wales/sites/educationtribunal/files/2021-08/ETW02-appeal-guidance.pdf), 2021, “Time-limits”. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-9).
