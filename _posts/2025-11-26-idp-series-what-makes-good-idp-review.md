@@ -2,16 +2,22 @@
 layout: post
 title: 'IDP Series: What Makes a Good IDP Review?'
 date: 2025-11-26 08:30:00 +0000
-last_modified_at: 2026-11-20 22:25:46 +0000
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2025/11/idp-series-what-makes-good-idp-review.html
 description: "Prepare for a constructive IDP review in Wales: learner participation, provision, NHS input, review requests, responsibilities and follow-up."
 ---
 
-**Updated 20 November 2026.** Removed the unsupported claim that a review under 20 minutes is automatically unlawful. Corrected NHS responsibilities and automatic LA-takeover statements, and clarified review requests, outcomes and follow-up.
+**Last reviewed and updated: 18 December 2026.**
+
+Rechecked review timescales and NHS responsibilities against the ALN Code, added current person-centred guidance and refreshed the preparation links.
 
 A useful IDP review asks whether the plan still describes the learner’s needs accurately and whether its provision is helping them learn and participate.
 
 It should bring together the learner’s experience, family observations and relevant professional information. The aim is a workable plan, with actions people understand.
+
+IDPs must be reviewed at least every 12 months. Earlier review can be appropriate when circumstances change. Current person-centred guidance also explains accessible participation and preparation. <span id="cite-3"></span>[[3]](#ref-3)
+
+For a short preparation checklist, see [our school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}).
 
 ## Before requesting a review
 
@@ -73,13 +79,14 @@ See [IDP in Wales explained]({% post_url 2026-03-21-idp-in-wales %}), [what belo
 
 Not every delivery problem needs a formal review. [Read our practical guide when IDP support is not happening]({% post_url 2026-11-20-idp-support-not-happening-wales %}) for early conversations, shared solutions and appropriate escalation.
 
-### About this guidance
+## Guidance disclaimer
 
 Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
 
-### References
+## References
 
-<span id="ref-1"></span>[1] Welsh Government, [“The Additional Learning Needs Code for Wales 2021”](https://www.gov.wales/additional-learning-needs-code), 2021. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-1).
+<span id="ref-1"></span>[1] Welsh Government, [“The Additional Learning Needs Code for Wales 2021”](https://www.gov.wales/additional-learning-needs-code), particularly chapters 21, 22, 25 and 26 and cited paragraphs. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
 
-<span id="ref-2"></span>[2] Welsh Government, [“Additional learning needs (ALN): decision-making and communication”](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html), updated Nov. 4, 2026. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-2).
+<span id="ref-2"></span>[2] Welsh Government, [“Additional learning needs (ALN): decision-making and communication”](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html), updated Nov. 4, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
 
+<span id="ref-3"></span>[3] Welsh Government, [“Understanding person-centred practice in the ALN system: a guide for practitioners”](https://www.gov.wales/understanding-person-centred-practice-pcp-additional-learning-needs-aln-system-guide-practitioners), Nov. 2, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
