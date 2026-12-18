@@ -811,19 +811,7 @@ Safer Internet Day provides an opportunity to revisit topics such as:
 
 ### Safer Internet Day 2027
 
-The next Safer Internet Day takes place on **Tuesday, 9 February 2027**, with the theme *Reflect on tech: exploring digital wellbeing and our relationship with technology*.
-
-The free educational packs cover ages 3–7, 7–11, 11–14 and 14–18, with Welsh-language materials available.
-
-Families can access:
-
-- [Free age-appropriate educational resources](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027/education-resources-2027).
-- [Advice for parents and carers](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027/top-tips-for-parents-and-carers).
-- [Family conversation starters](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027/conversation-starters-for-families).
-- [Additional ALN resources in English and Welsh](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027/send-and-aln-resources), designed to help adults adapt activities to learners' needs.
-- [Image sharing guidance](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027/image-sharing-guidance), including children's privacy and risks of AI manipulation.
-- [Official 2027 campaign hub](https://saferinternet.org.uk/safer-internet-day/safer-internet-day-2027).
-- [Welsh Government's Hwb Keeping Safe Online resources](https://hwb.gov.wales/keeping-safe-online/).
+For the 2027 campaign date, theme and current educational resources, visit the [official Safer Internet Day campaign hub](https://saferinternet.org.uk/safer-internet-day/). Look for age-appropriate educational packs, parent and carer advice, family conversation starters and accessible resources. Families in Wales can also explore [Hwb Keeping Safe Online](https://hwb.gov.wales/keeping-safe-online/) for online safety guidance and educational materials.
 
 Online safety education should not be limited to one day each year, but Safer Internet Day provides a useful annual reminder to review family arrangements, update our knowledge and start conversations with our children.
 
@@ -858,7 +846,7 @@ An informal safety plan should not replace statutory additional learning provisi
 
 Similarly, appropriate safeguarding action and reasonable adjustments for disabled learners should not be delayed simply because an ALN decision or IDP review is pending.
 
-A child does not necessarily need an IDP or a formal diagnosis to be protected by the disability provisions of the Equality Act 2010. Whether those provisions apply depends on the statutory definition of disability and the circumstances. In general, the definition concerns a physical or mental impairment with significant, lasting effects on everyday activities, subject to statutory exceptions. See the [UK Government guidance on the definition of disability](https://www.gov.uk/government/publications/equality-act-guidance/disability-equality-act-2010-guidance-on-matters-to-be-taken-into-account-in-determining-questions-relating-to-the-definition-of-disability-html).
+A child does not necessarily need an IDP or a formal diagnosis to be protected by the disability provisions of the Equality Act 2010. Whether those provisions apply depends on the statutory definition of disability and the circumstances. In general, the definition concerns a physical or mental impairment with a substantial and long-term adverse effect on the ability to carry out normal day-to-day activities, subject to statutory exceptions. See the [UK Government guidance on the definition of disability](https://www.gov.uk/government/publications/equality-act-guidance/disability-equality-act-2010-guidance-on-matters-to-be-taken-into-account-in-determining-questions-relating-to-the-definition-of-disability-html).
 
 The [Additional Learning Needs Code for Wales](https://www.gov.wales/additional-learning-needs-code) and the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) provide relevant statutory frameworks ([7](#ref-7), [8](#ref-8)).
 
