@@ -223,8 +223,8 @@ These approaches can reduce pressure and give children a clear, accessible way t
 
 For families who would like to explore this story together:
 
-- 📖 [The Good Samaritan (Usborne First Reading)](https://www.amazon.co.uk/s?k=good+samaritan+usborne+first+reading)
-- 📖 [The Good Samaritan (Project Gutenberg)](https://www.gutenberg.org/ebooks/search/?query=good+samaritan)
+- 📖 [The Good Samaritan (Usborne Little Board Books)](https://usborne.com/gb/the-good-samaritan-little-board-book-9781836041986)
+- 📖 [The Good Samaritan, Luke 10:25–37 (Bible Society)](https://www.biblesociety.org.uk/explore-the-bible/read/eng/RSV/Luke/10)
 
 As with the other stories in this series, families can request books through their local library service. Across Wales, all council-run library services are used to receiving requests from home educating families. For those living elsewhere, you can make the same request through your own local library service.
 
