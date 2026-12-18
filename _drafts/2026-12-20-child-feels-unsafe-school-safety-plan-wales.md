@@ -11,7 +11,7 @@ permalink: /2026/12/20/child-feels-unsafe-school-safety-plan-wales/
 published: false
 ---
 
-<!-- EDITORIAL HOLD: full source-based draft. Remaining external link audit, Welsh statutory guidance inspection and rendered accessibility checks required before release. -->
+<!-- EDITORIAL HOLD: full source-based draft. Keeping Learners Safe checked by LWL editor; ALN, equality and criminal law wording corroborated by official guidance. Remaining direct legislation link checks, external resource audit and rendered accessibility checks required before release. -->
 
 When a child tells you they do not feel safe at school, it can be difficult to know what to do next.
 
@@ -370,7 +370,7 @@ Welsh Government's [Rights, Respect, Equality guidance](https://www.gov.wales/ch
 
 Parents may also find the accompanying [guidance for parents and carers](https://www.gov.wales/rights-respect-equality-guidance-parents-and-carers-html) useful.
 
-Although bullying is commonly understood as behaviour that is repeated over time, a single serious incident of violence, discrimination or harassment should not be dismissed simply because it has only happened once.
+Bullying generally involves repeated behaviour. A one-off incident of prejudice, violence or harassment may not meet the usual definition of bullying, but it still requires an appropriate response and may warrant police involvement. A child should not have to experience a second incident before adults act.
 
 ### What can parents ask the school to do?
 
@@ -852,11 +852,13 @@ For a child who already has an IDP, parents may wish to consider whether:
 - Sensory, communication or emotional needs have been overlooked.
 - Relevant additional learning provision should be included in the IDP.
 
+An IDP must be reviewed at least annually. Families can request an earlier review where circumstances change. The responsible body must review it following a request from the child, parent or young person unless it considers a review unnecessary. See [Chapter 25 of the ALN Code](https://www.gov.wales/additional-learning-needs-code) and the [Welsh Government parent toolkit](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html).
+
 An informal safety plan should not replace statutory additional learning provision.
 
 Similarly, appropriate safeguarding action and reasonable adjustments for disabled learners should not be delayed simply because an ALN decision or IDP review is pending.
 
-A child does not necessarily need an IDP or a formal diagnosis to be protected by the disability provisions of the Equality Act 2010. Whether those provisions apply depends on the statutory definition of disability and the circumstances.
+A child does not necessarily need an IDP or a formal diagnosis to be protected by the disability provisions of the Equality Act 2010. Whether those provisions apply depends on the statutory definition of disability and the circumstances. In general, the definition concerns a physical or mental impairment with significant, lasting effects on everyday activities, subject to statutory exceptions. See the [UK Government guidance on the definition of disability](https://www.gov.uk/government/publications/equality-act-guidance/disability-equality-act-2010-guidance-on-matters-to-be-taken-into-account-in-determining-questions-relating-to-the-definition-of-disability-html).
 
 The [Additional Learning Needs Code for Wales](https://www.gov.wales/additional-learning-needs-code) and the [Equality Act 2010](https://www.legislation.gov.uk/ukpga/2010/15/contents) provide relevant statutory frameworks ([7](#ref-7), [8](#ref-8)).
 
