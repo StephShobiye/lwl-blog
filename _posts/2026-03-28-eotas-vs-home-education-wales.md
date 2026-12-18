@@ -2,274 +2,109 @@
 layout: post
 title: "EOTAS vs Home Education in Wales (2026 Update)"
 date: 2026-03-28 13:00:00 +0000
-last_modified_at: 2026-03-28 13:00:00 +0000
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2026/03/eotas-vs-home-education-wales.html
 ---
 
-*Last updated: 28 March 2026 following Welsh Government guidance update*
+**Last reviewed and updated: 18 December 2026.**
 
-This article explains the current position in Wales only. The SEND system in England operates under a different legal framework.
+Updated for the 1 December 2026 EOTAS guidance, clarified ALN responsibilities within home education, and refreshed post-16 planning and Careers Wales information.
 
-If your child is struggling in school, you may hear terms like “EOTAS” and “home education” used in similar ways. In practice, they mean very different things.
+EOTAS and elective home education can both involve learning away from school. They are different arrangements with different responsibilities.
 
-In March 2026, Welsh Government published updated guidance on Additional Learning Needs (ALN), including specific guidance on:
-
-- Education Otherwise Than At School (EOTAS)  
-- Elective Home Education (EHE)  
-
-This guidance does not change the law, but it makes the distinction between these two pathways clearer.
-
-Understanding that difference is important, because it affects:
-
-- who is responsible for education  
-- who arranges provision  
-- who funds provision  
-- whether an IDP should be in place  
-- what support may be available  
-
----
+**Ask who is arranging education, under which duty or agreement, who funds it and who maintains any IDP. Learning at home does not answer those questions by itself.**
 
 ## What is EOTAS?
 
-EOTAS stands for:
+Education otherwise than at school (EOTAS) is education provided or commissioned by a local authority for learners unable to attend school. It can involve a PRU, tuition or another suitable arrangement, depending on circumstances.
 
-> **Education Otherwise Than At School**
+Welsh Government’s ALN/EOTAS guidance was updated on **1 December 2026**. It distinguishes formal local authority EOTAS from external provision arranged by a school. <span id="cite-1"></span>[[1]](#ref-1)
 
-It is used where a child or young person cannot attend school and education needs to be arranged outside of a school setting.
+Under section 19A of the Education Act 1996, Welsh authorities must arrange suitable education for compulsory-school-age children in their area who may otherwise miss it through illness, exclusion or another reason. Suitability includes age, ability, aptitude and ALN. <span id="cite-2"></span>[[2]](#ref-2)
 
----
+A child does not need an IDP merely to receive EOTAS. ALN and the need for an IDP must be considered separately where relevant. [[1]](#ref-1)
 
-### Key legal position
+## What is elective home education?
 
-Under EOTAS:
+Elective home education (EHE) is where parents choose to take responsibility for education rather than sending their compulsory-school-age child to school. Section 7 of the Education Act 1996 requires suitable, efficient full-time education, at school or otherwise. <span id="cite-3"></span>[[3]](#ref-3)
 
-- the local authority remains responsible for securing suitable education  
-- provision is arranged by the local authority  
-- this may include tuition or a bespoke package  
+Parents generally assume the costs of their chosen home education, including examinations. But this is not a blanket exemption from the local authority’s ALN duties.
 
-EOTAS is a structured arrangement, not simply being out of school.
+Welsh guidance says that where a home-educated child has ALN, the authority must prepare and maintain the required IDP and secure its ALP. It should consider what parents can deliver and what additional arrangements are necessary. <span id="cite-4"></span>[[4]](#ref-4)
 
----
+## Compare the responsibilities
 
-### What the 2026 guidance clarifies
+| Question | EOTAS | Elective home education |
+|---|---|---|
+| Who arranges the main education? | Local authority provides or commissions it | Parents arrange their chosen education |
+| Who funds it? | Publicly arranged provision | Parents generally fund EHE, with separate ALN duties where applicable |
+| Does every learner need an IDP? | No, the ALN test matters | No, the ALN test matters |
+| What if there is an IDP? | Establish who maintains it and secures ALP | Establish council responsibility and how ALP is secured |
+| Is learning at home enough to identify the route? | No | No |
 
-The updated guidance makes clear that:
+Do not assume a parent who supervises a child at home has agreed to take over responsibility for education.
 
-- EOTAS is not the default response to difficulties in school  
-- it should be considered where education in a school setting is not appropriate  
-- provision must be suitable to the learner’s needs  
+## What happens to an existing IDP?
 
----
+A change of setting can require review. It is not, by itself, a reason to remove statutory protection.
 
-## What is Elective Home Education (EHE)?
+For home education, Welsh guidance addresses transfer of school-maintained plans to the responsible authority, continuity and the statutory procedure for any later decision to cease a plan. [[4]](#ref-4)
 
-Elective Home Education is where:
+For EOTAS, responsibility can depend on whether the learner remains registered at school or enrolled at college and whether the council maintains or takes over the plan. [[1]](#ref-1)
 
-> **parents choose to take responsibility for their child’s education**
+Ask for the responsible body and arrangements in writing. See [IDP support not happening]({% post_url 2026-11-20-idp-support-not-happening-wales %}) if provision is missing.
 
----
+## If school is not working, must we home educate?
 
-### Key legal position
+No. Start by asking what barriers need addressing and what suitable education can be arranged. Home education should be an informed choice, not a way for the system to transfer unresolved problems to the family.
 
-Under EHE:
+Welsh statutory EHE guidance says schools must not encourage deregistration to avoid exclusion, prosecution or poor performance figures. <span id="cite-5"></span>[[5]](#ref-5)
 
-- the parent is responsible for education  
-- the local authority does not arrange provision  
-- the local authority does not fund education  
+Our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) helps organise that discussion. Our [deregistration guide]({% post_url 2025-11-09-how-to-deregister-from-welsh-school %}) explains checks before withdrawal.
 
----
+## Plan before the end of compulsory school age
 
-### What the 2026 guidance clarifies
+Do not wait until the final weeks of Year 11 to discuss the next setting, qualifications, transport and support. This is practical advice, not a deadline after which an IDP becomes impossible.
 
-The guidance reinforces that:
+An existing IDP and good records may help continuity. Their absence does not mean a young person cannot later be identified as having ALN. Young people have their own consent and participation rights under the ALN framework. <span id="cite-6"></span>[[6]](#ref-6)
 
-- home education is a parental choice  
-- local authorities may make contact, but responsibility remains with the parent  
-- home education itself is not additional learning provision  
+The December EOTAS guidance distinguishes the discretionary power for learners over compulsory school age but under 18 from the position for adults. Continued IDP eligibility does not create a general EOTAS entitlement through age 25. Ask about the actual post-16 education or training route and its applicable duties. [[1]](#ref-1)
 
----
+## Contact Careers Wales early
 
-## The most important difference
+LWL suggests beginning option discussions around Year 10, or earlier where useful. This is not a statutory age threshold.
 
-| EOTAS | Home Education |
-|------|---------------|
-| Local authority responsible | Parent responsible |
-| LA arranges provision | Parent arranges provision |
-| LA funds provision | Parent funds provision |
+Careers Wales has a dedicated home-education team offering impartial advice on options, courses and transitions. Contact the team directly through its [home-educated child page](https://careerswales.gov.wales/parents/your-home-educated-child), including the published EHE email contact.
 
----
+Do not assume you must wait for the service to find your family. Nor should lack of a school place prevent you asking what advice is available. <span id="cite-7"></span>[[7]](#ref-7)
 
-## What about IDPs?
+## Questions to put in writing
 
-### Under EOTAS
+- What education is available now?
+- Who is responsible for arranging and funding it?
+- Is this school-arranged provision, local authority EOTAS or parental EHE?
+- Who maintains the IDP and secures ALP?
+- What happens while decisions are pending?
+- When will the arrangement be reviewed?
 
-Where a child has ALN:
+Our [EOTAS explanation]({% post_url 2026-02-22-eotas-explained %}) provides further background. The [LWL parent community](https://www.facebook.com/groups/learnwithoutlimitscic) can share experience, while qualified advice can help with disputed duties and deadlines.
 
-- an Individual Development Plan (IDP) should normally be in place  
-- the local authority remains responsible for securing the provision set out in the IDP  
+## Guidance disclaimer
 
-### Under Home Education
-
-Where a child has ALN:
-
-- the local authority still has duties to decide whether ALN is present and whether an IDP is required  
-- however, the parent remains responsible for providing education  
-
-### What this means in practice
-
-- An IDP should not automatically cease simply because a child is home educated  
-- However, the way provision is delivered may differ depending on circumstances  
-
----
-
-## 🔴 CRITICAL PRACTICAL POINT — POST-16 SUPPORT
-
-This is an area where many families experience difficulty in practice.
-
-### What the law says (Wales)
-
-In Wales:
-
-- **Compulsory school age ends on the last Friday in June of Year 11**  
-- After this, learners move into post-16 education (sixth form, FE college, or training)  
-
-This differs from England, which can lead to confusion when parents rely on UK-wide advice.
-
-### What we see in practice
-
-Based on experience supporting families:
-
-> It is often significantly easier to secure appropriate post-16 support where an IDP is already in place before the end of Year 11.
-
-Where no IDP is in place:
-
-- assessments may need to begin at a later stage  
-- support may not be in place at the start of college  
-- transition planning can be more difficult  
-
-### Our recommendation
-
-If your child is electively home educated and may need support at 16+:
-
-> **It is advisable to work towards having an IDP in place before the end of Year 11**
-
-This supports:
-
-- clearer identification of needs  
-- more effective transition planning  
-- reduced risk of gaps in provision  
-
----
-
-## 🔴 CAREERS WALES — START EARLY (YEAR 10)
-
-Engaging early with Careers Wales can be an important part of planning for post-16 education.
-
-### Why this can help
-
-Careers Wales advisers:
-
-- have knowledge of local education and training pathways  
-- may have access to information not always published in college prospectuses  
-- can support planning discussions around post-16 options  
-
-Many parents in our community have found this support helpful.
-
-### When to start
-
-It is advisable to begin engagement around:
-
-> **age 14 (Year 10)**
-
-This allows time to explore options and plan appropriately.
-
-### Important note for EHE families
-
-Due to service structure and data protection requirements:
-
-> Careers Wales will not usually initiate contact with electively home-educated families.
-
-This means the parent will normally need to make the first contact.
-
-### How to contact Careers Wales
-
-You can find your local Careers Wales contact here:
-
-👉 [Contact Careers Wales](https://careerswales.gov.wales/contact-us)
-
----
-
-## Common misunderstandings
-
-### “EOTAS and home education are basically the same”
-
-❌ Not correct  
-
-### “If I home educate, the local authority must provide support”
-
-❌ Not necessarily  
-
-### “If my child cannot attend school, I must home educate”
-
-❌ Not necessarily  
-
-### “If I home educate, my child loses their IDP”
-
-❌ Not automatically  
-
----
-
-## When does this matter most?
-
-- school placement breakdown  
-- pressure to deregister  
-- planning for post-16 education  
-
----
-
-## What parents can do
-
-- ask who is responsible for education  
-- clarify who will arrange provision  
-- confirm funding arrangements  
-- check whether an IDP is in place or needed  
-- seek advice early  
-
----
-
-## You do not have to navigate this alone
-
-Understanding these decisions can feel overwhelming, especially if they are being made under pressure.
-
-You are welcome to join our parent community here:  
-👉 [Join our parent community](https://www.facebook.com/groups/learnwithoutlimitscic)
-
-We also offer:
-
-- Monthly online peer support sessions for parents across Wales  
-- Relaxed, face-to-face parent brunch sessions in Swansea  
-
-👉 [View upcoming events](https://learnwithoutlimitscic.org/events.en.html)
-
-You do not have to work through this process on your own.
-
----
-
-## Suggested further reading
-
-- [EOTAS explained in Wales – what it is, what it isn’t, and what to ask for](https://blog.learnwithoutlimitscic.org/2026/02/22/eotas-explained/)  
-- [EOTAS in Wales – What it is, what it isn’t, and what to ask for (Part 1)]({% post_url 2025-12-08-eotas-in-wales-part-1 %})<br>
-- [Specialist interventions under EOTAS in Wales](https://blog.learnwithoutlimitscic.org/2025/12/specialist-interventions-under-eotas-in.html)  
-- [Can an IDP Be Removed If You Home Educate in Wales?](/2026/03/idp-home-education-wales.html)  
-- [How to Challenge an ALN Decision in Wales (2026 Update)](/2026/03/challenge-aln-decision-wales.html)  
-- [What Schools Must Do When They Suspect ALN in Wales (2026 Update)](/2026/03/what-schools-must-do-aln-wales.html)  
-
----
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
 
 ## References
 
-[1] Welsh Government, Additional learning needs: guidance for schools and local authorities, 2026  
-[2] Welsh Government, Education otherwise than at school (EOTAS) guidance, 2026  
-[3] Welsh Government, Elective home education guidance, 2026  
-[4] Welsh Government, Additional Learning Needs Code for Wales 2021  
-[5] Additional Learning Needs and Education Tribunal (Wales) Act 2018  
+<span id="ref-1"></span>[1] Welsh Government, [“Additional learning needs (ALN) and education otherwise than at school (EOTAS)”](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), updated Dec. 1, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
+
+<span id="ref-2"></span>[2] UK Parliament, [“Education Act 1996, section 19A”](https://www.legislation.gov.uk/ukpga/1996/56/section/19A), as amended. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
+
+<span id="ref-3"></span>[3] UK Parliament, [“Education Act 1996, section 7”](https://www.legislation.gov.uk/ukpga/1996/56/section/7), as amended. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
+
+<span id="ref-4"></span>[4] Welsh Government, [“Additional learning needs (ALN) and elective home education”](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), Mar. 27, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
+
+<span id="ref-5"></span>[5] Welsh Government, [“Elective home education guidance”](https://www.gov.wales/elective-home-education-guidance-html), Mar. 11, 2025. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-5).
+
+<span id="ref-6"></span>[6] Welsh Government, [“The Additional Learning Needs Code for Wales 2021”](https://www.gov.wales/additional-learning-needs-code), chapters 4 and 27. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
+
+<span id="ref-7"></span>[7] Careers Wales, [“Your home-educated child”](https://careerswales.gov.wales/parents/your-home-educated-child). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
