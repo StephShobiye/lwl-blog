@@ -621,3 +621,13 @@ pre {
     line-height: 1.8;
   }
 }
+
+/* Explicit accessible sans-serif typography for blog articles. */
+main .content.wide,
+article,
+.post-content,
+.post-body,
+.post-excerpt {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+}
