@@ -72,6 +72,8 @@ A sibling is not responsible for confronting people who bully another child. Bul
 
 Ask about school, online activity and the journey. Listen, keep relevant evidence and contact the school about safety measures. Adults should take responsibility for responding. Welsh Government provides [guidance for parents and carers on bullying](https://www.gov.wales/rights-respect-equality-guidance-parents-and-carers-html). <span id="cite-6"></span>[[6]](#ref-6)
 
+If a child tells you they feel unsafe, see [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) for practical steps, including named adults, accessible reporting and review of safety arrangements.
+
 ## Find current support
 
 Start with the council’s young carers or social services team. Services differ by area, age and assessed needs.
