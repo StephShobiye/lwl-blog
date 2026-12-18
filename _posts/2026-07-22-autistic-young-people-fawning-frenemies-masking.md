@@ -2,7 +2,7 @@
 layout: post
 title: "Autistic Young People, Masking and People-Pleasing: When Being Nice Stops Being Safe"
 date: 2026-07-21 19:00:00 +0100
-last_modified_at: 2026-07-21 19:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/07/autistic-young-people-fawning-frenemies-masking.html
 categories:
   - ALN
@@ -13,6 +13,8 @@ categories:
   - Parent Guides
 excerpt: "Some autistic and ALN young people survive difficult social situations by masking, code-switching or pleasing others. This parent guide explains fight, flight, freeze and fawn, and how families can teach practical safety skills when being nice stops being safe."
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Part of the Learn Without Limits CIC knowledge base for ALN families in Wales.
 
@@ -44,7 +46,7 @@ For autistic young people, that hidden social layer can be hard to decode.
 
 This article explains how fight, flight, freeze and fawn responses can overlap with masking, code-switching and people-pleasing, and why families need to teach young people the difference between being kind and being unsafe.
 
-This is general information, not clinical, legal or safeguarding advice. If a child or young person is at immediate risk, follow your local safeguarding procedures or contact emergency services.
+This is general information, not clinical, legal or safeguarding advice. If a child or young person is in immediate danger, call 999. Report suspected abuse or exploitation promptly through appropriate safeguarding channels.
 
 ---
 
@@ -80,7 +82,7 @@ For many autistic and ALN young people:
 - freeze may look like going silent, blank, compliant or unable to answer
 - fawn may look like pleasing, apologising, laughing along, agreeing or keeping the peace
 
-Fawning can overlap with masking and code-switching.
+Fawning can overlap with masking and code-switching. These descriptions are not diagnostic categories, and the behaviours listed can have other explanations.
 
 That does not mean masking or code-switching are always wrong.
 
@@ -130,7 +132,7 @@ Some freeze.
 
 Some fawn.
 
-Different services and writers use slightly different language. NHS Inform describes fight, flight and freeze as common responses to trauma [1]. The Children’s Society discusses fight, flight, freeze and fawn as survival responses in young people [2]. Rape Crisis England and Wales uses the language of fight, flight, freeze, flop and friend, where “friend” describes trying to appease or keep someone on side during fear [3].
+Different services and writers use slightly different language. NHS Inform describes fight, flight and freeze as common responses to trauma [[1]](#ref-1). The Children’s Society discusses fight, flight, freeze and fawn as survival responses in young people [[2]](#ref-2). Rape Crisis England and Wales uses the language of fight, flight, freeze, flop and friend, where “friend” describes trying to appease or keep someone on side during fear [[3]](#ref-3).
 
 The names matter less than the pattern.
 
@@ -258,7 +260,7 @@ Learn Without Limits has already written about why many disabled children mask a
 
 Masking can mean hiding distress, copying peers, suppressing natural reactions, forcing eye contact, hiding stims, pretending to understand, or appearing fine when the child is overwhelmed.
 
-The National Autistic Society describes masking, or camouflaging, as hiding or disguising parts of yourself to fit in with people around you [4].
+The National Autistic Society describes masking, or camouflaging, as hiding or disguising parts of yourself to fit in with people around you [[4]](#ref-4).
 
 Code-switching is different, though it can overlap.
 
@@ -403,9 +405,9 @@ If a relationship repeatedly leaves the young person smaller, frightened, depend
 
 Welsh Government’s May 2026 anti-bullying guidance is useful here because it names several patterns parents often describe.
 
-It describes relational aggression as bullying behaviour that tries to harm a child or young person’s relationship or social status, including drawing friends away, exploiting a person’s ALN or illness, isolating or humiliating someone, and deliberately getting someone into trouble [5].
+It describes relational aggression as bullying behaviour that tries to harm a child or young person’s relationship or social status, including drawing friends away, exploiting a person’s ALN or illness, isolating or humiliating someone, and deliberately getting someone into trouble [[5]](#ref-5).
 
-The same guidance says disabled learners and learners with ALN may be more vulnerable to bullying behaviour for reasons including negative attitudes, lack of understanding, difficulty recognising bullying, inaccessible procedures, communication barriers, isolation and difficulty predicting other people’s behaviour [5].
+The same guidance says disabled learners and learners with ALN may be more vulnerable to bullying behaviour for reasons including negative attitudes, lack of understanding, difficulty recognising bullying, inaccessible procedures, communication barriers, isolation and difficulty predicting other people’s behaviour [[5]](#ref-5).
 
 It also specifically names:
 
@@ -413,11 +415,11 @@ It also specifically names:
 - exploitative bullying
 - manipulative bullying
 
-Conditional friendship is where a group allows a child or young person to believe they are accepted, but uses them or places conditions on their belonging [5].
+Conditional friendship is where a group allows a child or young person to believe they are accepted, but uses them or places conditions on their belonging [[5]](#ref-5).
 
-Exploitative bullying may deliberately target something the child cannot tolerate, such as sensory sensitivities [5].
+Exploitative bullying may deliberately target something the child cannot tolerate, such as sensory sensitivities [[5]](#ref-5).
 
-Manipulative bullying may involve a child or young person believing another person or group likes them and that they are friends, while they are being manipulated into a high-risk or controlling relationship [5].
+Manipulative bullying may involve a child or young person believing another person or group likes them and that they are friends, while they are being manipulated into a high-risk or controlling relationship [[5]](#ref-5).
 
 That is the frenemy problem in official language.
 
@@ -512,7 +514,7 @@ Cruelty often hides behind words like:
 - free speech
 - “that’s just how we are”
 
-Welsh Government guidance says children and young people may claim something was a joke or banter, but if one learner uses banter to humiliate or threaten another learner who is powerless to stop it and made fearful, the line between banter and bullying is likely to have been crossed [5].
+Welsh Government guidance says children and young people may claim something was a joke or banter, but if one learner uses banter to humiliate or threaten another learner who is powerless to stop it and made fearful, the line between banter and bullying is likely to have been crossed [[5]](#ref-5).
 
 A useful rule is:
 
@@ -553,7 +555,7 @@ Online frenemies may:
 - become angry when boundaries are set
 - pressure the young person to send screenshots, pictures, passwords or private information
 
-Hwb’s Keeping safe online area includes advice and resources on online bullying, online grooming, online hate, online radicalisation, online sexual harassment, sextortion, sharing nudes and semi-nudes, gaming, social media, data, privacy and consent [6].
+Hwb’s Keeping safe online area includes advice and resources on online bullying, online grooming, online hate, online radicalisation, online sexual harassment, sextortion, sharing nudes and semi-nudes, gaming, social media, data, privacy and consent [[6]](#ref-6).
 
 For autistic and ALN young people, online safety needs to include more than passwords and privacy settings.
 
@@ -813,9 +815,9 @@ Helpful approaches include:
 - recording parent concerns, not dismissing them
 - reviewing whether the young person needs ALN support or changes to ALP
 
-Welsh Government guidance says settings should put ongoing well-being support in place when prejudice-based bullying or harassment is reported, and that a trauma-informed approach is essential [5].
+Welsh Government guidance says settings should put ongoing well-being support in place when prejudice-based bullying or harassment is reported, and that a trauma-informed approach is essential [[5]](#ref-5).
 
-It also says schools should not expect children and young people to automatically re-report if bullying or harassment continues [5].
+It also says schools should not expect children and young people to automatically re-report if bullying or harassment continues [[5]](#ref-5).
 
 For ALN learners, this may mean making support more explicit.
 
@@ -886,7 +888,9 @@ Seek extra help if:
 
 Parents can contact the school, college, GP, school nurse, local authority safeguarding routes, police, Childline, Meic, or relevant specialist services depending on the situation.
 
-If there is immediate danger, use emergency services.
+If there is immediate danger, call 999. For suspected abuse or exploitation, seek safeguarding advice promptly, even if the young person has not disclosed harm. For adults at risk, contact the relevant local authority adult safeguarding service or police.
+
+Our [practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains reporting routes, protective arrangements and support for children who cannot recognise or communicate danger. Do not download, screenshot, copy or forward suspected indecent images of children; report concerns and seek police advice if material is already on a device.
 
 ---
 
@@ -962,24 +966,28 @@ For public reporting on Fiona’s case, see the BBC News report: [https://www.bb
 
 ---
 
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional, clinical or safeguarding advice for individual circumstances. External resources and service eligibility may change; check directly with the relevant organisation.
+
 ## References
 
-[1] NHS Inform, “Common reactions to a traumatic event,” NHS Inform. Available: [https://www.nhsinform.scot/healthy-living/mental-wellbeing/dealing-with-traumatic-events/common-reactions-to-a-traumatic-event](https://www.nhsinform.scot/healthy-living/mental-wellbeing/dealing-with-traumatic-events/common-reactions-to-a-traumatic-event)
+<span id="ref-1"></span>[1] NHS Inform, “Common reactions to a traumatic event,” NHS Inform. Available: [https://www.nhsinform.scot/healthy-living/mental-wellbeing/dealing-with-traumatic-events/common-reactions-to-a-traumatic-event](https://www.nhsinform.scot/healthy-living/mental-wellbeing/dealing-with-traumatic-events/common-reactions-to-a-traumatic-event)
 
-[2] The Children’s Society, “Trauma responses in young people,” The Children’s Society, 23 July 2025. Available: [https://www.childrenssociety.org.uk/what-we-do/blogs/trauma-responses-in-young-people](https://www.childrenssociety.org.uk/what-we-do/blogs/trauma-responses-in-young-people)
+<span id="ref-2"></span>[2] The Children’s Society, “Trauma responses in young people,” The Children’s Society, 23 July 2025. Available: [https://www.childrenssociety.org.uk/what-we-do/blogs/trauma-responses-in-young-people](https://www.childrenssociety.org.uk/what-we-do/blogs/trauma-responses-in-young-people)
 
-[3] Rape Crisis England and Wales, “The 5 Fs: fight, flight, freeze, flop and friend,” Rape Crisis England and Wales. Available: [https://rapecrisis.org.uk/get-help/tools-for-victims-and-survivors/understanding-your-response/fight-or-flight/](https://rapecrisis.org.uk/get-help/tools-for-victims-and-survivors/understanding-your-response/fight-or-flight/)
+<span id="ref-3"></span>[3] Rape Crisis England and Wales, “The 5 Fs: fight, flight, freeze, flop and friend,” Rape Crisis England and Wales. Available: [https://rapecrisis.org.uk/get-help/tools-for-victims-and-survivors/understanding-your-response/fight-or-flight/](https://rapecrisis.org.uk/get-help/tools-for-victims-and-survivors/understanding-your-response/fight-or-flight/)
 
-[4] National Autistic Society, “Autistic people and masking,” National Autistic Society, 7 July 2022. Available: [https://www.autism.org.uk/learn/knowledge-hub/professional-practice/autistic-masking](https://www.autism.org.uk/learn/knowledge-hub/professional-practice/autistic-masking)
+<span id="ref-4"></span>[4] National Autistic Society, “Autistic people and masking,” National Autistic Society, 7 July 2022. Available: [https://www.autism.org.uk/learn/knowledge-hub/professional-practice/autistic-masking](https://www.autism.org.uk/learn/knowledge-hub/professional-practice/autistic-masking)
 
-[5] Welsh Government, “Challenging bullying and harassment,” GOV.WALES, 7 May 2026. Available: [https://www.gov.wales/challenging-bullying-and-harassment-html](https://www.gov.wales/challenging-bullying-and-harassment-html)
+<span id="ref-5"></span>[5] Welsh Government, “Challenging bullying and harassment,” GOV.WALES, 7 May 2026. Available: [https://www.gov.wales/challenging-bullying-and-harassment-html](https://www.gov.wales/challenging-bullying-and-harassment-html)
 
-[6] Welsh Government, “Keeping safe online,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/](https://hwb.gov.wales/keeping-safe-online/)
+<span id="ref-6"></span>[6] Welsh Government, “Keeping safe online,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/](https://hwb.gov.wales/keeping-safe-online/)
 
-[7] Welsh Government, “Keeping safe online: help and support,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/help-and-support](https://hwb.gov.wales/keeping-safe-online/help-and-support)
+<span id="ref-7"></span>[7] Welsh Government, “Keeping safe online: help and support,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/help-and-support](https://hwb.gov.wales/keeping-safe-online/help-and-support)
 
-[8] Welsh Government, “Framework on embedding a whole-school approach to emotional and mental wellbeing,” GOV.WALES, last updated 5 January 2026. Available: [https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing](https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing)
+<span id="ref-8"></span>[8] Welsh Government, “Framework on embedding a whole-school approach to emotional and mental wellbeing,” GOV.WALES, last updated 5 January 2026. Available: [https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing](https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing)
 
-[9] Welsh Government, “The additional learning needs code,” GOV.WALES, 2021. Available: [https://www.gov.wales/additional-learning-needs-code](https://www.gov.wales/additional-learning-needs-code)
+<span id="ref-9"></span>[9] Welsh Government, “The additional learning needs code,” GOV.WALES, 2021. Available: [https://www.gov.wales/additional-learning-needs-code](https://www.gov.wales/additional-learning-needs-code)
 
-[10] BBC News, “Officers face probe over murdered women contact,” BBC News, 26 February 2026. Available: [https://www.bbc.co.uk/news/articles/c363dk662xyo](https://www.bbc.co.uk/news/articles/c363dk662xyo)
+<span id="ref-10"></span>[10] BBC News, “Officers face probe over murdered women contact,” BBC News, 26 February 2026. Available: [https://www.bbc.co.uk/news/articles/c363dk662xyo](https://www.bbc.co.uk/news/articles/c363dk662xyo)
