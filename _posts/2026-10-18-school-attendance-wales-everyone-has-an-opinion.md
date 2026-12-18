@@ -10,7 +10,7 @@ excerpt: "An evidence-informed guide for Welsh ALN families navigating school at
 
 **Last reviewed and updated: 18 December 2026.**
 
-Reviewed the original research and Welsh attendance sources, clarified the limits of the evidence, updated publication details and added clickable citations and links to practical LWL guidance.
+Reviewed the original research and Welsh attendance sources, clarified the limits of the evidence, updated publication details and added clickable citations and links to practical LWL guidance, including our school safety planning guide.
 
 Part of the Learn Without Limits CIC knowledge base for ALN families in Wales.
 
@@ -89,6 +89,8 @@ A child might communicate through conversation, writing or pictures. Changes in 
 Our article [Sensory Needs, Attendance, EBSA and School Avoidance: When Won’t Attend May Mean Can’t Access]({% post_url 2026-05-17-sensory-needs-attendance-ebsa-school-avoidance %}) explores this distinction.
 
 A useful plan identifies the difficulty, what will change, who will act and when progress will be reviewed. It should distinguish between support discussed, support offered and support received.
+
+Where bullying, harassment or exploitation is suspected, do not wait for attendance to improve before addressing safety. Our [guide to requesting a practical school safety plan in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains protective arrangements, adult responsibilities and specialist reporting routes. If a child is in immediate danger, call 999.
 
 If an adjustment has not worked, the next question is why. Was it delivered consistently? Did it address the right difficulty? Did it create another problem? Has something else changed?
 
@@ -322,7 +324,7 @@ The sections on rebuilding trust, assessing advice, family expectations and revi
 
 ## Guidance disclaimer
 
-Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser. External resources and service eligibility may change; check directly with the relevant organisation before relying on its information or services.
 
 ## References
 
