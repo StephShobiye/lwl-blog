@@ -18,6 +18,8 @@ tags:
 
 **Last reviewed and updated: 18 December 2026.**
 
+**Last reviewed and updated: 18 December 2026.**
+
 The story of the Good Samaritan is often taught as a lesson about kindness.
 
 But for many children, especially those who may already feel unsure about who to trust, the more important question is this:
@@ -241,6 +243,16 @@ It is defined by how someone responds when it matters.
 Kindness alone does not establish that someone is safe. Teach children to seek help through accessible, agreed routes and not to put themselves in danger when helping others.
 
 For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
+
+## Putting the lesson into practice
+
+Kindness alone does not establish that someone is safe. Teach children to seek help through accessible, agreed routes and not to put themselves in danger when helping others.
+
+See our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999.
 
 ## Guidance disclaimer
 
