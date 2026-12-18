@@ -2,7 +2,7 @@
 layout: post
 title: "What Hansel and Gretel Really Teaches Us About Unsafe Environments, Survival and Making Things Safer"
 date: 2026-04-15 11:00:00 +0100
-last_modified_at: 2026-04-15 11:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/04/what-hansel-and-gretel-really-teaches-us.html
 description: "A parent-focused exploration of how Hansel and Gretel helps children understand unsafe environments, survival behaviour, and how to make situations feel safer."
 tags:
@@ -15,6 +15,8 @@ tags:
   - emotional regulation
   - environment
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Hansel and Gretel is often told as a story about danger, bravery, and finding a way home.
 
@@ -190,7 +192,7 @@ In these situations, behaviours such as withdrawal, masking, or distress are oft
 
 When a child feels unsafe or overwhelmed, their focus shifts to staying safe and reducing stress.
 
-This connects with [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/what-the-emperors-new-clothes-teaches-us.html), where expectations continue even when something is not working.
+This connects with [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/), where expectations continue even when something is not working.
 
 ## When the environment is the problem
 
@@ -255,3 +257,13 @@ Hansel and Gretel is not just a story about getting lost and finding a way home.
 It is about understanding how children respond when they are placed in environments that do not feel safe.
 
 And recognising that sometimes, the most important change is not within the child, but around them.
+
+## Putting the lesson into practice
+
+Coping strategies cannot replace adult action to address unsafe environments. Behaviour alone does not establish why a child is distressed; seek appropriate assessment and support.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
