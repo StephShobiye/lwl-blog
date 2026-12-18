@@ -2,9 +2,11 @@
 layout: post
 title: "Using Stories to Teach Emotional Safety, Boundaries and Trust: A Practical Series for Parents"
 date: 2026-04-15 09:00:00 +0000
-last_modified_at: 2026-04-15 09:00:00 +0000
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/04/stories-emotional-regulation-series/
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 ![Collection of story symbols including red hood, cheese, hanger, megaphone and water bottle arranged around Learn Without Limits logo](/assets/images/stories/stories-series-hub-lwl.webp)
 
@@ -21,7 +23,7 @@ A child might:
 - Recognise unsafe behaviour in a story, but not in real life  
 - Understand “stranger danger”, but still trust unsafe people  
 
-This isn’t defiance. It’s a **difference in how learning transfers**.
+This may reflect a **difference in how learning transfers**, rather than defiance.
 
 ---
 
@@ -35,7 +37,7 @@ They allow children to:
 - Build emotional understanding over time  
 - Revisit the same lesson in different contexts  
 
-Used consistently, stories can help build **long-term generalisation skills**.
+Repeated story-based practice may support generalisation, although transfer into everyday situations varies.
 
 ---
 
@@ -166,7 +168,7 @@ Each story adds another layer.
 
 ## This is an evolving series
 
-We are planning a second set of six stories later this year, giving families a wider toolkit to choose from.
+We welcome suggestions for further stories to give families a wider toolkit to choose from.
 
 This reflects how we work:
 
@@ -205,3 +207,13 @@ Helping children build the ability to:
 - Navigate the real world safely  
 
 That is prevention in action.
+
+## Putting the lesson into practice
+
+Stories can support practice, but understanding a story does not guarantee that a child can recognise danger or act safely in real life. Adults remain responsible for protection.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
