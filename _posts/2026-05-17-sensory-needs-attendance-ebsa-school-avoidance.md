@@ -15,7 +15,12 @@ categories:
   - Health
   - Social Care
 excerpt: "A parent-facing guide to how sensory needs can affect attendance, EBSA and school avoidance, and why prevention, access reviews, OT input, sensory diets and interim support matter before crisis or enforcement."
+last_modified_at: 2026-12-18 12:00:00 +0000
 ---
+
+**Last reviewed and updated: 18 December 2026.**
+
+Updated clinical qualifications using RCOT’s March 2026 guidance, refreshed Welsh attendance and ALN references, and checked the series and practical support links.
 
 *Learn Without Limits CIC - Sensory Needs and the ALN System - Article 6*
 
@@ -23,17 +28,17 @@ This article is part of our Sensory Needs and the ALN System series.
 
 It follows on from:
 
-[What Are Sensory Needs, and Why Do They Matter in the ALN System?](https://blog.learnwithoutlimitscic.org/what-are-sensory-needs-aln-system/)
+[What Are Sensory Needs, and Why Do They Matter in the ALN System?]({% post_url 2026-05-07-what-are-sensory-needs-aln-system %})
 
-[How Do I Ask for a Sensory, OT or Related Assessment in Wales?](https://blog.learnwithoutlimitscic.org/sensory-ot-assessment-wales/)
+[How Do I Ask for a Sensory, OT or Related Assessment in Wales?]({% post_url 2026-05-07-sensory-ot-assessment-wales %})
 
-[How Do Sensory Needs Show Up in Nursery and Early Years?](https://blog.learnwithoutlimitscic.org/sensory-needs-nursery-early-years/)
+[How Do Sensory Needs Show Up in Nursery and Early Years?]({% post_url 2026-05-09-sensory-needs-nursery-early-years %})
 
-[Sensory Needs in Primary School: What Parents in Wales Need to Notice, Record and Ask For](https://blog.learnwithoutlimitscic.org/sensory-needs-primary-school-wales/)
+[Sensory Needs in Primary School: What Parents in Wales Need to Notice, Record and Ask For]({% post_url 2026-05-12-sensory-needs-primary-school-wales %})
 
-[Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11](https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/)
+[Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11]({% post_url 2026-05-12-sensory-needs-secondary-school-wales %})
 
-This article also links with our wider guidance on [attendance warnings, fines and prosecution in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-warnings-fines-and.html), [what makes a good IDP review](https://blog.learnwithoutlimitscic.org/2025/11/idp-series-what-makes-good-idp-review.html), [how to challenge an ALN decision in Wales](https://blog.learnwithoutlimitscic.org/2026/03/challenge-aln-decision-wales), and [EOTAS in Wales]({% post_url 2025-12-08-eotas-in-wales-part-1 %}).
+This article also links with our wider guidance on [attendance guidance for families in Wales]({% post_url 2026-01-08-attendance-guidance-for-families-in %}), [what makes a good IDP review]({% post_url 2025-11-26-idp-series-what-makes-good-idp-review %}), [how to challenge an ALN decision in Wales]({% post_url 2026-03-28-challenge-aln-decision-wales %}), and [EOTAS in Wales]({% post_url 2026-03-28-eotas-vs-home-education-wales %}).
 
 This article provides general information for families in Wales. It is not medical, legal, therapeutic or safeguarding advice. If a child or young person may be injured, unwell, unsafe, at risk, or in crisis, parents and carers should seek appropriate professional or emergency help.
 
@@ -69,7 +74,7 @@ This distinction matters because the wrong explanation leads to the wrong respon
 
 If the problem is treated only as attendance, the response may be pressure, sanctions and escalation.
 
-If the problem is understood as access, the response should include pattern recognition, support, adjustments, professional advice where needed, and a careful review of whether the child's current provision is actually working.
+If access barriers are considered, the discussion can include patterns, adjustments and relevant professional advice. NICE’s autism guidance specifically asks professionals to consider communication, pain, anxiety and the physical and social environment; this does not mean every attendance difficulty is autism-related. <span id="cite-1"></span>[[1]](#ref-1)
 
 ## What is EBSA?
 
@@ -77,9 +82,7 @@ EBSA usually means emotionally based school avoidance.
 
 It is commonly used to describe a pattern where attending school has become emotionally difficult, distressing or overwhelming for a child or young person.
 
-EBSA is not a diagnosis.
-
-It is a description of what is happening.
+EBSA describes attendance difficulty associated with emotional factors rather than providing an explanation of its causes. Educational psychology guidance uses it as an umbrella term. <span id="cite-7"></span>[[7]](#ref-7)
 
 For some children, sensory barriers may be one of the reasons school feels unsafe, painful, exhausting or impossible. A child may become anxious because they are repeatedly expected to enter an environment their body cannot tolerate.
 
@@ -179,7 +182,7 @@ Emotionally based school avoidance is often discussed as anxiety-based.
 
 That can be true.
 
-But anxiety does not appear from nowhere.
+Anxiety can have several contributing factors. Adults should investigate the individual pattern rather than assume one explanation.
 
 A child may become anxious because school has become unpredictable, painful, exhausting, humiliating or impossible to manage.
 
@@ -382,71 +385,27 @@ Useful questions include:
 - Is the current timetable accessible?
 - Is the current provision enough?
 
-In secondary school, this is harder because no one teacher sees the full day. As we explained in [Article 5 on sensory needs in secondary school](https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/), where a child has a Teaching Assistant, that person may be well placed to notice patterns across the day. Where there is no TA, a named adult may need to coordinate information from the form tutor, head of year, ALNCo, pastoral lead, subject teachers and attendance staff.
+In secondary school, this is harder because no one teacher sees the full day. As we explained in [Article 5 on sensory needs in secondary school]({% post_url 2026-05-12-sensory-needs-secondary-school-wales %}), where a child has a Teaching Assistant, that person may be well placed to notice patterns across the day. Where there is no TA, a named adult may need to coordinate information from the form tutor, head of year, ALNCo, pastoral lead, subject teachers and attendance staff.
 
 The key is that the attendance conversation should not become detached from the access conversation.
 
-## The role of a sensory-trained OT and sensory diet
+## Occupational therapy and sensory approaches
 
-Where sensory needs are significantly affecting attendance, an occupational therapist with appropriate sensory training can have an important role.
+Where difficulties affect everyday activities, ask what professional assessment or advice is appropriate. Describe the activities the child cannot access, rather than requesting a particular treatment before assessment.
 
-Parents may hear the phrase "sensory diet".
+Families may hear “sensory diet” used for a planned set of sensory activities or strategies. The phrase does not describe food or establish that a particular programme will work.
 
-A sensory diet is not about food. It usually means a planned set of sensory activities, routines, environmental adjustments and coping strategies designed to help a child regulate across the day.
+RCOT’s March 2026 guidance distinguishes sensory integration therapy, sensory-based interventions and participation-focused approaches. It says sensory differences do not always require OT or direct sensory interventions. Evidence varies, and approaches should have meaningful participation goals and review.
 
-For some children, this might include movement, pressure, quiet time, sensory breaks, predictable routines, oral-motor strategies, reduced noise, reduced visual load, safe exit plans or specific calming activities.
+Ask:
 
-A good sensory diet or sensory regulation plan should not be a random list of ideas copied from the internet.
+- What difficulty is the intervention intended to address?
+- What evidence supports it for this child?
+- What are the risks, costs and alternatives?
+- How will we check whether participation improves?
+- When should it be changed or stopped?
 
-It should be individual to the child.
-
-It should be based on assessment, observation and professional judgement.
-
-It should be practical enough for the adults around the child to use.
-
-It may need to be used across different settings, including:
-
-- home;
-- school;
-- transport;
-- after-school clubs;
-- respite or short breaks;
-- social care settings;
-- family activities;
-- community spaces.
-
-The aim is to help the child:
-
-- regulate;
-- moderate sensory load;
-- use appropriate coping strategies;
-- use agreed communication tools;
-- access safe calming routines;
-- recover before crisis;
-- reduce avoidable distress;
-- stay safer in more settings.
-
-If a child already has a sensory diet, it may need to be reviewed when attendance becomes difficult.
-
-A strategy that worked in primary school may not work in secondary school.
-
-A strategy that worked before puberty may need changing.
-
-A strategy that works at home may need adapting for school.
-
-A strategy that works in one classroom may not work in corridors, lunch halls, toilets, buses or PE.
-
-Parents can ask:
-
-> Is my child's current sensory plan still appropriate, and does it help them access the school day safely and consistently?
-
-And:
-
-> Do we need advice from an OT with sensory training to develop or review a sensory diet or sensory regulation plan across home and school?
-
-A sensory diet should never be used to blame the child when they cannot regulate.
-
-It should help adults understand what support, environment and timing make regulation more possible.
+Environmental changes may be more useful than adding activities to an already demanding day. Do not use weighted equipment, pressure-based techniques or other specialist interventions merely because they appear in an online list. Seek individual professional advice. <span id="cite-2"></span>[[2]](#ref-2)
 
 ## Professional evidence can help, but children need support while waiting
 
@@ -456,9 +415,9 @@ Letters or reports from an OT, GP, paediatrician, SALT, school nurse, CAMHS, opt
 
 But families may wait months for assessment.
 
-A child should not be left unsupported while everyone waits.
+Ask the setting what proportionate support can be put in place while information is gathered. A diagnosis or clinical report is not a substitute for the education setting’s own consideration of barriers, ALN and appropriate support. <span id="cite-3"></span>[[3]](#ref-3)
 
-School can still:
+Discuss what school can do now, which might include:
 
 - record patterns;
 - involve the ALNCo;
@@ -476,6 +435,8 @@ Parents can use this wording:
 > We are seeking professional advice, but my child is struggling to attend now. Please can we agree interim support while evidence is being gathered?
 
 That is often the practical prevention window.
+
+**Support and recording are separate questions.** Current Welsh guidance uses C4 for agreed reduced-timetable absence and distinguishes physical illness (I1) from non-physical illness (I2). Seeking an assessment or review does not by itself authorise absence or pause legal deadlines. Ask the school about recording and obtain qualified advice if enforcement is proposed. <span id="cite-5"></span>[[5]](#ref-5)
 
 ## What to ask before attendance enforcement escalates
 
@@ -499,7 +460,7 @@ Useful questions include:
 - Is the current placement or timetable accessible?
 - Is attendance pressure making the situation worse?
 
-Parents may find it helpful to read our article on [attendance warnings, fines and prosecution in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-warnings-fines-and.html), especially if the family has received a warning letter or is worried about legal escalation.
+Parents may find it helpful to read our article on [attendance guidance for families in Wales]({% post_url 2026-01-08-attendance-guidance-for-families-in %}), especially if the family has received a warning letter or is worried about legal escalation.
 
 The important point is not to ignore attendance duties.
 
@@ -531,7 +492,7 @@ They may have learning needs which make lessons feel unsafe or humiliating.
 
 They may have physical pain, fatigue, sleep problems, eating difficulties or toileting needs.
 
-They may be masking autism, ADHD, dyslexia, dyspraxia, trauma, PDA-profile needs, or another profile.
+They may be hiding distress or difficulties from adults. This pattern alone does not establish a diagnosis.
 
 They may be experiencing bullying or social exclusion.
 
@@ -549,7 +510,7 @@ But:
 
 > What sensory, communication, health, social, emotional, learning and environmental factors are making attendance difficult?
 
-NICE guidance on autistic children and young people says professionals should consider factors that may increase the risk of behaviour that challenges, including communication difficulties, pain or physical disorders, mental health needs such as anxiety, other neurodevelopmental conditions, the physical environment including lighting and noise levels, the social environment, changes to routines, developmental change, exploitation or abuse, and lack of predictability and structure [8].
+NICE guidance on autistic children and young people says professionals should consider factors that may increase the risk of behaviour that challenges, including communication difficulties, pain or physical disorders, mental health needs such as anxiety, other neurodevelopmental conditions, the physical environment including lighting and noise levels, the social environment, changes to routines, developmental change, exploitation or abuse, and lack of predictability and structure [[1]](#ref-1).
 
 That matters because attendance difficulty may be the visible signal, not the whole explanation.
 
@@ -572,11 +533,13 @@ Parents can also ask:
 - Does it explain what support is needed, by whom, how often and in what setting?
 - Does it need urgent review because provision is no longer working?
 
-Our guide to [what makes a good IDP review](https://blog.learnwithoutlimitscic.org/2025/11/idp-series-what-makes-good-idp-review.html) may help parents structure those questions.
+A review can be requested before the annual date. The body maintaining the IDP must review it unless it considers the review unnecessary. Current guidance explains participation and preparation. <span id="cite-6"></span>[[6]](#ref-6)
+
+Our guide to [what makes a good IDP review]({% post_url 2025-11-26-idp-series-what-makes-good-idp-review %}) may help parents structure those questions.
 
 If a child does not have an IDP, but sensory needs, anxiety, attendance difficulty and access problems are escalating, parents can ask whether the child may have ALN and whether an ALN decision is needed.
 
-Welsh Government's parent guide explains that a child may have ALN if they need extra support to learn because they find it harder to learn than other children of the same age, or because they have a disability that means they cannot use, or find it difficult to use, facilities for learning in a local nursery, school or college [10].
+Welsh Government's parent guide explains that a child may have ALN if they need extra support to learn because they find it harder to learn than other children of the same age, or because they have a disability that means they cannot use, or find it difficult to use, facilities for learning in a local nursery, school or college <span id="cite-4"></span>[[4]](#ref-4).
 
 ## Practical prevention adjustments
 
@@ -731,7 +694,7 @@ Parents can also ask:
 
 > If school believes this is not ALN, please can you explain what evidence has been considered and what support will be put in place to make attendance possible?
 
-If a family disagrees with an ALN decision, our guide on [how to challenge an ALN decision in Wales](https://blog.learnwithoutlimitscic.org/2026/03/challenge-aln-decision-wales) may be useful.
+If a family disagrees with an ALN decision, our guide on [how to challenge an ALN decision in Wales]({% post_url 2026-03-28-challenge-aln-decision-wales %}) may be useful.
 
 ## When EOTAS or alternative provision is being discussed
 
@@ -753,7 +716,7 @@ Or is the child at home because suitable education or ALP has not been secured?
 
 Those are not the same situation.
 
-Our introductory guide to [EOTAS in Wales]({% post_url 2025-12-08-eotas-in-wales-part-1 %}) may help families understand some of the language.
+Our introductory guide to [EOTAS in Wales]({% post_url 2026-03-28-eotas-vs-home-education-wales %}) may help families understand some of the language.
 
 The key point for this article is simple:
 
@@ -847,36 +810,24 @@ That is the prevention question.
 
 It is also the question that can stop families being pushed from worry, to absence, to blame, to enforcement, to placement breakdown without anyone ever properly asking what the child could not access in the first place.
 
-The next article in this series will look in more detail at how sensory needs should be described in ALP and IDPs, so support is not left vague or dependent on goodwill.
+For a manageable next step, use our [school meeting checklist]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) to agree the concern, action, responsible person and check-back date.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
 
 ## References
 
-[1] Learn Without Limits CIC, "What Are Sensory Needs, and Why Do They Matter in the ALN System?" Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/what-are-sensory-needs-aln-system/](https://blog.learnwithoutlimitscic.org/what-are-sensory-needs-aln-system/)
+<span id="ref-1"></span>[1] NICE, [“Autism spectrum disorder in under 19s: support and management, CG170”](https://www.nice.org.uk/guidance/cg170/chapter/key-priorities-for-implementation), updated Jun. 14, 2021, environmental adjustments and assessment of possible triggers. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
 
-[2] Learn Without Limits CIC, "How Do I Ask for a Sensory, OT or Related Assessment in Wales?" Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/sensory-ot-assessment-wales/](https://blog.learnwithoutlimitscic.org/sensory-ot-assessment-wales/)
+<span id="ref-2"></span>[2] Royal College of Occupational Therapists, [“Using sensory integration therapy, sensory-based interventions and sensory approaches with children and young people”](https://www.rcot.co.uk/sites/default/files/2026-03/RCOT_Guidance%20-%20Using%20sensory%20integration%20therapy%20with%20children%20and%20young%20people%20-%20March%202026_0.pdf), Informed View, Mar. 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
 
-[3] Learn Without Limits CIC, "How Do Sensory Needs Show Up in Nursery and Early Years?" Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/sensory-needs-nursery-early-years/](https://blog.learnwithoutlimitscic.org/sensory-needs-nursery-early-years/)
+<span id="ref-3"></span>[3] Welsh Government, [“Additional learning needs (ALN): decision-making and communication”](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html), updated Nov. 4, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
 
-[4] Learn Without Limits CIC, "Sensory Needs in Primary School: What Parents in Wales Need to Notice, Record and Ask For." Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/sensory-needs-primary-school-wales/](https://blog.learnwithoutlimitscic.org/sensory-needs-primary-school-wales/)
+<span id="ref-4"></span>[4] Welsh Government, [“A guide about the rights of children, their parents and young people under the ALN system”](https://www.gov.wales/guide-about-rights-children-their-parents-and-young-people-under-additional-learning-needs-aln-html), updated Jul. 23, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
 
-[5] Learn Without Limits CIC, "Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11." Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/](https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/)
+<span id="ref-5"></span>[5] Welsh Government, [“School attendance codes: guidance”](https://www.gov.wales/school-attendance-codes-guidance-html), Jul. 20, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-5).
 
-[6] Learn Without Limits CIC, "Attendance warnings, fines and prosecution in Wales: what parents need to know." Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/2026/01/attendance-warnings-fines-and.html](https://blog.learnwithoutlimitscic.org/2026/01/attendance-warnings-fines-and.html)
+<span id="ref-6"></span>[6] Welsh Government, [“Understanding person-centred practice in the ALN system: a guide for practitioners”](https://www.gov.wales/understanding-person-centred-practice-pcp-additional-learning-needs-aln-system-guide-practitioners), Nov. 2, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
 
-[7] Learn Without Limits CIC, "IDP Series: What Makes a Good IDP Review?" Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/2025/11/idp-series-what-makes-good-idp-review.html](https://blog.learnwithoutlimitscic.org/2025/11/idp-series-what-makes-good-idp-review.html)
-
-[8] National Institute for Health and Care Excellence, "Autism spectrum disorder in under 19s: support and management," Clinical guideline CG170. Accessed: May 2026. URL: [https://www.nice.org.uk/guidance/cg170/chapter/recommendations](https://www.nice.org.uk/guidance/cg170/chapter/recommendations)
-
-[9] Welsh Government, "Additional learning needs (ALN): decision-making and communication." Accessed: May 2026. URL: [https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html)
-
-[10] Welsh Government, "A guide for parents about rights under the additional learning needs (ALN) system." Accessed: May 2026. URL: [https://www.gov.wales/guide-parents-about-rights-under-additional-learning-needs-aln-system-html](https://www.gov.wales/guide-parents-about-rights-under-additional-learning-needs-aln-system-html)
-
-[11] Royal College of Occupational Therapists, "Using sensory integration therapy, sensory-based interventions and sensory approaches with children and young people," Informed View, Mar. 2026. Accessed: May 2026. URL: [https://www.rcot.co.uk/sites/default/files/2026-03/RCOT_Guidance%20-%20Using%20sensory%20integration%20therapy%20with%20children%20and%20young%20people%20-%20March%202026_0.pdf](https://www.rcot.co.uk/sites/default/files/2026-03/RCOT_Guidance%20-%20Using%20sensory%20integration%20therapy%20with%20children%20and%20young%20people%20-%20March%202026_0.pdf)
-
-[12] Learn Without Limits CIC, "How to Challenge an ALN Decision in Wales." Accessed: May 2026. URL: [https://blog.learnwithoutlimitscic.org/2026/03/challenge-aln-decision-wales](https://blog.learnwithoutlimitscic.org/2026/03/challenge-aln-decision-wales)
-
-[13] Learn Without Limits CIC, "EOTAS in Wales: Part 1." Accessed: May 2026. URL: [{% post_url 2025-12-08-eotas-in-wales-part-1 %}]({% post_url 2025-12-08-eotas-in-wales-part-1 %})
-
-[14] Welsh Government, "School uniform and appearance: policy guidance for governing bodies." Accessed: May 2026. URL: [https://www.gov.wales/school-uniform-and-appearance-policy-guidance-governing-bodies-wg23-17-html](https://www.gov.wales/school-uniform-and-appearance-policy-guidance-governing-bodies-wg23-17-html)
-
-[15] Welsh Government, "Healthy eating in schools." Accessed: May 2026. URL: [https://www.gov.wales/healthy-eating-schools-html](https://www.gov.wales/healthy-eating-schools-html)
+<span id="ref-7"></span>[7] ADYaCh Educational Psychology Service, [“Emotionally Based School Avoidance (EBSA)”](https://www.adyach.cymru/en/Parents/Access-to-the-Service/Educational-Psychology-Service/Emotionally-Based-School-Avoidance-EBSA/Emotionally-Based-School-Avoidance-EBSA.aspx). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
