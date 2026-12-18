@@ -2,7 +2,7 @@
 layout: post
 title: "What The Boy Who Cried Wolf Teaches Us About Trust, Being Believed and Why It Matters"
 date: 2026-04-14 15:00:00 +0100
-last_modified_at: 2026-04-14 15:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 description: "A parent-focused look at how The Boy Who Cried Wolf helps children understand trust, credibility and why being believed matters."
 tags:
   - safeguarding
@@ -13,6 +13,8 @@ tags:
   - trust
   - emotional regulation
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Most of us were told that *The Boy Who Cried Wolf* is a story about lying.
 
@@ -164,7 +166,7 @@ The message is:
 ## When silence plays a part
 
 This also links to what we explored in  
-[what The Emperor’s New Clothes teaches us about peer pressure and silence](https://blog.learnwithoutlimitscic.org/2026/04/what-the-emperors-new-clothes-teaches-us.html).
+[what The Emperor’s New Clothes teaches us about peer pressure and silence](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/).
 
 Sometimes children say nothing at all.
 
@@ -325,3 +327,13 @@ For those living elsewhere in Wales, you can make the same request through your 
 ---
 
 *This article is part of our Stories Series, exploring how familiar stories can help home-educating families build literacy, safeguarding awareness and life skills.*
+
+## Putting the lesson into practice
+
+Never use this story to dismiss a safeguarding disclosure. A child who has previously given an inaccurate or inconsistent account is still entitled to be heard and protected. Adults should take every disclosure seriously.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
