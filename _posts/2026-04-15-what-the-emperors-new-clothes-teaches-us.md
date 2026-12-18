@@ -2,7 +2,7 @@
 layout: post
 title: "What The Emperor’s New Clothes Teaches Us About Peer Pressure, Silence and Trusting Your Instincts"
 date: 2026-04-14 12:00:00 +0100
-last_modified_at: 2026-04-14 12:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 description: "A parent-focused look at how The Emperor’s New Clothes helps children understand peer pressure, group silence and why it can feel difficult to speak up."
 tags:
   - safeguarding
@@ -13,6 +13,8 @@ tags:
   - peer pressure
   - emotional regulation
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Most of us were told that *The Emperor’s New Clothes* is a story about foolishness.
 
@@ -329,3 +331,13 @@ If anything in this article feels relevant, support is available through:
 We will also be asking Swansea Libraries to stock all the books in this series so families can access them more easily.
 
 For those living elsewhere in Wales, you can make the same request through your own local library service. Council-run libraries across Wales regularly respond to requests from home educating families.
+
+## Putting the lesson into practice
+
+Children should not be expected to confront a group or put themselves at risk. Leaving safely and telling a trusted adult privately are equally valid ways to seek help.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
