@@ -398,7 +398,7 @@ But they do need to understand that belonging is not neutral.
 
 ## If you want to revisit the story together
 
-[A simple illustrated version is available here](https://www.amazon.co.uk/dp/1474964346)
+[The Fox and the Crow (Usborne, ISBN 9781474964340)](https://www.eden.co.uk/christian-books/christian-fiction-for-children/age-4-to-7/animal-stories-age-4-to-7/fox-and-the-crow/)
 
 [A free collection of Aesop’s fables, including The Fox and the Crow, is available via Project Gutenberg](https://www.gutenberg.org/ebooks/28)
 
