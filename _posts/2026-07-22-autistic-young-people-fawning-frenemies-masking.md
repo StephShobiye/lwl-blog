@@ -984,7 +984,7 @@ Learn Without Limits CIC provides general information, guidance and signposting 
 
 <span id="ref-6"></span>[6] Welsh Government, “Keeping safe online,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/](https://hwb.gov.wales/keeping-safe-online/)
 
-<span id="ref-7"></span>[7] Welsh Government, “Keeping safe online: help and support,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/help-and-support](https://hwb.gov.wales/keeping-safe-online/help-and-support)
+<span id="ref-7"></span>[7] Welsh Government, “Keeping safe online: help and support,” Hwb. Available: [https://hwb.gov.wales/keeping-safe-online/keeping-safe-online-help-and-support/](https://hwb.gov.wales/keeping-safe-online/keeping-safe-online-help-and-support/)
 
 <span id="ref-8"></span>[8] Welsh Government, “Framework on embedding a whole-school approach to emotional and mental wellbeing,” GOV.WALES, last updated 5 January 2026. Available: [https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing](https://www.gov.wales/framework-embedding-whole-school-approach-emotional-and-mental-wellbeing)
 
