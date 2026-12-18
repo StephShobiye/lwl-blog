@@ -13,6 +13,8 @@ published: false
 
 <!-- EDITORIAL HOLD: full source-based draft. Keeping Learners Safe checked by LWL editor; ALN, equality and criminal law wording corroborated by official guidance. Remaining direct legislation link checks, external resource audit and rendered accessibility checks required before release. -->
 
+*Information reviewed on 18 December 2026.*
+
 When a child tells you they do not feel safe at school, it can be difficult to know what to do next.
 
 Sometimes they can explain exactly what has happened. They may describe a particular person, classroom, journey or incident. Others may simply say that they cannot go back.
@@ -61,6 +63,8 @@ It also provides preventative educational resources that families can use to hel
 ## 1. What can I do today?
 {: #what-to-do-today}
 
+**If a child is in immediate danger, call 999. If you suspect abuse or significant harm, report your concerns promptly through the appropriate safeguarding channels. You do not need to wait for a school meeting or complete a school complaints procedure.**
+
 If your child tells you that school feels unsafe:
 
 1. Listen calmly and take their concerns seriously.
@@ -71,8 +75,6 @@ If your child tells you that school feels unsafe:
 6. Seek independent advice or specialist support where appropriate.
 
 You do not need to have all the answers before asking for help.
-
-If a child is in immediate danger, call 999. You do not need to wait for a school meeting before reporting a serious safeguarding concern.
 
 [Back to contents](#contents)
 
@@ -92,6 +94,8 @@ Concerns about abuse or significant harm can also be reported directly to the lo
 If your concern relates to a member of school staff, explain this when seeking safeguarding advice. You do not need to raise the concern directly with the person involved.
 
 You do not need to complete an internal school complaints procedure before reporting an urgent safeguarding concern.
+
+Safeguarding concerns should not be dismissed simply because an incident happened some time ago or because the child is currently somewhere safe. Concerns about previous abuse, ongoing exploitation or the possibility of further harm may still require prompt professional assessment.
 
 **A safety plan should never be used as a substitute for appropriate safeguarding action or investigation.**
 
@@ -290,6 +294,8 @@ Similarly, a child with communication or social understanding difficulties shoul
 
 Adult responsibilities must be clearly identified.
 
+Agree what will happen if a protective arrangement cannot be delivered, a further serious incident occurs or the identified risks increase. The plan should identify who will take responsibility for reassessing the situation and putting appropriate interim arrangements in place.
+
 [Back to contents](#contents)
 
 ## 6. Preparing for a safety planning meeting
@@ -309,7 +315,7 @@ We recommend reading these two articles together. This guide helps you identify 
 
 Dear [name],
 
-I am concerned that [child's name] has reported feeling unsafe at school. This is affecting their wellbeing and ability to access education.
+I am concerned about my child's safety and wellbeing at school. These concerns arise from what my child has communicated, changes in their behaviour, observations or other information available to me.
 
 I would appreciate a meeting to discuss these concerns, identify the difficulties they are experiencing and agree practical arrangements to help them feel safe and supported.
 
@@ -646,6 +652,8 @@ The aim is not to teach children to be suspicious of everyone they meet. It is t
 
 These resources may also be useful in schools, home education settings and youth groups.
 
+Stories should never be used to suggest that a child who has previously given an inaccurate account is no longer entitled to be heard or protected. Every safeguarding disclosure should be taken seriously and responded to appropriately.
+
 **Teaching children personal safety skills does not transfer safeguarding responsibility from adults to children. A child should never be blamed for having been manipulated, exploited or abused.**
 
 [Back to contents](#contents)
@@ -721,6 +729,8 @@ If you become aware of such material:
 - Record relevant account names, dates, platform details and other non-image information where safe to do so.
 - Report the matter promptly to the appropriate authorities.
 - If the material is already on a device, seek police advice about how to handle it without creating further copies or destroying potential evidence.
+
+Do not reopen, search for or deliberately access suspected indecent images in order to establish what they contain or gather further evidence. Seek advice from the appropriate authorities about how to proceed.
 
 Allow the police or relevant specialist authorities to obtain and handle the images themselves.
 
@@ -843,6 +853,8 @@ For a child who already has an IDP, parents may wish to consider whether:
 An IDP must be reviewed at least annually. Families can request an earlier review where circumstances change. The responsible body must review it following a request from the child, parent or young person unless it considers a review unnecessary. See [Chapter 25 of the ALN Code](https://www.gov.wales/additional-learning-needs-code) and the [Welsh Government parent toolkit](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html).
 
 An informal safety plan should not replace statutory additional learning provision.
+
+Where safety concerns relate to additional learning provision specified in an IDP, establish which body maintains the plan and is responsible for securing that provision. An informal agreement with an individual member of staff should not replace the relevant statutory responsibilities.
 
 Similarly, appropriate safeguarding action and reasonable adjustments for disabled learners should not be delayed simply because an ALN decision or IDP review is pending.
 
