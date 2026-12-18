@@ -166,7 +166,7 @@ The message is:
 ## When silence plays a part
 
 This also links to what we explored in  
-[what The Emperor’s New Clothes teaches us about peer pressure and silence](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/).
+[what The Emperor’s New Clothes teaches us about peer pressure and silence]({% post_url 2026-04-15-what-the-emperors-new-clothes-teaches-us %}).
 
 Sometimes children say nothing at all.
 
@@ -229,7 +229,7 @@ And the person who was affected may be left:
 ## When people are misled
 
 We also see another pattern in  
-[what Little Red Riding Hood teaches us about safety and hidden intent](https://blog.learnwithoutlimitscic.org/2026/04/what-little-red-riding-hood-actually-teaches-us.html).
+[what Little Red Riding Hood teaches us about safety and hidden intent]({% post_url 2026-04-14-little-red-riding-hood-safety-trust-hidden-intent %}).
 
 In that story, the wolf lies.
 
