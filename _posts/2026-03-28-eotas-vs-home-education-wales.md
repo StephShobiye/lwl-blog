@@ -62,6 +62,8 @@ Welsh statutory EHE guidance says schools must not encourage deregistration to a
 
 Our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) helps organise that discussion. Our [deregistration guide]({% post_url 2025-11-09-how-to-deregister-from-welsh-school %}) explains checks before withdrawal.
 
+If a child feels unsafe in their current setting, [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains immediate steps to raise the concern and request practical support while education options are considered.
+
 ## Plan before the end of compulsory school age
 
 Do not wait until the final weeks of Year 11 to discuss the next setting, qualifications, transport and support. This is practical advice, not a deadline after which an IDP becomes impossible.
