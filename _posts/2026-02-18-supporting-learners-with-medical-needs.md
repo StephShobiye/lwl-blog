@@ -66,6 +66,8 @@ The July 2026 Welsh codes distinguish **I1** physical illness, **I2** non-physic
 
 Do not assume every parental explanation must be accepted without further enquiry, or that a GP note is required for every absence. Ask what information is needed and why.
 
+If a child says school feels unsafe, explore their concerns alongside any healthcare needs rather than assuming illness is the only barrier. See [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) for practical safeguarding steps.
+
 ## If suitable education is being missed
 
 Section 19A of the Education Act 1996 requires Welsh local authorities to arrange suitable education for compulsory-school-age children in their area who may otherwise miss it because of illness, exclusion or another reason. Suitability includes age, ability, aptitude and ALN. <span id="cite-4"></span>[[4]](#ref-4)
