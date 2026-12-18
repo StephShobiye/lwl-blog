@@ -2,223 +2,115 @@
 layout: post
 title: 'How to Deregister from a Welsh School: A Step-by-Step Guide for ALN Families'
 date: 2025-11-09 23:55:00 +0000
-last_modified_at: 2025-11-09 23:55:23 +0000
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2025/11/how-to-deregister-from-welsh-school.html
 ---
 
-<h2></h2><h1 style="text-align: left;">How to Deregister from a Welsh School: A Step-by-Step Guide for ALN Families</h1><br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/a/AVvXsEixuOEjXnDsc6o5ZEJcffGt3DKuIG_tK98599UKc41PlOxzkNe90VdYKad08yQwB01Yt31mABq_FziDX6YOJDdCvfoCSxX7W7ry3QEBaPknlxZm_dDUFQeKP9g4_ZxBUo6k1qWINAs4j-HTsLL2sfvl77pQ0kO-pUoF_on5GNVb3B4Zl-VLrVsFFtN_pmzO" style="margin-left: 1em; margin-right: 1em;"><img alt="" data-original-height="1024" data-original-width="1024" height="640" src="https://blogger.googleusercontent.com/img/a/AVvXsEixuOEjXnDsc6o5ZEJcffGt3DKuIG_tK98599UKc41PlOxzkNe90VdYKad08yQwB01Yt31mABq_FziDX6YOJDdCvfoCSxX7W7ry3QEBaPknlxZm_dDUFQeKP9g4_ZxBUo6k1qWINAs4j-HTsLL2sfvl77pQ0kO-pUoF_on5GNVb3B4Zl-VLrVsFFtN_pmzO=w640-h640" width="640" /></a></div><br /><br /><p>Parents and carers in Wales have a legal right to educate their children at home through elective home education (EHE) — school attendance is not compulsory. The Education Act 1996 (Section 7) states that parents must ensure their child receives an "efficient full-time education suitable to their age, ability and any ALN, either by regular attendance at school or otherwise." For many families, home education is a proactive, philosophical choice. For others, it becomes the only viable option when a school cannot meet a child’s needs. This guide walks you through the legal process of deregistration in Wales and offers practical advice tailored to families of children with Additional Learning Needs (ALN).</p><hr /><h3>Mainstream vs Special School: Why It Matters</h3><p>First, confirm whether your child attends a <strong>mainstream school</strong> or a <strong><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=maintained+special+school+Wales&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">maintained special school</a></strong>. The process differs significantly:</p><ul>
-<li>
-<p><strong>Mainstream School</strong>: You can deregister independently with a letter to the headteacher.</p>
-</li>
-<li>
-<p><strong>Special School</strong>: You must obtain permission from the local authority (LA) before deregistration.</p>
-</li>
-</ul><p>You can confirm your child’s school type by contacting the LA or searching on <a href="https://www.estyn.gov.wales/find-a-provider">Estyn’s provider list</a>.</p><hr /><h2>Step-by-Step: Deregistering from a Mainstream School</h2><ol>
-<li>
-<p><strong>Write to the Headteacher</strong></p>
-<ul>
-<li>
-<p>Clearly state your child’s name, DOB, and your decision to take full responsibility for their education.</p>
-</li>
-<li>
-<p>Request that they be removed from the admissions register under <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Regulation+8%281%29%28d%29+Education+Pupil+Registration+Wales+Regulations&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Regulation 8(1)(d) of the Education (Pupil Registration) (Wales) Regulations</a>.</p>
-</li>
-<li>
-<p>Ask for confirmation in writing of the removal.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Follow Up</strong></p>
-<ul>
-<li>
-<p>Schools must remove your child from the register promptly and notify the LA within 10 school days.</p>
-</li>
-<li>
-<p>If they delay or refuse, politely remind them of their legal obligation and provide a copy of the regulation.</p>
-</li>
-<li>
-<p>Keep a copy of the letter and request written confirmation.</p>
-</li>
-</ul>
-</li>
-</ol><hr /><h2>If Your Child Attends a Special School</h2><p>In this case, the process requires <strong>formal consent</strong> from the LA.</p><ol>
-<li>
-<p><strong>Contact Your LA’s ALN Department</strong></p>
-<ul>
-<li>
-<p>Explain your intent to home educate.</p>
-</li>
-<li>
-<p>Request a meeting or written guidance on next steps.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Secure Consent in Writing</strong></p>
-<ul>
-<li>
-<p>The special school cannot remove your child from the roll without this.</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Proceed with School Notification</strong></p>
-<ul>
-<li>
-<p>Once consent is granted, send written notification to the school.</p>
-</li>
-</ul>
-</li>
-</ol><hr /><h2>🔄 Before You Deregister an ALN Child: What to Consider</h2><h3>1. Speak to NHS Therapists Early</h3><p>If your child receives:</p><ul>
-<li>
-<p>Speech and Language Therapy (SaLT)</p>
-</li>
-<li>
-<p>Occupational Therapy (OT)</p>
-</li>
-<li>
-<p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Physiotherapy&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Physiotherapy</a></p>
-</li>
-<li>
-<p>Child and Adolescent Mental Health Services (CAMHS)</p>
-</li>
-</ul><p>…contact therapists <strong>before</strong> deregistering to:</p><ul>
-<li>
-<p>Plan how therapy will continue.</p>
-</li>
-<li>
-<p>Discuss whether you’ll be delivering it at home as a parent-TA.</p>
-</li>
-<li>
-<p>Ask if peer social programmes can be recreated through local EHE groups.</p>
-</li>
-</ul><p>💡 <em>Therapists are unlikely to deliver support directly as they would in school due to caseloads. Most expect you to take the lead, with occasional clinic reviews. Typically, therapists may offer a written programme with reviews once per term or as resources allow. Ensuring that therapy handovers are clearly documented helps maintain safeguarding oversight.</em></p><h3>2. Plan for Equipment &amp; Accessibility</h3><p>School-based support may have included:</p><ul>
-<li>
-<p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Standing+frames+images&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Standing frames</a></p>
-</li>
-<li>
-<p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Communication+devices+for+children&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Communication devices</a></p>
-</li>
-<li>
-<p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Specialist+seating+software+for+children&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Specialist seating or software</a></p>
-</li>
-</ul><p>Find out what’s available through <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=community+equipment+loans+Wales&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">community equipment loans</a> or what you may need to fund privately.</p><h3>3. Contact the School Nursing Service</h3><p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=school+nurses+role+in+home+education+wales&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">School nurses</a> remain an important contact point for:</p><ul>
-<li>
-<p>CAMHS referrals</p>
-</li>
-<li>
-<p>Neurodevelopmental assessments</p>
-</li>
-<li>
-<p>Ongoing health needs</p>
-</li>
-</ul><p>Let them know you're deregistering so they can update your child’s care plan and remain a support link. It’s a good idea to request a <strong>named contact</strong> within the school nursing service to ensure smoother communication over time. You may also wish to request a care plan review prior to deregistration if your child’s needs are complex.</p><p>💬 <em>Think of the school nurse service for EHE families like a health visitor for over-5s — they can offer valuable health input and signpost to additional support.</em></p><h3>4. Revisit the IDP and Review Plans</h3><ul>
-<li>
-<p>Who will now lead the annual review?</p>
-</li>
-<li>
-<p>What outcomes need adjusting post-school?</p>
-</li>
-<li>
-<p>Use your app or records to show what’s working.</p>
-</li>
-</ul><p>The LA will usually take over responsibility for the IDP. Make sure outcomes reflect the new learning environment.</p><p>If your child is subject to a safeguarding or child protection plan, ensure that the change in provision is shared with the relevant professionals to maintain oversight and prevent gaps in care.</p><h3>5. Peer Interaction Planning</h3><p>Home education doesn’t mean isolation. Children with ALN may need structured peer interaction. Local groups, co-ops, or therapist-led play/social groups can help. Ask therapists or other EHE parents for support finding or forming these networks.</p><p>💬 <em>It’s important to remain alert to signs of emotional withdrawal, loneliness, or distress. Reduced peer access can affect wellbeing and may signal safeguarding concerns over time.</em></p><h3>6. Understand That EHE Groups Are Unregulated</h3><p>Local home education groups and meet-ups are typically run by volunteers. These groups:</p><ul>
-<li>
-<p>Are not subject to formal regulation or oversight</p>
-</li>
-<li>
-<p>Do not require DBS checks for organisers</p>
-</li>
-<li>
-<p>Operate on a peer-led trust basis</p>
-</li>
-</ul><p>As a parent, <strong>you are responsible</strong> for supervising your child during meet-ups. You’ll usually be expected to remain on the premises and provide direct supervision. While these spaces can be warm and welcoming, families of ALN children, who may be more vulnerable, should exercise care and ask questions about safeguarding arrangements.</p><h3>7. Request School Records</h3><p>Get copies of:</p><ul>
-<li>
-<p>Behaviour plans</p>
-</li>
-<li>
-<p>Support logs</p>
-</li>
-<li>
-<p>Risk assessments</p>
-</li>
-<li>
-<p>ALN strategies</p>
-</li>
-<li>
-<p>Safeguarding or child protection notes, if relevant</p>
-</li>
-</ul><p>💡 <em>Schools are required to share this information under GDPR. You may wish to make a formal written request if needed.</em></p><p>These records are essential for continuity, safeguarding, and any future applications or transitions back into formal education.</p><hr /><h2>Support for Families Feeling Forced into EHE</h2><p><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Learn+Without+Limits+CIC&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Learn Without Limits CIC</a> recognises that not all families choose home education willingly. If you feel pushed into it due to unmet needs or lack of options, please reach out to us:</p><p>📧 <a href="mailto:support@learnwithoutlimitscic.org">support@learnwithoutlimitscic.org</a><br />
-💬 <a href="https://www.facebook.com/groups/learnwithoutlimitscic">Facebook group</a><br />
-📝 Contact form on our <a href="https://learnwithoutlimitscic.org/">website</a></p><p>We support:</p><ul>
-<li>
-<p>Families making proactive philosophical choices.</p>
-</li>
-<li>
-<p>Families navigating the transition due to unmet ALN needs.</p>
-</li>
-<li>
-<p>Families who may later wish to return to school or college.</p>
-</li>
-</ul><p>Every child in Wales is legally entitled to a state education. Our job isn’t to push one model — it’s to empower families to find what works best for their child. If your situation changes, re-entry to school or college is entirely possible. The LA should support this, although places may depend on availability and planning.</p><p>If your child has ever been subject to safeguarding involvement or professional concerns, it’s important to inform the LA about the change in provision to ensure safe continuity of oversight.</p><hr /><h2>Final Thoughts</h2><p>Deregistering your child is a serious and empowered decision. With preparation and support, it can be a positive turning point. Take the time to gather what you need and use our app to track your journey.</p><p>🎓 For more guidance and templates, download the <strong><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Learn+Without+Limits+Parent+App&amp;bbid=6470633950786405900&amp;bpid=1438653586681525796" target="_blank">Learn Without Limits Parent App</a></strong> and join the conversation in our Facebook community.<br /><br />✨ Curious what elective home education can look like in real life?<br data-end="930" data-start="927" />
-<a class="decorated-link" data-end="1121" data-start="932" href="https://learnwithoutlimitscic.blogspot.com/2025/11/elective-home-education-in-wales-for.html" rel="noopener" target="_new">Read real stories from Welsh families whose children with ALN have thrived outside of school.</a></p><p>
+**Last reviewed and updated: 18 December 2026.**
 
+Reviewed against current Welsh home-education guidance, registration rules and ALN guidance. The original publication date and URL are retained.
 
+Elective home education (EHE) is an educational choice. It can work well for families, including children with additional learning needs, but it carries practical and legal responsibilities.
 
+**Before withdrawing a child, check the registration position, any school attendance order, the education you will provide and how support will continue.**
 
+## Education is compulsory; school is one way to provide it
 
+Section 7 of the Education Act 1996 requires parents of children of compulsory school age to secure efficient full-time education suitable to their age, ability, aptitude and ALN, through regular school attendance or otherwise. This is not permission for a registered pupil simply to stop attending without following the applicable process. <span id="cite-1"></span>[[1]](#ref-1)
 
+If unmet needs, bullying or illness are driving the decision, consider whether school support or local authority provision needs attention first. Our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) can help you prepare. You do not have to remain in an unsafe situation while exploring options.
 
+## Check the school type and any existing order
 
+For an ordinary mainstream-school case, regulation 8(1)(d) of the Education (Pupil Registration) (Wales) Regulations 2010 concerns deletion where a child has ceased attending and the school has received written notification that the child is receiving education otherwise than at school.
 
+That route excludes the school-attendance-order case covered by regulation 8(1)(a). If an order is in force, obtain advice about revocation or amendment rather than assuming a letter ends it.
 
+Under regulation 8(2), where a child became registered at a special school under local authority arrangements, removal generally requires that authority’s consent, subject to the specified exceptions or a Welsh Ministers’ direction. An IDP alone does not make a mainstream school a special school. <span id="cite-2"></span>[[2]](#ref-2)
 
+Ask the school or council to confirm the position if unsure.
 
+## Write clearly and keep confirmation
 
+For a mainstream case where the ordinary EHE route applies:
 
+1. Write to the headteacher identifying the child and your decision to provide suitable education otherwise than at school.
+2. Give the intended change date and explain that education will be provided from that point.
+3. Ask for written confirmation of the register deletion date and notification to the local authority.
+4. Keep the correspondence and begin the education arrangements.
 
+A straightforward letter might say:
 
+> I am notifying you that, from [date], [child’s name and date of birth] will receive education otherwise than at school. Please confirm the arrangements for removing their name from the admission register under the applicable Welsh regulations.
 
+Do not use this wording without advice if a school attendance order or special-school consent requirement applies.
 
+Welsh Government explains that the regulations do not set a fixed deletion timeframe, and that the school must notify the authority within **ten days**, not ten school days, of deletion. <span id="cite-3"></span>[[3]](#ref-3)
 
+## Allow for developing legislation
 
+The Children’s Wellbeing and Schools Act 2026 includes Welsh provisions concerning children not in school. Welsh Government distinguishes those measures from the existing arrangements and explains that regulations and implementation work are required.
 
+Do not assume an English commencement date or a social-media summary establishes the Welsh position. Check current Welsh guidance and any commencement or registration changes before acting, particularly where child protection processes are involved. [[3]](#ref-3)
 
+## Plan the education and costs
 
+Think about learning approaches, resources, qualifications, examination access, friendships and the time and capacity available within the household.
 
+Parents choosing EHE generally assume financial responsibility, including public examination costs. This must be distinguished from local authority duties concerning ALN and ALP. <span id="cite-4"></span>[[4]](#ref-4)
 
+Home education need not reproduce the Curriculum for Wales or school timetables. The authority can ask about the education actually being provided and assess suitability. A plan of what you intend to do is not the same as evidence of provision already taking place. <span id="cite-5"></span>[[5]](#ref-5)
 
+See [EOTAS versus home education]({% post_url 2026-03-28-eotas-vs-home-education-wales %}) before assuming that the two have the same funding or responsibilities.
 
+## Check the IDP and additional learning provision
 
+Deregistration is not, by itself, a lawful reason to cease an IDP. Ask the local authority who will maintain it, how it will be reviewed and how the necessary ALP will be secured.
 
+The authority should consider what parents can provide and what additional arrangements are needed. Do not assume either that every previous school arrangement transfers unchanged or that parents must replace all specialist provision themselves. [[4]](#ref-4)
 
+Keep the current IDP, relevant assessments and contact details. Discuss provision before a gap develops.
 
+## Coordinate health support and equipment
 
+Contact existing NHS teams about how appointments, treatment, therapy programmes and equipment will continue. Ask who owns or supplies equipment, whether it can move and what training or alternative arrangements are needed.
 
+Do not assume that home education ends healthcare access, guarantees home visits or makes a parent a substitute therapist. Arrangements need checking with the responsible service. School nursing and other local health contacts may help with signposting.
 
+## Ask for relevant school information
 
+Request the records needed for continuity, such as the current IDP, reports and agreed support strategies.
 
+Access rights depend on the record and route used. The pupil’s data-protection rights and a parent’s educational-record rights are distinct. Third-party information and exemptions may limit disclosure, so parents are not automatically entitled to every safeguarding note. <span id="cite-6"></span>[[6]](#ref-6)
 
+## Keep participation and safety in view
 
+Ask what the child wants from learning and social contact. Check the supervision, safeguarding arrangements, accessibility and costs of groups or tuition rather than assuming every EHE activity has identical rules.
 
+If professionals are already involved, share the change with the relevant contacts so education, health and care arrangements can be coordinated. Home education is not itself evidence of neglect, and it does not remove safeguarding responsibilities.
 
+## If you feel pushed into home education
 
+Schools must not encourage deregistration to avoid exclusion, prosecution or poor performance figures. Raise concerns with school leadership and the local authority, and seek independent advice if needed. [[5]](#ref-5)
 
+If attendance enforcement is already being considered, obtain legal advice about earlier absence and any continuing order. Do not assume deregistration cancels proceedings.
 
+Our [parent peer support community](https://www.facebook.com/groups/learnwithoutlimitscic) can help you explore questions and hear others’ experiences. It does not replace individual legal or clinical advice.
 
+## Guidance disclaimer
 
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
 
+## References
 
+<span id="ref-1"></span>[1] UK Parliament, [“Education Act 1996, section 7”](https://www.legislation.gov.uk/ukpga/1996/56/section/7), as amended. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
 
+<span id="ref-2"></span>[2] Welsh Ministers, [“Education (Pupil Registration) (Wales) Regulations 2010, regulation 8”](https://www.legislation.gov.uk/wsi/2010/1954/regulation/8), particularly paragraphs (1)(a), (1)(d) and (2). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
 
+<span id="ref-3"></span>[3] Welsh Government, [“Children’s Wellbeing and Schools Act 2026 and elective home education”](https://www.gov.wales/childrens-wellbeing-and-schools-act-2026-and-elective-home-education-html), Jun. 4, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
 
+<span id="ref-4"></span>[4] Welsh Government, [“Additional learning needs (ALN) and elective home education”](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), Mar. 27, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
 
+<span id="ref-5"></span>[5] Welsh Government, [“Elective home education guidance”](https://www.gov.wales/elective-home-education-guidance-html), Mar. 11, 2025. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-5).
 
-
-
-
-
-
-
-</p><p>Together, we can make sure every child in Wales gets the education they deserve.</p>
+<span id="ref-6"></span>[6] Information Commissioner’s Office, [“Education information”](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/), updated Dec. 8, 2025. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
