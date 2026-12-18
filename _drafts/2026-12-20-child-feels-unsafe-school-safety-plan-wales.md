@@ -1025,7 +1025,7 @@ Reporting that a child feels unsafe does not automatically authorise an absence 
 
 Equally, attendance concerns should not prevent appropriate consideration of safeguarding, disability, health or unmet ALN.
 
-Where a child of compulsory school age cannot attend school, parents may need to discuss with the local authority whether its duties to arrange suitable education otherwise than at school are engaged under Section 19 of the Education Act 1996 [10](#ref-10).
+Under [Section 19A(1) of the Education Act 1996](https://www.legislation.gov.uk/ukpga/1996/56/section/19A), Welsh local authorities must arrange suitable education, at school or elsewhere, for compulsory-school-age children in their area who would otherwise miss out on suitable education because of illness, exclusion or another reason covered by the provision [10](#ref-10). Parents can ask the local authority whether this duty applies to their child's circumstances.
 
 This duty is not automatically triggered by every period of absence. Whether it applies depends on the child's circumstances and statutory requirements.
 
@@ -1131,7 +1131,7 @@ If a child is in immediate danger, contact the emergency services. Do not delay 
 
 <span id="ref-9"></span>[9] Welsh Government, [Toolkit for parents and carers of children with additional learning needs](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html).
 
-<span id="ref-10"></span>[10] UK Legislation, [Education Act 1996, Section 19](https://www.legislation.gov.uk/ukpga/1996/56/section/19).
+<span id="ref-10"></span>[10] UK Legislation, [Education Act 1996, Section 19A (Wales)](https://www.legislation.gov.uk/ukpga/1996/56/section/19A).
 
 <span id="ref-11"></span>[11] UK Legislation, [Coroners and Justice Act 2009, Section 62: possession of prohibited images of children](https://www.legislation.gov.uk/ukpga/2009/25/section/62).
 
