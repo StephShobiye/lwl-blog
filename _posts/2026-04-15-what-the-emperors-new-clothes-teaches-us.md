@@ -87,7 +87,7 @@ Over time, this can make something feel:
 Even when it does not feel right.
 
 We explored a different kind of pressure in our article on  
-[what The Fox and the Crow teaches us about praise and manipulation](https://blog.learnwithoutlimitscic.org/2026/04/what-the-fox-and-the-crow-teaches-us.html),  
+[what The Fox and the Crow teaches us about praise and manipulation]({% post_url 2026-04-15-what-the-fox-and-the-crow-teaches-us %}),  
 where influence comes through attention and approval.
 
 In this story, the pressure comes from the group.
