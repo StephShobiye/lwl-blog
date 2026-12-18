@@ -145,6 +145,8 @@ You might write:
 
 For preparation, see our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}), including practical barriers, young carers and agreeing actions.
 
+If a child says school feels unsafe, raise that concern separately from attendance recording. See [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) for ways to listen, request a written plan and agree follow-up.
+
 ## Keep the next step manageable
 
 Start with a short account of the difficulty, the help you are asking for and a date to review progress. Keep the current plan, relevant health advice, attendance queries and important correspondence together.
