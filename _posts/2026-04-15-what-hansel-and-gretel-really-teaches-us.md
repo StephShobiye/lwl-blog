@@ -151,7 +151,7 @@ Children and young people can be drawn towards something because it appears to o
 - safety  
 - certainty  
 
-This connects closely to [Little Red Riding Hood](https://blog.learnwithoutlimitscic.org/2026/04/what-little-red-riding-hood-actually-teaches-us.html), where danger does not always look dangerous, and to [The Fox and the Crow](https://blog.learnwithoutlimitscic.org/2026/04/what-the-fox-and-the-crow-teaches-us.html), where what seems kind may still have another purpose behind it.
+This connects closely to [Little Red Riding Hood]({% post_url 2026-04-14-little-red-riding-hood-safety-trust-hidden-intent %}), where danger does not always look dangerous, and to [The Fox and the Crow]({% post_url 2026-04-15-what-the-fox-and-the-crow-teaches-us %}), where what seems kind may still have another purpose behind it.
 
 ### Stage 5: the children are trapped
 
@@ -178,7 +178,7 @@ It resolves because something changes.
 
 Sometimes the answer is not greater resilience, but a change in what is being asked of the child, or a change in the environment itself.
 
-This links closely to [The Good Samaritan](https://blog.learnwithoutlimitscic.org/2026/04/what-the-good-samaritan-really-teaches-us.html), where real help changes what happens next.
+This links closely to [The Good Samaritan]({% post_url 2026-04-15-what-the-good-samaritan-really-teaches-us %}), where real help changes what happens next.
 
 ## Why this matters for children and young people
 
@@ -192,7 +192,7 @@ In these situations, behaviours such as withdrawal, masking, or distress are oft
 
 When a child feels unsafe or overwhelmed, their focus shifts to staying safe and reducing stress.
 
-This connects with [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/), where expectations continue even when something is not working.
+This connects with [The Emperor’s New Clothes]({% post_url 2026-04-15-what-the-emperors-new-clothes-teaches-us %}), where expectations continue even when something is not working.
 
 ## When the environment is the problem
 
