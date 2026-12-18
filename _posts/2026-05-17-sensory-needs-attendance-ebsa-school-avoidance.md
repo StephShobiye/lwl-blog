@@ -20,7 +20,7 @@ last_modified_at: 2026-12-18 12:00:00 +0000
 
 **Last reviewed and updated: 18 December 2026.**
 
-Updated clinical qualifications using RCOT’s March 2026 guidance, refreshed Welsh attendance and ALN references, and checked the series and practical support links.
+Updated clinical qualifications using RCOT’s March 2026 guidance, refreshed Welsh attendance and ALN references, and checked the series and practical support links. Added safeguarding guidance and a link to our school safety planning guide.
 
 *Learn Without Limits CIC - Sensory Needs and the ALN System - Article 6*
 
@@ -388,6 +388,8 @@ Useful questions include:
 In secondary school, this is harder because no one teacher sees the full day. As we explained in [Article 5 on sensory needs in secondary school]({% post_url 2026-05-12-sensory-needs-secondary-school-wales %}), where a child has a Teaching Assistant, that person may be well placed to notice patterns across the day. Where there is no TA, a named adult may need to coordinate information from the form tutor, head of year, ALNCo, pastoral lead, subject teachers and attendance staff.
 
 The key is that the attendance conversation should not become detached from the access conversation.
+
+Do not assume that distress is caused by sensory needs alone. If bullying, abuse or exploitation may be involved, seek appropriate safeguarding help promptly. Our [guide to requesting a practical school safety plan in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains how to agree protective arrangements, including for children who cannot reliably recognise danger or ask for help. If a child is in immediate danger, call 999.
 
 ## Occupational therapy and sensory approaches
 
@@ -814,7 +816,7 @@ For a manageable next step, use our [school meeting checklist]({% post_url 2026-
 
 ## Guidance disclaimer
 
-Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser. External resources and service eligibility may change; check directly with the relevant organisation before relying on its information or services.
 
 ## References
 
