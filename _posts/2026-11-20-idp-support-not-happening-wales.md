@@ -30,6 +30,8 @@ For an immediate safety or safeguarding concern, contact the setting’s safegua
 
 If a meeting is needed, our [attendance and ALN meeting checklist]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) helps you prepare the learner’s views, examples and agreed actions.
 
+Where the concern involves bullying, harassment or a child feeling unsafe, [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains how to ask for specific interim arrangements and safeguarding follow-up.
+
 ## 1. Aim for a shared solution
 
 Before the conversation, ask what your child or young person wants adults to understand and what they would like to change. They do not need to explain everything perfectly before you can raise a concern.
