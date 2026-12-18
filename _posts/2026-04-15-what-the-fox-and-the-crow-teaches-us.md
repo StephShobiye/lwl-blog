@@ -2,7 +2,7 @@
 layout: post
 title: "What The Fox and the Crow Teaches Us About Praise, Manipulation and Hidden Intent"
 date: 2026-04-14 09:00:00 +0100
-last_modified_at: 2026-04-14 09:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/04/what-the-fox-and-the-crow-teaches-us.html
 description: "A parent-focused look at how The Fox and the Crow helps children understand manipulation, flattery, hidden intent and why not all praise is safe."
 tags:
@@ -14,6 +14,8 @@ tags:
   - manipulation
   - emotional regulation
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Most of us were told that *The Fox and the Crow* is a story about vanity.
 
@@ -236,7 +238,7 @@ And that makes it harder to question what comes next.
 
 ### Why this matters
 
-None of these situations begin with something that looks clearly unsafe.
+Some of these situations begin without anything that looks clearly unsafe.
 
 They begin with:
 
@@ -407,3 +409,13 @@ For those living elsewhere in Wales, you can make the same request through your 
 ---
 
 *This article is part of our Stories Series, exploring how familiar stories can help home-educating families build literacy, safeguarding awareness and life skills.*
+
+## Putting the lesson into practice
+
+Praise alone is not evidence of grooming. Look at patterns of pressure, secrecy and boundary violations. Responsibility for exploitation always lies with the person causing harm.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
