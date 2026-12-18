@@ -19,6 +19,8 @@ IDPs must be reviewed at least every 12 months. Earlier review can be appropriat
 
 For a short preparation checklist, see [our school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}).
 
+If the learner feels unsafe, do not wait for the IDP review to raise the concern. See [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) for immediate steps and how to request a written safety plan.
+
 ## Before requesting a review
 
 Raise an emerging delivery problem early. An equipment fault or isolated cancellation may be resolved through a conversation without changing the plan.
