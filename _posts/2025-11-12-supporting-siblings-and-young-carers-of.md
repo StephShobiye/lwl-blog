@@ -78,7 +78,7 @@ If a child tells you they feel unsafe, see [our practical school safety planning
 
 Start with the council’s young carers or social services team. Services differ by area, age and assessed needs.
 
-[Carers Trust’s support finder](https://carers.org/help-for-carers/introduction) provides a route to current local organisations. Check coverage, referral arrangements and whether the service supports siblings, young carers or young adult carers. <span id="cite-7"></span>[[7]](#ref-7)
+[Carers Trust’s support finder](https://carers.org/help-for-carers/carer-services-near-you) provides a route to current local organisations. Check coverage, referral arrangements and whether the service supports siblings, young carers or young adult carers. <span id="cite-7"></span>[[7]](#ref-7)
 
 [Sibs](https://www.sibs.org.uk/) offers sibling-specific information, including YoungSibs resources and material for parents and professionals. Sibling support and young carer support overlap, but are not interchangeable. [[1]](#ref-1)
 
@@ -104,4 +104,4 @@ Learn Without Limits CIC provides general information and guidance only. This ar
 
 <span id="ref-6"></span>[6] Welsh Government, [“Rights, respect, equality: guidance for parents and carers”](https://www.gov.wales/rights-respect-equality-guidance-parents-and-carers-html), updated Nov. 16, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
 
-<span id="ref-7"></span>[7] Carers Trust, [“Help for carers and local support finder”](https://carers.org/help-for-carers/introduction). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
+<span id="ref-7"></span>[7] Carers Trust, [“Help for carers and local support finder”](https://carers.org/help-for-carers/carer-services-near-you). [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
