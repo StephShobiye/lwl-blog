@@ -1112,7 +1112,7 @@ If a child is in immediate danger, contact the emergency services. Do not delay 
 ## References and statutory guidance
 {: #references}
 
-<span id="ref-1"></span>[1] Welsh Government, [Keeping Learners Safe: statutory guidance](https://www.gov.wales/keeping-learners-safe).
+<span id="ref-1"></span>[1] Welsh Government, [Keeping Learners Safe: statutory guidance](https://www.gov.wales/keeping-learners-safe). Last updated 16 December 2026 (document checked by LWL editor).
 
 <span id="ref-2"></span>[2] Welsh Government, [Understanding person-centred practice in the ALN system: a guide for parents and carers](https://www.gov.wales/understanding-person-centred-practice-pcp-additional-learning-needs-aln-system-guide-parents-html).
 
