@@ -2,11 +2,15 @@
 layout: post
 title: "School Attendance in Wales When Everyone Has an Opinion"
 date: 2026-10-18 10:00:00 +0100
-last_modified_at: 2026-10-18 10:00:00 +0100
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2026/10/school-attendance-wales-everyone-has-an-opinion.html
 categories: ["ALN", "Wales", "Attendance", "Education", "Parent Support", "EBSA", "Evidence"]
 excerpt: "An evidence-informed guide for Welsh ALN families navigating school attendance pressure, teenage friendships, parent communities and extended-family expectations, with practical questions for making informed choices and securing support."
 ---
+
+**Last reviewed and updated: 18 December 2026.**
+
+Reviewed the original research and Welsh attendance sources, clarified the limits of the evidence, updated publication details and added clickable citations and links to practical LWL guidance.
 
 Part of the Learn Without Limits CIC knowledge base for ALN families in Wales.
 
@@ -52,7 +56,7 @@ This is a possible pattern to investigate, not a proven sequence explaining ever
 
 Accurate records and follow-up remain important. The question is what happens after a difficulty has been identified.
 
-Our earlier article, [When Everyone Is Acting Rationally, and Children Are Still Harmed](https://blog.learnwithoutlimitscic.org/2026/01/when-everyone-is-acting-rationally-and.html), explores how organisational processes can produce harmful outcomes even where individuals are trying to fulfil their roles.
+Our earlier article, [When Everyone Is Acting Rationally, and Children Are Still Harmed]({% post_url 2026-01-20-when-everyone-is-acting-rationally-and %}), explores how organisational processes can produce harmful outcomes even where individuals are trying to fulfil their roles.
 
 For attendance work, useful scrutiny includes asking whether the process itself has become another barrier to communication or progress.
 
@@ -60,15 +64,15 @@ For attendance work, useful scrutiny includes asking whether the process itself 
 
 The research gives us reasons to take relationships seriously, but it does not establish one approach that reliably works for every child.
 
-A substantial 2026 systematic review involving Swansea University researchers examined 61 articles reporting 57 randomised trials. Parental engagement interventions produced small average improvements in attendance, particularly among younger children. These interventions included attendance messages and more involved family support. Most trials were conducted in the United States. [1]
+A substantial 2026 systematic review involving Swansea University researchers examined 61 articles reporting 57 randomised trials. Parental engagement interventions produced small average improvements in attendance, particularly among younger children. These interventions included attendance messages and more involved family support. Most trials were conducted in the United States. <span id="cite-1"></span>[[1]](#ref-1)
 
 That finding challenges the idea that attendance communication is inherently harmful. Accurate, relevant information can help.
 
-It does not prove that trusting relationships alone produced the improvement, or that sending more messages will help a family whose difficulties remain unresolved. The interventions differed, and results varied considerably.
+It does not prove that trusting relationships alone produced the improvement, or that sending more messages will help a family whose difficulties remain unresolved. The interventions differed, and results varied considerably. The authors rated the certainty of evidence for the small overall attendance effects as very low, so this is a reason to test and review an approach carefully, rather than promise it will work.
 
-A 2025 UK review focused specifically on school-partnered approaches to emotionally based school avoidance. Only five studies remained after quality assessment. The authors could not establish intervention effectiveness because the evidence was too limited and methodologically weak. A punitive educational culture was a recurring theme in the studies reviewed. [2]
+A 2025 UK review focused specifically on school-partnered approaches to emotionally based school avoidance. Only five studies remained after quality assessment. The authors could not establish intervention effectiveness because the evidence was too limited and methodologically weak. A punitive educational culture was a recurring theme in the studies reviewed. <span id="cite-2"></span>[[2]](#ref-2)
 
-A separate 2026 review of 37 studies highlighted family–school partnerships, parental agency, relationships and access to support. [3]
+A separate 2026 review of 37 studies highlighted family–school partnerships, parental agency, relationships and access to support. Most of those studies were also from the United States, which limits direct conclusions about Welsh services. <span id="cite-3"></span>[[3]](#ref-3)
 
 These findings support careful collaboration and evaluation. Neither a firm instruction to attend nor a compassionate description of an intervention establishes that it will address a particular child’s difficulty.
 
@@ -76,13 +80,13 @@ These findings support careful collaboration and evaluation. Neither a firm inst
 
 If attendance difficulty involves bullying, sensory overload, inaccessible learning or unmet health needs, reminders cannot resolve those barriers by themselves.
 
-A 2025 UK study interviewed 30 neurodivergent young people experiencing school distress and attendance difficulties. They described interacting problems involving sensory differences, uncertainty, social challenges and poor understanding of neurodivergence. Some wanted to attend and learn but struggled with the environment. [4]
+A 2025 UK study interviewed 30 neurodivergent young people experiencing school distress and attendance difficulties. They described interacting problems involving sensory differences, uncertainty, social challenges and poor understanding of neurodivergence. Some wanted to attend and learn but struggled with the environment. <span id="cite-4"></span>[[4]](#ref-4)
 
 The study helps explain why adults need to hear directly from children wherever possible. It does not mean every young person will offer a clear explanation immediately.
 
 A child might communicate through conversation, writing or pictures. Changes in behaviour and observations over time may also help adults understand their experience. What happens before school, during the day and afterwards all deserves attention.
 
-Our article [Sensory Needs, Attendance, EBSA and School Avoidance: When Won’t Attend May Mean Can’t Access](https://blog.learnwithoutlimitscic.org/sensory-needs-attendance-ebsa-school-avoidance/) explores this distinction.
+Our article [Sensory Needs, Attendance, EBSA and School Avoidance: When Won’t Attend May Mean Can’t Access]({% post_url 2026-05-17-sensory-needs-attendance-ebsa-school-avoidance %}) explores this distinction.
 
 A useful plan identifies the difficulty, what will change, who will act and when progress will be reviewed. It should distinguish between support discussed, support offered and support received.
 
@@ -104,17 +108,19 @@ Record what each service will do, alongside any agreed family actions. If suppor
 
 Trust does not have to be restored before practical work can begin. Delivering a clear promise, reporting honestly when something cannot happen and following up an unresolved problem give people something concrete on which to rebuild.
 
+Our guide to [preparing for a school meeting about attendance and ALN]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) includes practical ways to gather the child’s views, agree responsibilities and follow up.
+
 ## Teenage friendships can pull in different directions
 
 Friendships deserve attention without becoming an easy explanation for absence.
 
 Researchers distinguish between **selection**, where young people choose friends with similar experiences or behaviour, and **influence**, where their behaviour changes through those relationships.
 
-A longitudinal study of 342 adolescents aged 14–15 found evidence of both processes in unexplained absence. [5]
+A longitudinal study of 342 adolescents aged 14–15 found evidence of both processes in unexplained absence. <span id="cite-5"></span>[[5]](#ref-5)
 
 Similar attendance within a friendship group therefore cannot automatically be attributed to one child influencing the others. Young people may already share difficulties or experiences that help explain why they became friends.
 
-Friendship can also support attendance. A Finnish study of 838 pupils, published in 2026, found that greater perceived closeness with best friends at school was associated with less truancy at both measurement points during the first year of lower secondary school. Other findings varied by absence type and time of year. [6]
+Friendship can also support attendance. A Finnish study of 838 pupils, published in 2026, found that greater perceived closeness with best friends at school was associated with less truancy at both measurement points during the first year of lower secondary school. Other findings varied by absence type and time of year. <span id="cite-6"></span>[[6]](#ref-6)
 
 These studies help us ask better questions about friendships. They cannot determine why a particular Welsh child with ALN is absent.
 
@@ -127,13 +133,13 @@ Helpful questions might include:
 - If the original difficulty were resolved, would you want to attend?
 - What would help you stay connected to friends while taking your next step?
 
-Our article [Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11](https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/) considers the wider environment around those relationships.
+Our article [Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11]({% post_url 2026-05-12-sensory-needs-secondary-school-wales %}) considers the wider environment around those relationships.
 
 Supporting independence should include helping a young person maintain safe connections, particularly when their next step differs from their friends’.
 
 ## Parents need support and room to disagree
 
-A 2025 study involving 947 parents of children with current or previous school distress, alongside comparison groups, documented substantial strain and experiences of blame or disbelief. Online support groups were the most consistent source of support identified by parents experiencing school distress. [7]
+A 2025 study involving 947 parents of children with current or previous school distress, alongside comparison groups, documented substantial strain and experiences of blame or disbelief. Online support groups were the most consistent source of support identified by parents experiencing school distress. <span id="cite-7"></span>[[7]](#ref-7)
 
 Peer support can provide understanding, practical suggestions and questions a parent had not considered. For someone who feels repeatedly dismissed, being believed can matter enormously.
 
@@ -150,7 +156,7 @@ Whether advice comes from a local parent group, a conversation at the school gat
 
 These are suggestions for assessing advice, rather than findings from a study of parent-group influence. They apply to LWL too.
 
-[Where to Go for ALN Help in Wales: A Parent Route-Map](https://blog.learnwithoutlimitscic.org/2026/07/where-to-go-for-aln-help-wales.html) explains how peer support, official services, advocacy and specialist advice can contribute in different ways.
+[Where to Go for ALN Help in Wales: A Parent Route-Map]({% post_url 2026-07-21-where-to-go-for-aln-help-wales %}) explains how peer support, official services, advocacy and specialist advice can contribute in different ways.
 
 ## When the pressure comes from your own family
 
@@ -244,15 +250,15 @@ Progress should be considered against the child’s starting point. Alongside at
 
 A reassuring attendance figure should not end that enquiry. Nor should continuing absence mean other improvements are ignored. The review needs to identify what remains unresolved and what action follows.
 
-Our guides to [Types of Educational Provision in Wales for ALN Pupils](https://blog.learnwithoutlimitscic.org/2026/07/types-educational-provision-wales-aln-pupils.html) and [EOTAS vs Home Education in Wales](https://blog.learnwithoutlimitscic.org/2026/03/eotas-vs-home-education-wales.html) explain different arrangements.
+Our guides to [Types of Educational Provision in Wales for ALN Pupils]({% post_url 2026-07-21-types-educational-provision-wales-aln-pupils %}) and [EOTAS vs Home Education in Wales]({% post_url 2026-03-28-eotas-vs-home-education-wales %}) explain different arrangements.
 
 Sometimes a family is choosing between inadequate options because suitable provision is unavailable. That is a service problem requiring action, not evidence that the parent has failed to choose well.
 
 ## What should institutions change?
 
-Welsh Government’s attendance guidance recognises engagement, relationships and responses adapted to children and families. [8]
+Welsh Government’s attendance guidance recognises engagement, relationships and responses adapted to children and families. <span id="cite-8"></span>[[8]](#ref-8)
 
-Estyn’s September 2026 review of Education Welfare Services identifies the value of relationships and early support, alongside capacity and funding problems. It reports variable and often limited impact from enforcement where absence involved complex circumstances, wellbeing concerns or what the report calls “entrenched disengagement”. [9]
+Estyn’s September 2026 review of Education Welfare Services identifies the value of relationships and early support, alongside capacity and funding problems. It reports variable and often limited impact from enforcement where absence involved complex circumstances, wellbeing concerns or what the report calls “entrenched disengagement”. <span id="cite-9"></span>[[9]](#ref-9)
 
 Reduced contact alone cannot explain why a family has disengaged. Their experience of previous contact should inform the response.
 
@@ -273,7 +279,7 @@ Estyn can evaluate and report. Schools, local authorities and other services hav
 
 Where several services are involved, LWL believes families should know who is coordinating the plan, which actions belong to each service and how outstanding actions will be escalated.
 
-Welsh Government has accepted recommendations to consolidate attendance guidance and strengthen data systems. Sustainable multi-year funding was accepted in principle. [10] The practical test is what families receive.
+Welsh Government has accepted recommendations to consolidate attendance guidance and strengthen data systems. Sustainable multi-year funding was accepted in principle. <span id="cite-10"></span>[[10]](#ref-10) The practical test is what families receive.
 
 If formal correspondence arrives, seek advice promptly about the document and its deadlines. Asking for support does not suspend a formal process.
 
@@ -292,48 +298,50 @@ Parents should be supported to question advice and reconsider options. That incl
 
 ## A note on the evidence
 
-Recent publication does not always mean recently collected evidence. Reference [1] searched new research up to October 2024 and incorporated earlier trials. Reference [6] used Finnish data collected in 2015–2016.
+Recent publication does not always mean recently collected evidence. Reference [[1]](#ref-1) searched new research up to October 2024 and incorporated earlier trials. Reference [[6]](#ref-6) used Finnish data collected in 2015–2016.
 
-Interview and parent-experience studies explain experiences but cannot establish their prevalence across all families. Reference [7] used a self-selected online sample and included retrospective accounts. Observational friendship studies cannot eliminate every alternative explanation.
+Interview and parent-experience studies explain experiences but cannot establish their prevalence across all families. Reference [[7]](#ref-7) used a self-selected online sample and included retrospective accounts. Observational friendship studies cannot eliminate every alternative explanation.
 
 The sections on rebuilding trust, assessing advice, family expectations and reviewing plans offer LWL’s practical recommendations. They should not be read as evidence that a particular family relationship causes absence or that a proposed approach is proven to work.
 
-## References
-
-[1] J. Strelitz *et al.*, “Interventions to improve school attendance: A systematic review and meta-analysis of evidence from randomised controlled trials,” *Journal of Epidemiology and Community Health*, published online, 2026, doi: [10.1136/jech-2025-225671](https://doi.org/10.1136/jech-2025-225671).
-
-[2] C. McDonald and A. Pervez, “School partnered approaches to emotionally based school avoidance in UK primary and secondary school-age learners: A systematic review,” *British Educational Research Journal*, vol. 51, no. 6, pp. 2871–2892, 2025, doi: [10.1002/berj.4205](https://doi.org/10.1002/berj.4205).
-
-[3] T. J. Hidajat, T.-A. Nguyen, E. J. Edwards, D. Lynch, and A. Carroll, “Family–school partnership initiatives to improve student attendance: A systematic review,” *Review of Education*, vol. 14, no. 2, Art. no. e70175, 2026, doi: [10.1002/rev3.70175](https://doi.org/10.1002/rev3.70175).
-
-[4] C. Fielding, A. Streeter, D. M. Riby, and M. Hanley, “Neurodivergent pupils’ experiences of school distress and attendance difficulties,” *Neurodiversity*, 2025, doi: [10.1177/27546330251327056](https://doi.org/10.1177/27546330251327056).
-
-[5] J. A. Rambaran, A. Hopmeyer, D. Schwartz, C. Steglich, D. Badaly, and R. Veenstra, “Academic functioning and peer influences: A short-term longitudinal study of network–behavior dynamics in middle adolescence,” *Child Development*, vol. 88, no. 2, pp. 523–543, 2017, doi: [10.1111/cdev.12611](https://doi.org/10.1111/cdev.12611).
-
-[6] J. Pelkonen, T. Virtanen, and N. Kiuru, “Associations between school absences and peer relationships after transition to lower secondary school,” *European Journal of Psychology of Education*, vol. 41, Art. no. 85, 2026, doi: [10.1007/s10212-026-01144-8](https://doi.org/10.1007/s10212-026-01144-8).
-
-[7] S. L. Mullally and S. E. Connolly, “‘I felt shamed and blamed’: An exploration of the parental lived experience of school distress,” *Frontiers in Psychiatry*, vol. 16, Art. no. 1489316, 2025, doi: [10.3389/fpsyt.2025.1489316](https://doi.org/10.3389/fpsyt.2025.1489316).
-
-[8] Welsh Government, *Belonging, engaging and participating: Guidance on improving learner engagement and attendance*, guidance document 293/2023, Oct. 2023. [Online]. Available: [Welsh Government guidance](https://www.gov.wales/sites/default/files/publications/2023-10/improving-school-attendance-guidance_0.pdf). Accessed: Oct. 18, 2026.
-
-[9] Estyn, “Education Welfare Services: The effectiveness of the support that the Education Welfare Service (EWS) provides to schools and parents/carers to tackle persistent absenteeism,” Sep. 2026. [Online]. Available: [Estyn review](https://estyn.gov.wales/improvement-resources/education-welfare-services-the-effectiveness-of-the-support-that-the-education-welfare-service-ews-provides-to-schools-and-parents-carers-to-tackle-persistent-absenteeism/). Accessed: Oct. 18, 2026.
-
-[10] Welsh Government, “Evaluation of Education Welfare Service (EWS) Support for Persistent Absence: Welsh Government response,” Sep. 23, 2026. [Online]. Available: [Welsh Government response](https://www.gov.wales/evaluation-education-welfare-service-ews-support-persistent-absence-welsh-government-response-html). Accessed: Oct. 18, 2026.
-
 ## More from LWL on attendance and education options in Wales
 
-- [Attendance Guidance for Families in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-guidance-for-families-in.html) considers attendance in the context of children’s health and support needs.
+- [Attendance Guidance for Families in Wales]({% post_url 2026-01-08-attendance-guidance-for-families-in %}) considers attendance in the context of children’s health and support needs.
 
-- [Attendance Warnings, Fines and Prosecution in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-warnings-fines-and.html) provides background for families receiving formal correspondence.
+- [Preparing for a School Meeting About Attendance and ALN]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) offers a practical way to agree actions and follow-up.
 
-- [Sensory Needs, Attendance, EBSA and School Avoidance](https://blog.learnwithoutlimitscic.org/sensory-needs-attendance-ebsa-school-avoidance/) explores barriers that attendance figures alone cannot explain.
+- [Sensory Needs, Attendance, EBSA and School Avoidance]({% post_url 2026-05-17-sensory-needs-attendance-ebsa-school-avoidance %}) explores barriers that attendance figures alone cannot explain.
 
-- [Flexi-Schooling in Wales: 2026 Update for ALN Families](https://blog.learnwithoutlimitscic.org/2026/07/flexi-schooling-wales-2026-update-aln-families.html) explores the arrangement and questions families should consider.
+- [Flexi-Schooling in Wales: 2026 Update for ALN Families]({% post_url 2026-07-21-flexi-schooling-wales-2026-update-aln-families %}) explores the arrangement and questions families should consider.
 
-- [EOTAS vs Home Education in Wales](https://blog.learnwithoutlimitscic.org/2026/03/eotas-vs-home-education-wales.html) explains why these routes should not be treated as interchangeable.
+- [EOTAS vs Home Education in Wales]({% post_url 2026-03-28-eotas-vs-home-education-wales %}) explains why these routes should not be treated as interchangeable.
 
-- [Types of Educational Provision in Wales for ALN Pupils](https://blog.learnwithoutlimitscic.org/2026/07/types-educational-provision-wales-aln-pupils.html) explains provision types and the responsibilities attached to them.
+- [Types of Educational Provision in Wales for ALN Pupils]({% post_url 2026-07-21-types-educational-provision-wales-aln-pupils %}) explains provision types and the responsibilities attached to them.
 
-- [Where to Go for ALN Help in Wales: A Parent Route-Map](https://blog.learnwithoutlimitscic.org/2026/07/where-to-go-for-aln-help-wales.html) outlines routes to information, support, advocacy and specialist advice.
+- [Where to Go for ALN Help in Wales: A Parent Route-Map]({% post_url 2026-07-21-where-to-go-for-aln-help-wales %}) outlines routes to information, support, advocacy and specialist advice.
 
-*This article provides general information about education in Wales, not individual legal or clinical advice.*
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
+
+## References
+
+<span id="ref-1"></span>[1] J. Strelitz *et al.*, [“Interventions to improve school attendance: A systematic review and meta-analysis of evidence from randomised controlled trials”](https://doi.org/10.1136/jech-2025-225671), *Journal of Epidemiology and Community Health*, vol. 80, no. 12, pp. 990–1000, 2026, doi: 10.1136/jech-2025-225671. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
+
+<span id="ref-2"></span>[2] C. McDonald and A. Pervez, [“School partnered approaches to emotionally based school avoidance in UK primary and secondary school-age learners: A systematic review”](https://doi.org/10.1002/berj.4205), *British Educational Research Journal*, vol. 51, no. 6, pp. 2871–2892, 2025, doi: 10.1002/berj.4205. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
+
+<span id="ref-3"></span>[3] T. J. Hidajat, T.-A. Nguyen, E. J. Edwards, D. Lynch, and A. Carroll, [“Family–school partnership initiatives to improve student attendance: A systematic review”](https://doi.org/10.1002/rev3.70175), *Review of Education*, vol. 14, no. 2, Art. no. e70175, 2026, doi: 10.1002/rev3.70175. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
+
+<span id="ref-4"></span>[4] C. Fielding, A. Streeter, D. M. Riby, and M. Hanley, [“Neurodivergent pupils’ experiences of school distress and attendance difficulties”](https://doi.org/10.1177/27546330251327056), *Neurodiversity*, 2025, doi: 10.1177/27546330251327056. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
+
+<span id="ref-5"></span>[5] J. A. Rambaran, A. Hopmeyer, D. Schwartz, C. Steglich, D. Badaly, and R. Veenstra, [“Academic functioning and peer influences: A short-term longitudinal study of network–behavior dynamics in middle adolescence”](https://doi.org/10.1111/cdev.12611), *Child Development*, vol. 88, no. 2, pp. 523–543, 2017, doi: 10.1111/cdev.12611. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-5).
+
+<span id="ref-6"></span>[6] J. Pelkonen, T. Virtanen, and N. Kiuru, [“Associations between school absences and peer relationships after transition to lower secondary school”](https://doi.org/10.1007/s10212-026-01144-8), *European Journal of Psychology of Education*, vol. 41, Art. no. 85, 2026, doi: 10.1007/s10212-026-01144-8. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-6).
+
+<span id="ref-7"></span>[7] S. L. Mullally and S. E. Connolly, [“‘I felt shamed and blamed’: An exploration of the parental lived experience of school distress”](https://doi.org/10.3389/fpsyt.2025.1489316), *Frontiers in Psychiatry*, vol. 16, Art. no. 1489316, 2025, doi: 10.3389/fpsyt.2025.1489316. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-7).
+
+<span id="ref-8"></span>[8] Welsh Government, [“Belonging, engaging and participating: Guidance on improving learner engagement and attendance”](https://www.gov.wales/sites/default/files/publications/2023-10/improving-school-attendance-guidance_0.pdf), guidance document 293/2023, Oct. 2023. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-8).
+
+<span id="ref-9"></span>[9] Estyn, [“Education Welfare Services: The effectiveness of the support that the Education Welfare Service (EWS) provides to schools and parents/carers to tackle persistent absenteeism”](https://estyn.gov.wales/improvement-resources/education-welfare-services-the-effectiveness-of-the-support-that-the-education-welfare-service-ews-provides-to-schools-and-parents-carers-to-tackle-persistent-absenteeism/), Sep. 16, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-9).
+
+<span id="ref-10"></span>[10] Welsh Government, [“Evaluation of Education Welfare Service (EWS) Support for Persistent Absence: Welsh Government response”](https://www.gov.wales/evaluation-education-welfare-service-ews-support-persistent-absence-welsh-government-response-html), Sep. 23, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-10).
