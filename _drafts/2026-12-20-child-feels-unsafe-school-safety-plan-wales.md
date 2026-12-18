@@ -1107,6 +1107,8 @@ Parents, carers and guardians should seek appropriate legal, professional and cl
 
 Legislation, statutory guidance and service eligibility may change. Families should consult current official guidance and seek suitably qualified advice when making significant decisions about their child's education, health, welfare or legal rights.
 
+External links are provided for information and signposting. Third-party websites, resources, contact details and service eligibility may change, and we cannot guarantee that every link remains current or accessible. Please check directly with the relevant organisation before relying on its information or services. If you notice a broken link or outdated information, please let Learn Without Limits CIC know so we can review it.
+
 If a child is in immediate danger, contact the emergency services. Do not delay reporting a safeguarding concern while seeking advice or pursuing a school complaints process.
 
 [Back to contents](#contents)
