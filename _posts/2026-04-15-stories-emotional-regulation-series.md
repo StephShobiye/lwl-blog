@@ -67,7 +67,7 @@ Each story focuses on a different core life skill.
 
 ![Red hood folded neatly on a surface](/assets/images/stories/story-red-riding-hood-lwl.webp)
 
-[Read the full article](/2026/04/what-little-red-riding-hood-actually-teaches-us.html)
+[Read the full article]({% post_url 2026-04-14-little-red-riding-hood-safety-trust-hidden-intent %})
 
 ---
 
@@ -76,7 +76,7 @@ Each story focuses on a different core life skill.
 
 ![Megaphone lying on sandy ground representing communication and voice](/assets/images/stories/story-wolf-lwl.webp)
 
-[Read the full article](/2026/04/14/what-the-boy-who-cried-wolf-teaches-us/)
+[Read the full article]({% post_url 2026-04-15-what-the-boy-who-cried-wolf-teaches-us %})
 
 ---
 
@@ -85,7 +85,7 @@ Each story focuses on a different core life skill.
 
 ![Clothes hanger against a blue background symbolising absence and perception](/assets/images/stories/story-emperor-lwl.webp)
 
-[Read the full article](/2026/04/14/what-the-emperors-new-clothes-teaches-us/)
+[Read the full article]({% post_url 2026-04-15-what-the-emperors-new-clothes-teaches-us %})
 
 ---
 
@@ -94,7 +94,7 @@ Each story focuses on a different core life skill.
 
 ![Piece of cheese on a plate symbolising temptation and manipulation](/assets/images/stories/story-fox-crow-lwl.webp)
 
-[Read the full article](/2026/04/what-the-fox-and-the-crow-teaches-us.html)
+[Read the full article]({% post_url 2026-04-15-what-the-fox-and-the-crow-teaches-us %})
 
 ---
 
@@ -103,7 +103,7 @@ Each story focuses on a different core life skill.
 
 ![Hand offering a bottle of water to another hand](/assets/images/stories/story-good-samaritan-lwl.webp)
 
-[Read the full article](/2026/04/what-the-good-samaritan-really-teaches-us.html)
+[Read the full article]({% post_url 2026-04-15-what-the-good-samaritan-really-teaches-us %})
 
 ---
 
@@ -112,7 +112,7 @@ Each story focuses on a different core life skill.
 
 ![Breadcrumb on a forest path symbolising navigation and decision making](/assets/images/stories/story-hansel-gretel-lwl.webp)
 
-[Read the full article](/2026/04/what-hansel-and-gretel-really-teaches-us.html)
+[Read the full article]({% post_url 2026-04-15-what-hansel-and-gretel-really-teaches-us %})
 
 ---
 
