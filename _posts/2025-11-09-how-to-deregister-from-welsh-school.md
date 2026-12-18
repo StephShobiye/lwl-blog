@@ -20,6 +20,8 @@ Section 7 of the Education Act 1996 requires parents of children of compulsory s
 
 If unmet needs, bullying or illness are driving the decision, consider whether school support or local authority provision needs attention first. Our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) can help you prepare. You do not have to remain in an unsafe situation while exploring options.
 
+If a child reports bullying or feels unsafe, [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}) explains how to raise the concern and seek practical safety arrangements while considering educational options.
+
 ## Check the school type and any existing order
 
 For an ordinary mainstream-school case, regulation 8(1)(d) of the Education (Pupil Registration) (Wales) Regulations 2010 concerns deletion where a child has ceased attending and the school has received written notification that the child is receiving education otherwise than at school.
