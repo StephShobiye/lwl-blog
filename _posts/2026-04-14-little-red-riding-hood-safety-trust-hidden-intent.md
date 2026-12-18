@@ -43,7 +43,7 @@ They were one of the ways adults taught:
 - how to respond when something does not feel quite right  
 
 We explored this more in our earlier post on  
-[why stories still matter for children and emotional regulation](https://blog.learnwithoutlimitscic.org/2026/01/why-stories-still-matter-for-children.html).
+[why stories still matter for children and emotional regulation]({% post_url 2026-01-20-why-stories-still-matter-for-children %}).
 
 If we lose that layer, we lose one of the simplest ways to help children understand the world safely.
 
@@ -128,7 +128,7 @@ County lines is a form of criminal exploitation where young people are used to m
 
 The same pattern also applies to **radicalisation**.
 
-Recruitment does not always begin with obvious hostility. They are often drawn in gradually through:
+Recruitment does not always begin with obvious hostility. Young people may be drawn in gradually through:
 
 - shared interests  
 - online spaces  
@@ -175,7 +175,7 @@ We explore this further in
 
 ## Understanding how children respond under pressure
 
-When people feel unsafe or overwhelmed, people may respond in different ways, sometimes described as:
+When people feel unsafe or overwhelmed, they may respond in different ways, sometimes described as:
 
 - fight  
 - flight  
