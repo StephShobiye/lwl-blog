@@ -36,6 +36,8 @@ Ask what has been tried already and why this particular proposal is appropriate.
 
 Our [school meeting guide]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}) can help you prepare.
 
+Where bullying or fear is affecting attendance, see [our practical school safety planning guide]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). Reducing hours alone will not resolve an underlying safety concern.
+
 ## Agree a written plan
 
 LWL suggests checking:
