@@ -2,7 +2,7 @@
 layout: post
 title: "What Little Red Riding Hood Actually Teaches Us About Safety, Trust and Hidden Intent"
 date: 2026-04-14 18:00:00 +0100
-last_modified_at: 2026-04-14 18:00:00 +0100
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/04/what-little-red-riding-hood-actually-teaches-us.html
 description: "A parent-focused look at what Little Red Riding Hood really teaches about trust, hidden intent, fawning, masking, safeguarding and why stories still matter for ALN and neurodivergent children."
 tags:
@@ -14,6 +14,8 @@ tags:
   - stories
   - emotional regulation
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 Most of us grew up with the story of *Little Red Riding Hood*.
 
@@ -102,7 +104,7 @@ This pattern shows up in:
 - “helpful” people who gradually become controlling  
 - **cuckooing**, where criminals take over the home of a vulnerable person and use it for illegal activity  
 
-None of these situations start with obvious danger.
+Some of these situations do not start with obvious danger.
 
 They start with:
 
@@ -126,7 +128,7 @@ County lines is a form of criminal exploitation where young people are used to m
 
 The same pattern also applies to **radicalisation**.
 
-Young people are not recruited through obvious hostility. They are often drawn in gradually through:
+Recruitment does not always begin with obvious hostility. They are often drawn in gradually through:
 
 - shared interests  
 - online spaces  
@@ -173,7 +175,7 @@ We explore this further in
 
 ## Understanding how children respond under pressure
 
-When people feel unsafe or overwhelmed, the body tends to react in one of four ways:
+When people feel unsafe or overwhelmed, people may respond in different ways, sometimes described as:
 
 - fight  
 - flight  
@@ -395,4 +397,14 @@ If you would like to explore the story with your child, a familiar Ladybird edit
 For families who cannot easily get to a library, a free version is available via Project Gutenberg:  
 [Free Little Red Riding Hood via Project Gutenberg](https://www.gutenberg.org/ebooks/31868)
 
-We will also be asking Swansea Libraries to stock all the books in this series so families can access them more easily. For Parents outside the Swansea Council area you can ask your own Council-run library service to do the same :) 
+We will also be asking Swansea Libraries to stock all the books in this series so families can access them more easily. For Parents outside the Swansea Council area you can ask your own Council-run library service to do the same :)
+
+## Putting the lesson into practice
+
+A child may not experience a warning feeling or recognise hidden intent. Familiarity and apparent kindness are not guarantees of safety. Adults must act on concerns without expecting children to identify danger first.
+
+For practical safeguarding advice, see our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999. Report suspected abuse or exploitation promptly to appropriate safeguarding services.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
