@@ -72,7 +72,7 @@ They were a way of helping children understand:
 - how to recognise when something is not quite right  
 
 We explored this more in our earlier post on  
-[why stories still matter for children and emotional regulation](https://blog.learnwithoutlimitscic.org/2026/01/why-stories-still-matter-for-children.html).
+[why stories still matter for children and emotional regulation]({% post_url 2026-01-20-why-stories-still-matter-for-children %}).
 
 ---
 
@@ -111,7 +111,7 @@ It may come with:
 We see a similar pattern in situations where something appears safe or positive on the surface, but has a different intention underneath.
 
 We explored this in our article on  
-[what Little Red Riding Hood teaches us about safety and hidden intent](https://blog.learnwithoutlimitscic.org/2026/04/what-little-red-riding-hood-actually-teaches-us.html).
+[what Little Red Riding Hood teaches us about safety and hidden intent]({% post_url 2026-04-14-little-red-riding-hood-safety-trust-hidden-intent %}).
 
 ---
 
