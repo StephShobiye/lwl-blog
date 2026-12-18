@@ -131,11 +131,11 @@ This can be particularly important for children who have been taught to be polit
 
 This connects closely to the other stories in this series.
 
-In [Little Red Riding Hood](https://blog.learnwithoutlimitscic.org/2026/04/what-little-red-riding-hood-actually-teaches-us.html), danger does not always look dangerous.
+In [Little Red Riding Hood]({% post_url 2026-04-14-little-red-riding-hood-safety-trust-hidden-intent %}), danger does not always look dangerous.
 
-In [The Fox and the Crow](https://blog.learnwithoutlimitscic.org/2026/04/what-the-fox-and-the-crow-teaches-us.html), not all attention or praise is safe.
+In [The Fox and the Crow]({% post_url 2026-04-15-what-the-fox-and-the-crow-teaches-us %}), not all attention or praise is safe.
 
-In [The Emperor’s New Clothes](https://blog.learnwithoutlimitscic.org/2026/04/14/what-the-emperors-new-clothes-teaches-us/), people may stay silent even when something is wrong.
+In [The Emperor’s New Clothes]({% post_url 2026-04-15-what-the-emperors-new-clothes-teaches-us %}), people may stay silent even when something is wrong.
 
 The Good Samaritan adds another important layer:
 
