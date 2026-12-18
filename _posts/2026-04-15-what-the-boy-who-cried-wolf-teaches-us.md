@@ -316,7 +316,7 @@ If anything in this article feels relevant, support is available through:
 
 ## If you want to revisit the story together
 
-[A simple children’s edition is available here](https://www.amazon.co.uk/dp/0241475554)
+[The Boy Who Shouted Wolf (Ladybird Readers)](https://www.ladybirdeducation.co.uk/ladybird-books/the-boy-who-cried-wolf/)
 
 [A free collection of Aesop’s fables, including The Boy Who Cried Wolf, is available via Project Gutenberg](https://www.gutenberg.org/files/21/21-h/21-h.htm)
 
