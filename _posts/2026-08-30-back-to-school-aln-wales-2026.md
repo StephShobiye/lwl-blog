@@ -2,7 +2,7 @@
 layout: post
 title: "Back to School with ALN in Wales: What Parents Should Check in the First Few Weeks"
 date: 2026-08-30 22:15:00 +0100
-last_modified_at: 2026-08-30 22:15:00 +0100
+last_modified_at: 2026-12-18 12:00:00 +0000
 permalink: /2026/08/back-to-school-aln-wales-2026.html
 categories:
   - ALN
@@ -13,7 +13,11 @@ categories:
 excerpt: "A practical back-to-school guide for Welsh ALN families covering IDPs, sensory needs, attendance, transport, health, communication diaries, peer support and what to check in the first few weeks."
 ---
 
-Part of the Learn Without Limits CIC knowledge base for ALN families in Wales.
+**Last reviewed and updated: 18 December 2026.**
+
+Added current source references and meeting preparation links, clarified the use of observation records, and refreshed time-sensitive community and events information.
+
+Part of the Learn Without Limits CIC knowledge base for ALN families in Wales. Although written for the start of the school year, these checks can also help after a new term, placement or timetable change.
 
 ![A welcoming Welsh school entrance on an autumn morning, with a child arriving with a parent and being greeted by a teacher. Sensory ear defenders are clipped to the child's backpack.](/assets/images/back_to_school_2026.png)
 
@@ -45,7 +49,7 @@ That question is wider than academic progress.
 
 It may involve communication, sensory needs, anxiety, mobility, health, toileting, transport, peer relationships, attendance, fatigue, eating, transitions between lessons or simply whether the child understands what is expected of them.
 
-If your child has moved between nursery, primary school, secondary school, college or another form of provision, our guide to [ALN transitions in Wales](https://blog.learnwithoutlimitscic.org/2026/07/aln-transitions-wales-nursery-school-college.html) looks in more detail at why support may need to change when the environment changes.
+If your child has moved between nursery, primary school, secondary school, college or another form of provision, our guide to [ALN transitions in Wales]({% post_url 2026-07-21-aln-transitions-wales-nursery-school-college %}) looks in more detail at why support may need to change when the environment changes.
 
 ## Check what was agreed against what is actually happening
 
@@ -53,15 +57,15 @@ If your child already has an Individual Development Plan, this is a good time to
 
 You do not need to spend the first week interrogating everybody, but you do need to know what the plan says.
 
-Check whether the Additional Learning Provision described in the IDP is actually happening in practice.
+Check whether the additional learning provision (ALP) described in the IDP is actually happening in practice. The ALN Code explains responsibilities for securing provision and planning transitions. <span id="cite-1"></span>[[1]](#ref-1)
 
 For example, if the plan says your child needs particular communication support, specialist input, small-group teaching, sensory adjustments or another form of provision, September gives you an opportunity to see whether that support has followed the child into the new term.
 
 If you are not sure how a particular element is being delivered within the new timetable, it is reasonable to ask the school to explain.
 
-If you need a refresher, see our [parent guide to IDPs in Wales](https://blog.learnwithoutlimitscic.org/idp-in-wales-explained/).
+If you need a refresher, see our [parent guide to IDPs in Wales]({% post_url 2026-03-21-idp-in-wales %}).
 
-If your child does not have an IDP but you or the school are beginning to suspect that they may have ALN, our guide to [what schools must do when they suspect ALN](https://blog.learnwithoutlimitscic.org/2026/03/what-schools-must-do-aln-wales.html) explains the Welsh process in more detail.
+If your child does not have an IDP but you or the school are beginning to suspect that they may have ALN, our guide to [what schools must do when they suspect ALN]({% post_url 2026-03-28-what-schools-must-do-aln-wales %}) explains the Welsh process in more detail.
 
 ## Notice the environment, not only the behaviour
 
@@ -77,9 +81,9 @@ A child who comes home angry, exhausted, tearful or unable to speak about the da
 
 Something about the environment may be costing them more energy than adults realise.
 
-For younger children, see [Sensory Needs in Primary School: What Parents in Wales Need to Notice, Record and Ask For](https://blog.learnwithoutlimitscic.org/sensory-needs-primary-school-wales/).
+For younger children, see [Sensory Needs in Primary School: What Parents in Wales Need to Notice, Record and Ask For]({% post_url 2026-05-12-sensory-needs-primary-school-wales %}).
 
-For older pupils, see [Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11](https://blog.learnwithoutlimitscic.org/sensory-needs-secondary-school-wales/).
+For older pupils, see [Sensory Needs in Secondary School: Why Things Can Intensify in Years 7 to 11]({% post_url 2026-05-12-sensory-needs-secondary-school-wales %}).
 
 ## Pay attention to the journey as well as the school day
 
@@ -99,11 +103,11 @@ A plan that works beautifully on paper may still fail if the child cannot realis
 
 September is also a useful time to check practical health arrangements.
 
-If your child has medication, allergies, epilepsy, diabetes, continence needs, fatigue, mobility needs, feeding issues, mental health needs or another health condition affecting education, check that the relevant people have the current information.
+If your child has medication, allergies, epilepsy, diabetes, continence needs, fatigue, mobility needs, feeding issues, mental health needs or another health condition affecting education, check that the relevant people have the current information. Welsh healthcare guidance addresses coordinated planning, appropriate individual healthcare plans and staff arrangements. Not every healthcare need requires an IHP. <span id="cite-2"></span>[[2]](#ref-2)
 
 Families with more complicated caring arrangements may also want to check who the school has recorded as contacts, who receives communication and who needs to be involved in planning.
 
-Our article [Who Should Be Included in an IDP or Healthcare Plan in Wales?](https://blog.learnwithoutlimitscic.org/2026/05/who-should-be-included-idp-ihp-wales.html) looks at this in more detail.
+Our article [Who Should Be Included in an IDP or Healthcare Plan in Wales?]({% post_url 2026-05-17-who-should-be-included-idp-ihp-wales %}) looks at this in more detail.
 
 ## Take early attendance difficulties seriously without assuming the worst
 
@@ -117,9 +121,9 @@ One difficult morning does not tell you everything.
 
 A repeated pattern tells you more.
 
-If attendance starts becoming difficult, our article on [sensory needs, attendance, EBSA and school avoidance](https://blog.learnwithoutlimitscic.org/sensory-needs-attendance-ebsa-school-avoidance/) looks at why “won’t attend” can sometimes mean “can’t access”.
+If attendance starts becoming difficult, our article on [sensory needs, attendance, EBSA and school avoidance]({% post_url 2026-05-17-sensory-needs-attendance-ebsa-school-avoidance %}) looks at why “won’t attend” can sometimes mean “can’t access”.
 
-We also have separate [attendance guidance for families in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-guidance-for-families-in.html).
+We also have separate [attendance guidance for families in Wales]({% post_url 2026-01-08-attendance-guidance-for-families-in %}).
 
 ## Keep a small record, not a second full-time job
 
@@ -149,7 +153,7 @@ It is to build a simple picture over time.
 
 This can also be useful to take to appointments with clinicians, therapists or other practitioners involved with your child. A record showing **when, where and under what circumstances things happen** may help professionals notice patterns that are difficult to identify from isolated incidents or from memory alone.
 
-The diary is not diagnostic evidence, but it can provide useful real-world context for conversations with professionals.
+The diary does not itself establish a diagnosis, but its observations can provide useful real-world information for professional assessment.
 
 It is equally important to record the good days.
 
@@ -181,7 +185,9 @@ Or:
 
 > X’s IDP says that they require [provision]. Please could you confirm how this is currently being delivered within the new timetable and who is responsible for coordinating it?
 
-The objective is to understand what is happening before deciding what needs to happen next.
+The objective is to understand what is happening before deciding what needs to happen next. Welsh person-centred guidance emphasises learner participation, preparation and clear follow-up. <span id="cite-3"></span>[[3]](#ref-3)
+
+If you are arranging a discussion, use our [school meeting checklist]({% post_url 2026-12-18-preparing-school-meeting-attendance-aln-wales %}). If agreed support is missing, see [IDP support not happening]({% post_url 2026-11-20-idp-support-not-happening-wales %}).
 
 ## You do not have to navigate every problem through the same door
 
@@ -195,9 +201,9 @@ Some may require local authority involvement.
 
 Others may involve health evidence, social care, advocacy, transport or another professional route.
 
-Our [Where to Go for ALN Help in Wales: A Parent Route-Map](https://blog.learnwithoutlimitscic.org/2026/07/where-to-go-for-aln-help-wales.html) is designed specifically for families trying to work out which door to knock on next.
+Our [Where to Go for ALN Help in Wales: A Parent Route-Map]({% post_url 2026-07-21-where-to-go-for-aln-help-wales %}) is designed specifically for families trying to work out which door to knock on next.
 
-The Welsh Government has also produced an ALN Parent and Carer Toolkit. We explain what it contains and how families can use it in [The Welsh Government ALN Parent Toolkit Explained for Families](https://blog.learnwithoutlimitscic.org/2026/07/welsh-government-aln-parent-toolkit-explained.html).
+The Welsh Government has also produced an ALN Parent and Carer Toolkit, explaining the system, professional roles and routes to support. <span id="cite-4"></span>[[4]](#ref-4) We explain what it contains and how families can use it in [The Welsh Government ALN Parent Toolkit Explained for Families]({% post_url 2026-07-21-welsh-government-aln-parent-toolkit-explained %}).
 
 ## Sometimes another parent knows the answer to the small question
 
@@ -205,7 +211,7 @@ Not every back-to-school niggle needs a professional intervention.
 
 Sometimes what you need is another parent who has already dealt with the same practical problem.
 
-Learn Without Limits CIC has a **nearly 1,000-member parent and carer community, with members from across Wales**, and that shared experience can be particularly useful during the first few weeks of term.
+Learn Without Limits CIC has a **parent and carer community with members from across Wales**, and that shared experience can be particularly useful during the first few weeks of term.
 
 Questions can range from the very practical:
 
@@ -232,13 +238,7 @@ You can join the [Learn Without Limits CIC parent and carer community on Faceboo
 
 ## A little more connection this term
 
-We are currently planning a regular programme of online activity for the new term.
-
-This will include **monthly informal online parent catch-up sessions**, giving families a relaxed and free space to connect with other parents and carers.
-
-We are also developing a programme of **specialist-led parent sessions** on practical topics relevant to families navigating ALN, disability and related systems in Wales.
-
-As dates are confirmed, they will be added to the [Learn Without Limits CIC events page](https://learnwithoutlimitscic.org/events.en.html).
+For current online catch-ups, workshops and other activities, check the [Learn Without Limits CIC events page](https://learnwithoutlimitscic.org/events.en.html). Dates, booking arrangements, availability and any costs are listed there.
 
 ## September does not have to be perfect
 
@@ -269,3 +269,17 @@ What happens on the good days?
 And if something does not look sustainable, what needs to change before a manageable problem becomes a crisis?
 
 **That is prevention too.**
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information and guidance only. This article is not a substitute for advice about your individual circumstances. Where relevant, seek advice from a suitably qualified healthcare professional or legal adviser.
+
+## References
+
+<span id="ref-1"></span>[1] Welsh Government, [“The Additional Learning Needs Code for Wales 2021”](https://www.gov.wales/additional-learning-needs-code), particularly chapters 4, 12, 23 and 27. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-1).
+
+<span id="ref-2"></span>[2] Welsh Government, [“Supporting learners with healthcare needs”](https://www.gov.wales/sites/default/files/publications/2018-12/supporting-learners-with-healthcare-needs.pdf), guidance 215/2017, sections 2–3. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-2).
+
+<span id="ref-3"></span>[3] Welsh Government, [“Understanding person-centred practice in the ALN system: a guide for practitioners”](https://www.gov.wales/understanding-person-centred-practice-pcp-additional-learning-needs-aln-system-guide-practitioners), Nov. 2, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-3).
+
+<span id="ref-4"></span>[4] Welsh Government, [“Toolkit for parents and carers of children with additional learning needs”](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html), updated Aug. 6, 2026. [Online]. Accessed: Dec. 18, 2026. [Return to first citation](#cite-4).
