@@ -2,9 +2,11 @@
 layout: post
 title: Why stories still matter for children and emotional regulation
 date: 2026-01-20 06:21:00 +0000
-last_modified_at: 2026-01-22 14:55:45 +0000
+last_modified_at: 2026-12-18 00:00:00 +0000
 permalink: /2026/01/why-stories-still-matter-for-children.html
 ---
+
+**Last reviewed and updated: 18 December 2026.**
 
 <a href="https://www.eventbrite.com/e/new-year-new-start-online-peer-support-session-tickets-1981081108926?aff=ebdsshcopyurl&amp;utm-campaign=social&amp;utm-content=attendeeshare&amp;utm-medium=discovery&amp;utm-term=organizer-profile&amp;utm-share-source=organizer-profile" target="_blank">null</a><p>&nbsp;Why stories still matter (and why <a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Wales&amp;bbid=6470633950786405900&amp;bpid=3005267635055125968" target="_blank">Wales</a> is well placed to reclaim them)</p><h2 data-end="374" data-start="300"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/a/AVvXsEgPSFziS9qaCfCdnZEPFaKxvYFsk2HVf36R4nP-iRyiMyhxqw92YVTDNgetmoJbysfE9vL9om1_reIWl1FX8HN7mlWrRaF_qjU29oQzLVpKEFGohoj0P4LtVvu1hUxGf8aMvNSeYos-udRiAwqBBJl_AN3fKFUvRJSuMLgEWSoFOemx8QzMfcUXNiGHQXAb" style="margin-left: 1em; margin-right: 1em;"><img alt="" data-original-height="1536" data-original-width="1024" height="318" src="https://blogger.googleusercontent.com/img/a/AVvXsEgPSFziS9qaCfCdnZEPFaKxvYFsk2HVf36R4nP-iRyiMyhxqw92YVTDNgetmoJbysfE9vL9om1_reIWl1FX8HN7mlWrRaF_qjU29oQzLVpKEFGohoj0P4LtVvu1hUxGf8aMvNSeYos-udRiAwqBBJl_AN3fKFUvRJSuMLgEWSoFOemx8QzMfcUXNiGHQXAb=w318-h318" width="318" /></a></div><br /><br /></h2>
 <p data-end="436" data-start="376">Not everything that helps children grow needs to be therapy.</p>
@@ -44,7 +46,7 @@ The predictability of a known ending.<br data-end="1646" data-start="1643" />
 The safety of being together at rest.</p>
 <p data-end="1922" data-start="1685">Long before the written word existed, stories helped children make sense of a world that was uncertain and often dangerous. They learned about loss, courage, boundaries and responsibility through characters and metaphor, not explanation.</p>
 <p data-end="2066" data-start="1924">That matters, because it means stories are not an optional extra or a cultural add on. They are part of our biological and social inheritance.</p>
-<p data-end="2103" data-start="2068">They work because they always have.</p>
+<p data-end="2103" data-start="2068">Stories can offer a familiar way to explore feelings and experiences.</p>
 <h3 data-end="2154" data-start="2105">What replaced stories did not do the same job</h3>
 <p data-end="2371" data-start="2156">In many households today, that shared space has been quietly replaced. Not by silence, but by screens. By fast moving content designed to provoke outrage, comparison and emotional spikes rather than calm or meaning.</p>
 <p data-end="2479" data-start="2373">This is not a judgement of parents. It is a reflection of the environment we are all trying to survive in.</p>
@@ -55,7 +57,7 @@ The safety of being together at rest.</p>
 <p data-end="2901" data-start="2893">Stories:</p>
 <ul data-end="3042" data-start="2902">
 <li data-end="2929" data-start="2902">
-<p data-end="2929" data-start="2904">slow the nervous system</p>
+<p data-end="2929" data-start="2904">may help some children settle</p>
 </li>
 <li data-end="2955" data-start="2930">
 <p data-end="2955" data-start="2932">create predictability</p>
@@ -167,7 +169,7 @@ Introduces boundaries, respect for other people’s spaces, and the idea that no
 Simple message: Some things are not for you, even if you want them.</p>
 <p data-end="6974" data-start="6792"><strong data-end="6818" data-start="6792"><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=The+Boy+Who+Cried+Wolf+story+summary&amp;bbid=6470633950786405900&amp;bpid=3005267635055125968" target="_blank">The Boy Who Cried Wolf</a></strong><br data-end="6821" data-start="6818" />
 Teaches trust, honesty, and consequences in a way children understand.<br data-end="6893" data-start="6890" />
-Simple message: If people stop believing you, help may not come when you need it.</p>
+Simple message: Honesty matters, and adults must take every safeguarding concern seriously.</p>
 <p data-end="7126" data-start="6976"><strong data-end="7007" data-start="6976"><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=The+Ant+and+the+Grasshopper+story+summary&amp;bbid=6470633950786405900&amp;bpid=3005267635055125968" target="_blank">The Ant and the Grasshopper</a></strong><br data-end="7010" data-start="7007" />
 Encourages planning, balance, and thinking about the future you.<br data-end="7072" data-start="7069" />
 Simple message: Enjoy yourself, but remember tomorrow.</p>
@@ -191,4 +193,14 @@ The world makes sense eventually.</p>
 
 
 
-</p><p data-end="816" data-start="732">If you would like to contribute, please email: <strong data-end="816" data-start="779">support@learnwithoutlimitscic.org<br /><br />_________________________________________________________________________________<br /><br />If you'd like to join us to reflect on other ideas that can help our children and young people, we are holding an online peer support session later this week. You can book on to&nbsp; join us for calm, reflective discussion either online or in person throughout the year, where we discuss ideas for supporting our children &amp; young people in a live environment. If there's a topic you'd like to discuss at an upcoming session just let us know via email.&nbsp;</strong><span data-end="816" data-start="779"><br /><br /><strong data-end="816" data-start="779"><br />You can find the details for booking onto all our events over at eventbrite&nbsp;<a href="https://www.eventbrite.com/o/learn-without-limits-cic-116012434951#events">https://www.eventbrite.com/o/learn-without-limits-cic-116012434951#events</a><br />&amp; on our Website here&nbsp;<a href="https://learnwithoutlimitscic.org/events.en.html">https://learnwithoutlimitscic.org/events.en.html</a><br /></strong></span></p>
+</p><p data-end="816" data-start="732">If you would like to contribute, please email: <strong data-end="816" data-start="779">support@learnwithoutlimitscic.org<br /><br />_________________________________________________________________________________<br /><br />If you'd like to join us to reflect on other ideas that can help our children and young people, we hold online peer support sessions throughout the year. You can book on to&nbsp; join us for calm, reflective discussion either online or in person throughout the year, where we discuss ideas for supporting our children &amp; young people in a live environment. If there's a topic you'd like to discuss at an upcoming session just let us know via email.&nbsp;</strong><span data-end="816" data-start="779"><br /><br /><strong data-end="816" data-start="779"><br />You can find the details for booking onto all our events over at eventbrite&nbsp;<a href="https://www.eventbrite.com/o/learn-without-limits-cic-116012434951#events">https://www.eventbrite.com/o/learn-without-limits-cic-116012434951#events</a><br />&amp; on our Website here&nbsp;<a href="https://learnwithoutlimitscic.org/events.en.html">https://learnwithoutlimitscic.org/events.en.html</a><br /></strong></span></p>
+
+## Putting the lesson into practice
+
+Stories are a practical learning tool, not a substitute for therapy or safeguarding. Children must never be denied help because of an earlier inaccurate account.
+
+See our [school safety planning guide for families in Wales]({% post_url 2026-12-18-child-feels-unsafe-school-safety-plan-wales %}). If a child is in immediate danger, call 999.
+
+## Guidance disclaimer
+
+Learn Without Limits CIC provides general information, guidance and signposting only. Seek appropriate legal, professional or clinical support where needed. External resources may change; check directly with the relevant organisation.
