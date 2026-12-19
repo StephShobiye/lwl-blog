@@ -2,10 +2,15 @@
 layout: post
 title: "Prevention, Bridging and Progression in the ALN System"
 date: 2026-03-18
+last_modified_at: 2026-12-19 01:00:00 +0000
 categories: [ALN, Systems Change, Early Intervention]
 tags: [ALN, Wales, SEND, EOTAS, Early Intervention, Parent Carers]
 description: "What happened at our first cross-sector community briefing and why early navigation matters for families navigating the ALN system."
 ---
+
+**Last reviewed and updated: 19 December 2026.**
+
+The original March briefing record and publication date are retained. Updated the June briefing follow-up, clarified the distinction between the model's intended outcomes and demonstrated impact, and refreshed related reading.
 
 ## What happened at our first cross-sector community briefing
 
@@ -19,7 +24,7 @@ the start of a shared conversation about where the ALN system is breaking down a
 
 ## 🌱 From lived experience to system insight
 
-This work is grounded in lived experience from a community of 950+ parent carers across Wales.
+At the time of the March 2026 briefing, this work drew on lived experience from a community of more than 950 parent carers across Wales.
 
 What was shared in the session reflects consistent patterns seen across that community:
 
@@ -61,7 +66,7 @@ Not through additional services, but through:
 - understanding of rights
 - confidence to engage with schools and local authorities
 
-When this happens, the impact is significant:
+The intended benefits of earlier navigation include:
 
 - reduced escalation to formal disputes
 - earlier resolution of issues
@@ -77,7 +82,7 @@ It is about making what already exists easier to navigate, earlier.
 
 ![Diagram showing escalation pathway without support compared to prevention through early guidance and knowledge](/assets/images/prevention-impact-model.jpg)
 
-*Early guidance reduces escalation, improves outcomes and lowers demand on statutory services.*
+*The model illustrates how earlier guidance is intended to reduce escalation, improve outcomes and lower demand on statutory services.*
 
 The session introduced the Learn Without Limits approach, focused on key navigation pinch points within the system:
 
@@ -156,7 +161,7 @@ The discussion included input from:
 - health and education practitioners
 - civil service perspectives
 
-It was particularly valuable to see the model validated beyond lived experience alone.
+It was particularly valuable to hear professional perspectives on the model alongside lived experience. This discussion informed our approach; it was not a formal evaluation of its outcomes.
 
 This kind of cross-sector dialogue is essential if preventative approaches are to move from concept into practice.
 
@@ -176,29 +181,25 @@ Which means:
 
 ---
 
-## 📅 What happens next
+## 📅 From the March briefing to the June 2026 briefing
 
-This session marks the first in a planned series of quarterly briefings.
+This session marked the first in a planned series of quarterly briefings. At the March briefing, we announced the next open-call community briefing for **June 2026**.
 
-The next open-call community briefing will take place in:
+The second public briefing took place on **17 June 2026** and continued the conversation from public insight to practical delivery. Read our [public write-up of the second quarterly briefing]({% post_url 2026-06-18-from-insight-to-delivery-aln-system-wales %}).
 
-**June 2026**
-
-👉 [View upcoming events](https://learnwithoutlimitscic.org/events.en.html)
+[View upcoming events](https://learnwithoutlimitscic.org/events.en.html)
 
 ---
 
 ## 🔧 From conversation to collaboration
 
-Following the briefing, Learn Without Limits will begin a series of monthly cross-sector collaboration sessions.
-
-These sessions will focus on:
+At the March briefing, Learn Without Limits set out plans for monthly cross-sector collaboration sessions focused on:
 
 - specific delivery modules within the programme
 - practical testing of approaches
 - real-world implementation
 
-This ensures that the programme continues to be:
+The aim was to ensure that the programme continued to be:
 
 - grounded in lived experience
 - informed by professional insight
@@ -224,11 +225,9 @@ There is a clear appetite for doing things differently, and earlier.
 
 ---
 
-## 📩 Want to be part of the next session?
+## 📩 Want to be part of the conversation?
 
-This is just the beginning.
-
-Make sure you are part of the next conversation in June.
+See our [current events listing](https://learnwithoutlimitscic.org/events.en.html) for upcoming opportunities to get involved.
 
 ---
 
@@ -244,6 +243,8 @@ This work builds on a series of articles exploring the challenges families face 
 
 - [When Children Cannot Attend School in Wales](https://blog.learnwithoutlimitscic.org/2026/03/13/when-children-cannot-attend-school-wales/)
 - [Why Support for Children with ALN Often Arrives Only After Crisis](https://blog.learnwithoutlimitscic.org/2026/03/13/why-aln-support-arrives-after-crisis/)
-- [When Communities Build Their Own Infrastructure](https://blog.learnwithoutlimitscic.org/2026/03/13/when-communities-build-their-own-infrastructure/)
 - [From Facebook Community to Knowledge Infrastructure](https://blog.learnwithoutlimitscic.org/2026/03/13/from-facebook-community-to-knowledge-infrastructure/)
 - [When Communities Design the Solution](https://blog.learnwithoutlimitscic.org/2026/03/13/when-communities-design-the-solution/)
+- [Keeping an ALN evidence log without drowning in paperwork]({% post_url 2026-12-19-keeping-aln-evidence-log-wales %})
+- [When a reduced timetable isn't increasing: preparing for the review]({% post_url 2026-12-19-reduced-timetable-review-wales %})
+
