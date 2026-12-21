@@ -3,11 +3,11 @@ layout: post
 title: "IDP in Wales Explained: A Complete Parent Guide to Individual Development Plans"
 date: 2026-03-21 16:00:00 +0000
 permalink: /idp-in-wales-explained/
-last_modified_at: 2026-11-20 22:25:46 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 description: "Understand IDPs in Wales, who secures additional learning provision, where information belongs and what to do when support needs attention."
 ---
 
-**Updated 20 November 2026.** Corrected who is responsible for securing provision, the IDP section references and the distinction between plan contents and delivery. Clarified that an IDP does not automatically establish EOTAS or transport entitlement. Added current sources and practical next steps.
+**Targeted EOTAS guidance update: 21 December 2026.** Clarified who may maintain an IDP during EOTAS in light of the 1 December Welsh Government guidance. The wider IDP guidance was last reviewed on 20 November 2026.
 
 An Individual Development Plan, or IDP, records a child or young person’s additional learning needs (ALN) and the additional learning provision (ALP) called for by those needs.
 
@@ -52,7 +52,7 @@ Healthcare and education plans can work together. [Our IDP versus IHP guide]({% 
 
 Home education does not itself remove a compulsory-school-age child’s ALN rights. Where the responsible authority identifies ALN, its IDP and ALP duties apply. Support supplementing home education does not automatically turn the whole arrangement into EOTAS. <span id="cite-3"></span>[[3]](#ref-3)
 
-Likewise, a breakdown in attendance does not by itself settle EOTAS eligibility or who must maintain a plan. Ask for the individual decision and reasons. Travel can be recorded in section 3D, but inclusion there does not itself establish transport entitlement. [[1, chs. 18 and 23]](#ref-1)
+Likewise, a breakdown in attendance does not by itself settle EOTAS eligibility or who must maintain a plan. An IDP is not a prerequisite for EOTAS. Where a child remains registered with a school, that school may continue maintaining the IDP unless the local authority takes responsibility. A PRU management committee may maintain a registered pupil’s IDP; a dual-registered school/PRU pupil’s IDP must be maintained by the authority. Ask for the individual decision and reasons. Welsh Government recommends considering an IDP review before or shortly after EOTAS starts. <span id="cite-4"></span>[[4]](#ref-4) See [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}). Travel can be recorded in section 3D, but inclusion there does not itself establish transport entitlement. [[1, chs. 18 and 23]](#ref-1)
 
 ## When support is not working
 
@@ -80,3 +80,4 @@ Learn Without Limits CIC provides general information and guidance only. This ar
 
 <span id="ref-3"></span>[3] Welsh Government, [“Additional learning needs (ALN) and elective home education”](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), Mar. 27, 2026. [Online]. Accessed: Nov. 20, 2026. [Return to first citation](#cite-3).
 
+<span id="ref-4"></span>[4] Welsh Government, [“Additional learning needs (ALN) and education otherwise than at school (EOTAS)”](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), updated Dec. 1, 2026. [Online]. Accessed: Dec. 21, 2026. [Return to first citation](#cite-4).

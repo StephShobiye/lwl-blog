@@ -2,7 +2,7 @@
 layout: post
 title: "What Is Additional Learning Provision (ALP) in Wales?"
 date: 2026-07-20 10:00:00 +0100
-last_modified_at: 2026-07-20 10:00:00 +0100
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/07/what-is-additional-learning-provision-wales.html
 categories:
   - ALN
@@ -11,6 +11,8 @@ categories:
   - Parent Guides
 excerpt: "Additional Learning Provision, or ALP, is one of the most important terms in the Welsh ALN system. This parent guide explains what ALP means, how it links to an IDP, and why clear wording matters."
 ---
+
+**Targeted EOTAS guidance update: 21 December 2026.** Clarified the example of ALP in an EOTAS setting against the 1 December Welsh Government update. The rest of the ALP guide retains its original review date.
 
 Additional Learning Provision, often shortened to ALP, is one of the most important terms in the Welsh Additional Learning Needs system.
 
@@ -128,7 +130,7 @@ Examples of possible ALP might include:
 - specialist teaching input;
 - support to access practical lessons, college workshops or training;
 - provision delivered outside the ordinary classroom where that is necessary;
-- carefully specified support within education otherwise than at school, where EOTAS forms part of the child or young person’s IDP.
+- carefully specified additional learning provision delivered in an EOTAS setting, where the applicable statutory conditions are met.
 
 These are examples, not a checklist.
 
@@ -433,6 +435,10 @@ As the practical question at the centre of the plan:
 
 > What does this child or young person need in order to access education or training, and who is responsible for making sure that provision happens?
 
+### ALP in an EOTAS setting
+
+An IDP is not a prerequisite for EOTAS. Where a child with an IDP receives EOTAS, the responsible body should consider reviewing whether the ALP remains appropriate. See the [Welsh Government EOTAS guidance, updated 1 December 2026](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) [7] and our [EOTAS overview]({% post_url 2026-02-22-eotas-explained %}).
+
 ## Related Learn Without Limits CIC articles
 
 - [IDP in Wales Explained: A Complete Parent Guide to Individual Development Plans](https://blog.learnwithoutlimitscic.org/idp-in-wales-explained/)
@@ -455,3 +461,5 @@ As the practical question at the centre of the plan:
 [5] [Welsh Government, “The Additional Learning Needs Code for Wales 2021,” GOV.WALES, Mar. 26, 2021. Accessed: Jul. 20, 2026.](https://www.gov.wales/additional-learning-needs-code)
 
 [6] [Equality Act 2010, c. 15. Accessed: Jul. 20, 2026.](https://www.legislation.gov.uk/ukpga/2010/15/contents)
+
+[7] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES, updated Dec. 1, 2026. Accessed: Dec. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)

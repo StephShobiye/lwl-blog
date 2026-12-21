@@ -2,13 +2,17 @@
 layout: post
 title: ' IDP Series: School vs LA IDPs | Cyfres CTP: CTP Ysgol vs ALl  '
 date: 2025-11-22 04:45:00 +0000
-last_modified_at: 2025-11-22 04:45:06 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2025/11/idp-series-school-vs-la-idps-cyfres-ctp.html
 redirect_from:
   - /2025/11/22/idp-series-schools-vs-la-idps-cyfres-ctp/
   - /2025/11/22/idp-series-school-vs-la-idps-cyfres-ctp/
   - /2025/11/22/idp-series-school-vs-la-idps-cyffes-ctp/
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. Important correction: EOTAS does **not** automatically require a local authority-maintained IDP, or an IDP at all. Where a learner stays registered with a school, the school may continue maintaining the IDP unless the authority takes responsibility; a PRU management committee can maintain a registered pupil’s IDP; a dual-registered school/PRU pupil’s IDP is maintained by the local authority. Do not rely on the older tables or legal references. Read [IDP in Wales explained]({% post_url 2026-03-21-idp-in-wales %}), [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026).
+
+**Hysbysiad golygyddol — 21 Rhagfyr 2026:** Mae'r erthygl hon yn aros am ailysgrifennu llawn. Nid yw EOTAS yn golygu'n awtomatig bod yr awdurdod lleol yn cynnal y CTP. Gweler [canllawiau cyfredol Llywodraeth Cymru](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html).
 
 <h1 style="text-align: left;">&nbsp;<br /><strong data-end="309" data-start="227"><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/a/AVvXsEjTz6qa5xg0QCqsKIEDo0rhy_WQyA3niIG-_AY44aq-JQQHoQHFWUO7yZxZiQ17uQihEgT3blluCnxGmQvAK-87g1Aw5eFPTujtbTzZxsGkwlGqvpukzZ-US9JsgXmzPmhhWl1SpM8n_X2zE8-SIcmVZUrhu3AAHZRF2OPWupZIb5Lo6H9PK7X1SpiKwvqf" style="margin-left: 1em; margin-right: 1em;"><img alt="" data-original-height="1536" data-original-width="1024" height="240" src="https://blogger.googleusercontent.com/img/a/AVvXsEjTz6qa5xg0QCqsKIEDo0rhy_WQyA3niIG-_AY44aq-JQQHoQHFWUO7yZxZiQ17uQihEgT3blluCnxGmQvAK-87g1Aw5eFPTujtbTzZxsGkwlGqvpukzZ-US9JsgXmzPmhhWl1SpM8n_X2zE8-SIcmVZUrhu3AAHZRF2OPWupZIb5Lo6H9PK7X1SpiKwvqf" width="160" /></a></div><br /><br />School IDPs, LA IDPs, EHE and EOTAS — What Every Parent in Wales Needs to Know<br /></strong></h1>
 

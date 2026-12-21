@@ -3,7 +3,10 @@ layout: post
 title: "Specialist Interventions Under EOTAS in Wales – Part 1"
 date: 2025-12-11
 permalink: /2025/12/specialist-interventions-under-eotas-in.html
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. The descriptions of intervention availability, funding, clinical suitability and Tribunal involvement require fresh evidence and specialist editorial review. Do not use this older list to determine what your child is entitled to, to choose an intervention, or to make a healthcare decision. EOTAS and ALP have distinct statutory tests; availability and funding are not settled by a list of interventions. Use [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026), and seek appropriate qualified advice.
 
 # Specialist Interventions Under EOTAS in Wales – Part 1
 

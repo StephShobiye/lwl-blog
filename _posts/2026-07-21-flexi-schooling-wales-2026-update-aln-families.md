@@ -2,7 +2,7 @@
 layout: post
 title: "Flexi-Schooling in Wales: 2026 Update for ALN Families"
 date: 2026-07-21 10:30:00 +0100
-last_modified_at: 2026-07-21 10:30:00 +0100
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/07/flexi-schooling-wales-2026-update-aln-families.html
 categories:
   - ALN
@@ -13,6 +13,8 @@ categories:
   - Parent Guides
 excerpt: "Flexi-schooling is one of the topics families search for most often in our Welsh ALN guidance library. This 2026 update explains how flexi-schooling fits with ALN, IDPs, ALP, EOTAS, reduced timetables, attendance and transition planning in Wales."
 ---
+
+**Targeted EOTAS guidance update: 21 December 2026.** Rechecked the distinction between flexi-schooling, school-arranged external provision and local authority EOTAS, and the IDP position, against 1 December 2026 guidance. This is a targeted EOTAS update, not a full new review of the article.
 
 
 This article follows on from our earlier guide, [Flexi-Schooling in Wales: A Complete Guide for Parents](https://blog.learnwithoutlimitscic.org/2025/12/flexi-schooling-in-wales-complete-guide.html).
@@ -124,7 +126,7 @@ Welsh Government’s home education handbook also says flexi-schooling is not ho
 
 ### It is not EOTAS
 
-Education Otherwise Than At School, or EOTAS, is education provision provided or commissioned by the local authority for a learner who cannot attend a mainstream or special school [3].
+Education Otherwise Than At School, or EOTAS, is education provision provided or commissioned by the local authority for a learner who cannot attend a mainstream or special school. Welsh Government guidance updated 1 December 2026 distinguishes school-arranged external provision from formal EOTAS. An IDP is not required merely to receive EOTAS; if the learner has ALN and an IDP, confirm who maintains it [3].
 
 Flexi-schooling is different.
 
@@ -563,7 +565,7 @@ That is the standard families deserve.
 
 [2] [Welsh Government, “Home education: handbook for home educators,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/home-education-handbook-home-educators-html)
 
-[3] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
+[3] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES, updated Dec. 1, 2026. Accessed: Dec. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
 
 [4] [Welsh Government, “Additional learning needs (ALN) and elective home education,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html)
 

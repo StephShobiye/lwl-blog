@@ -15,10 +15,12 @@ tags:
 - attendance
 - Bridge
 date: 2026-11-21 08:38:54 +0000
-last_modified_at: 2026-11-21 08:38:54 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/11/21/waiting-for-eotas-decision-wales/
 excerpt: While an EOTAS request is being considered, ask what suitable education your child can access now, who will arrange it and when it will be reviewed.
 ---
+
+**Last reviewed and updated: 21 December 2026.** Rechecked the Welsh Government guidance updated 1 December 2026, clarified IDP responsibilities and added our guide to accessing an agreed EOTAS package.
 
 Your child is already missing education, but their EOTAS request is still being considered. What should happen while you wait?
 
@@ -51,15 +53,17 @@ In its section on individual disruption, Welsh Government learning continuity gu
 
 Ask for a named coordinating contact. If school and local authority staff give different answers, request a joint written explanation of their roles.
 
-This guide concerns children of compulsory school age. For older learners under 18, Welsh Government distinguishes a power to arrange EOTAS from the duty described here. Other ALN responsibilities may apply. [[1]](#ref-1), [[3]](#ref-3)
+This guide concerns children of compulsory school age. For young people over compulsory school age but under 18, Welsh Government distinguishes a power to arrange EOTAS from the duty described here. Other ALN responsibilities may apply. [[1]](#ref-1), [[3]](#ref-3)
+
+School-arranged external provision and formal local authority EOTAS are different arrangements; clarify which is being offered. [[3]](#ref-3)
 
 ## Does your child need an IDP first?
 
-No. Welsh Government’s March 2026 guidance expressly states that an individual development plan is not required to receive EOTAS. [[3]](#ref-3)
+No. Welsh Government’s guidance, updated 1 December 2026, expressly states that an individual development plan is not required to receive EOTAS. [[3]](#ref-3)
 
 If your child has an IDP, ask which additional learning provision (ALP) is being delivered during the wait. Broadly, the maintained school or local authority maintaining the plan must secure its ALP. Relevant treatment or services identified through the statutory NHS arrangements have separate NHS securing duties. Ask who is responsible for each part of the provision. [[4]](#ref-4), [[5]](#ref-5)
 
-If the plan no longer fits your child's circumstances, request an early review. Welsh Government guidance highlights reviewing IDPs around changes to EOTAS provision. [[3]](#ref-3), [[4]](#ref-4)
+If the plan no longer fits your child's circumstances, request an early review. Welsh Government guidance recommends considering an IDP review before or soon after EOTAS starts. The body maintaining the plan depends on the registration and local authority arrangements; it is not automatically the authority simply because education is being delivered outside school. [[3]](#ref-3), [[4]](#ref-4)
 
 An IDP review and interim education can be discussed alongside each other. Our [guide to IDP support that is not happening](https://blog.learnwithoutlimitscic.org/2026/11/20/idp-support-not-happening-wales/) helps distinguish provision missing in practice from a plan that needs changing.
 
@@ -164,7 +168,7 @@ If that does not resolve matters, distinguish the problem you need to challenge:
 
 The available challenge route depends on the decision being disputed. The Tribunal does not hear every disagreement about EOTAS. Check the decision letter, the Tribunal guidance and any applicable deadlines, and seek advice about the relevant route. Do not assume that correspondence or a complaint protects an appeal time limit. [[9]](#ref-9)
 
-For independent ALN advice, contact [SNAP Cymru through SNAP Connect or its parent enquiry form](https://www.snapcymru.org/contact/). Describe the education gap and share relevant decision letters. The service uses triage, so immediate casework is not guaranteed. [[10]](#ref-10)
+For advice and assistance on children's educational entitlements, contact the [Children's Commissioner for Wales](https://www.childcomwales.org.uk/about-us/childrens-rights-advice-and-assistance-team/). Families of disabled children can also find advice and information through [Contact Cymru](https://contact.org.uk/help-for-families/information-advice-services/education-learning/education-wales/). Describe the education gap and share relevant decision letters with appropriate advisers. [[10]](#ref-10)
 
 Where your child is receiving little or no education, seek advice promptly alongside pursuing the complaint. Ask whether you need specialist education or public-law legal advice about a failure to arrange provision, and how urgently you need to act. Keep asking what education can start while the disagreement is addressed.
 
@@ -178,6 +182,7 @@ Parents can share experiences and useful questions in our [online parent peer su
 
 ## Related LWL guidance
 
+- [EOTAS offered, but your child cannot access it: what to ask next]({% post_url 2026-12-21-eotas-offered-but-child-cannot-access-it-wales %})
 - [EOTAS explained in Wales: what it is, what it isn’t, and what to ask for](https://blog.learnwithoutlimitscic.org/2026/02/22/eotas-explained/)
 - [Attendance guidance for families in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-guidance-for-families-in.html)
 - [My child’s IDP support isn’t happening. What should I do?](https://blog.learnwithoutlimitscic.org/2026/11/20/idp-support-not-happening-wales/)
@@ -186,37 +191,37 @@ Parents can share experiences and useful questions in our [online parent peer su
 
 ## References
 
-[1] UK Parliament, “Education Act 1996, section 19A: Exceptional provision of education in pupil referral units or elsewhere: Wales,” as amended. [Online]. Available: [https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html). [Accessed: 21 November 2026].
+[1] UK Parliament, “Education Act 1996, section 19A: Exceptional provision of education in pupil referral units or elsewhere: Wales,” as amended. [Online]. Available: [https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html). [Accessed: 21 December 2026].
 {: #ref-1 }
 
-[2] Welsh Government, “Learning continuity guidance,” updated 21 January 2026, section “Disruption for individual learners.” [Online]. Available: [https://www.gov.wales/learning-continuity-guidance-html](https://www.gov.wales/learning-continuity-guidance-html). [Accessed: 21 November 2026].
+[2] Welsh Government, “Learning continuity guidance,” updated 21 January 2026, section “Disruption for individual learners.” [Online]. Available: [https://www.gov.wales/learning-continuity-guidance-html](https://www.gov.wales/learning-continuity-guidance-html). [Accessed: 21 December 2026].
 {: #ref-2 }
 
-[3] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” 27 March 2026. Non-statutory guidance. [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html). [Accessed: 21 November 2026].
+[3] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” first published 27 March 2026, updated 1 December 2026. Non-statutory guidance. [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html). [Accessed: 21 December 2026].
 {: #ref-3 }
 
-[4] Welsh Government, “The Additional Learning Needs Code for Wales 2021,” especially chapters 12, 13, 18, 21 and 25. [Online]. Available: [https://www.gov.wales/sites/default/files/publications/2025-01/250124-the-additional-learning-needs-code-for-wales-2021.pdf](https://www.gov.wales/sites/default/files/publications/2025-01/250124-the-additional-learning-needs-code-for-wales-2021.pdf). [Accessed: 21 November 2026].
+[4] Welsh Government, “The Additional Learning Needs Code for Wales 2021,” especially chapters 12, 13, 18, 21 and 25. [Online]. Available: [https://www.gov.wales/sites/default/files/publications/2025-01/250124-the-additional-learning-needs-code-for-wales-2021.pdf](https://www.gov.wales/sites/default/files/publications/2025-01/250124-the-additional-learning-needs-code-for-wales-2021.pdf). [Accessed: 21 December 2026].
 {: #ref-4 }
 
-[5] National Assembly for Wales, “Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 14: Duties to prepare and maintain plans: local authorities,” as amended, especially subsection (10). Read with the NHS provisions explained in chapter 21 of the ALN Code [[4]](#ref-4). [Online]. Available: [https://www.legislation.gov.uk/anaw/2018/2/section/14/data.html](https://www.legislation.gov.uk/anaw/2018/2/section/14/data.html). [Accessed: 21 November 2026].
+[5] National Assembly for Wales, “Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 14: Duties to prepare and maintain plans: local authorities,” as amended, especially subsection (10). Read with the NHS provisions explained in chapter 21 of the ALN Code [[4]](#ref-4). [Online]. Available: [https://www.legislation.gov.uk/anaw/2018/2/section/14/data.html](https://www.legislation.gov.uk/anaw/2018/2/section/14/data.html). [Accessed: 21 December 2026].
 {: #ref-5 }
 
-[6] Welsh Government, “Supporting learners with healthcare needs,” guidance document 215/2017, March 2017, especially sections 1.1 and 2.2. [Online]. Available: [https://www.gov.wales/sites/default/files/publications/2018-12/supporting-learners-with-healthcare-needs.pdf](https://www.gov.wales/sites/default/files/publications/2018-12/supporting-learners-with-healthcare-needs.pdf). [Accessed: 21 November 2026].
+[6] Welsh Government, “Supporting learners with healthcare needs,” guidance document 215/2017, March 2017, especially sections 1.1 and 2.2. [Online]. Available: [https://www.gov.wales/sites/default/files/publications/2018-12/supporting-learners-with-healthcare-needs.pdf](https://www.gov.wales/sites/default/files/publications/2018-12/supporting-learners-with-healthcare-needs.pdf). [Accessed: 21 December 2026].
 {: #ref-6 }
 
-[7] Welsh Government, “School attendance codes: guidance,” 20 July 2026. [Online]. Available: [https://www.gov.wales/school-attendance-codes-guidance-html](https://www.gov.wales/school-attendance-codes-guidance-html). [Accessed: 21 November 2026].
+[7] Welsh Government, “School attendance codes: guidance,” 20 July 2026. [Online]. Available: [https://www.gov.wales/school-attendance-codes-guidance-html](https://www.gov.wales/school-attendance-codes-guidance-html). [Accessed: 21 December 2026].
 {: #ref-7 }
 
-[8] Welsh Government, “Additional learning needs (ALN): decision-making and communication,” updated 4 November 2026, section “Resolving disputes, reconsiderations and rights to appeal.” [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html). [Accessed: 21 November 2026].
+[8] Welsh Government, “Additional learning needs (ALN): decision-making and communication,” updated 4 November 2026, section “Resolving disputes, reconsiderations and rights to appeal.” [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html](https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communication-html). [Accessed: 21 December 2026].
 {: #ref-8 }
 
-[9] Education Tribunal for Wales, “Appeals.” [Online]. Available: [https://educationtribunal.gov.wales/appeals](https://educationtribunal.gov.wales/appeals). [Accessed: 21 November 2026].
+[9] Education Tribunal for Wales, “Appeals.” [Online]. Available: [https://educationtribunal.gov.wales/appeals](https://educationtribunal.gov.wales/appeals). [Accessed: 21 December 2026].
 {: #ref-9 }
 
-[10] SNAP Cymru, “Contact” and “SNAP Connect.” [Online]. Available: [https://www.snapcymru.org/contact/](https://www.snapcymru.org/contact/) and [https://www.snapcymru.org/snapconnect/](https://www.snapcymru.org/snapconnect/). [Accessed: 21 November 2026].
+[10] Children's Commissioner for Wales, [“Children's Rights Advice and Assistance Team”](https://www.childcomwales.org.uk/about-us/childrens-rights-advice-and-assistance-team/); Contact, [“Education in Wales”](https://contact.org.uk/help-for-families/information-advice-services/education-learning/education-wales/). [Online]. Accessed: 21 December 2026.
 {: #ref-10 }
 
-[11] Learn Without Limits CIC, “Bridge.” [Online]. Available: [https://learnwithoutlimitscic.org/bridge.en.html](https://learnwithoutlimitscic.org/bridge.en.html). [Accessed: 21 November 2026].
+[11] Learn Without Limits CIC, “Bridge.” [Online]. Available: [https://learnwithoutlimitscic.org/bridge.en.html](https://learnwithoutlimitscic.org/bridge.en.html). [Accessed: 21 December 2026].
 {: #ref-11 }
 
 ## Disclaimer

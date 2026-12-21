@@ -2,7 +2,7 @@
 layout: post
 title: "Post-16 Educational Provision in Wales for ALN Young People"
 date: 2026-07-21 14:30:00 +0100
-last_modified_at: 2026-07-21 14:30:00 +0100
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/07/post-16-educational-provision-wales-aln-young-people.html
 categories:
   - ALN
@@ -14,7 +14,7 @@ categories:
 excerpt: "After compulsory school age, ALN families in Wales may hear about sixth form, FE college, specialist college, apprenticeships, Jobs Growth Wales+, EOTAS, online learning, home-based learning and supported employment. This parent guide explains the main routes and what families should check."
 ---
 
-# Post-16 Educational Provision in Wales for ALN Young People
+**Targeted EOTAS guidance update: 21 December 2026.** Rechecked the post-compulsory-school-age EOTAS section against the Welsh Government guidance updated 1 December 2026, including the age boundary and IDP responsibilities. Other sections of this wider provision guide retain their original review dates.
 
 This article follows our companion guide, [Types of Educational Provision in Wales for ALN Pupils](https://blog.learnwithoutlimitscic.org/2026/07/types-educational-provision-wales-aln-pupils.html).
 
@@ -619,13 +619,13 @@ For compulsory school-age children, local authorities have duties around suitabl
 
 After compulsory school age, the position changes.
 
-Welsh Government’s EOTAS guidance says local authorities have a power to provide EOTAS provision for young people over compulsory school age but under 18 [7].
+Welsh Government’s EOTAS guidance, updated 1 December 2026, says local authorities have a power to provide EOTAS provision for young people over compulsory school age but under 18 [7].
 
 That is not the same as saying every young person over 16 has an entitlement to EOTAS.
 
 Welsh Government guidance also says young people over 18 and up to 25 with ALN may continue to have an IDP maintained for them, but those learners are not entitled to EOTAS provision [7].
 
-This is a critical boundary for families.
+This is a critical boundary for families. An IDP by itself does not extend the local authority's EOTAS power beyond age 18. The responsible school, FEI or local authority may continue to maintain an IDP where the statutory conditions are met, which is a separate question [7].
 
 Ask:
 
@@ -992,7 +992,7 @@ Young people should not be left to fall between systems because they turned 16.
 
 [6] [Careers Wales, “What is an Apprenticeship?” Careers Wales. Accessed: Jul. 21, 2026.](https://careerswales.gov.wales/apprenticeships/what-is-an-apprenticeship)
 
-[7] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
+[7] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES, updated Dec. 1, 2026. Accessed: Dec. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
 
 [8] [Welsh Government, “Student finance: higher education: Disabled Students’ Grants,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/student-finance/disabled-students-grants)
 

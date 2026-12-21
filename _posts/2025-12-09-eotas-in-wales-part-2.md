@@ -3,7 +3,10 @@ layout: post
 title: "EOTAS in Wales – Part 2"
 date: 2025-12-09
 permalink: /2025/12/eotas-in-wales-part-2/
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. The older estimates of “typical” hours and broad statements about entitlement, transport, therapy and Tribunal routes are not reliable rules or targets. The relevant Welsh duty is [section 19A of the Education Act 1996](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html). Provision must be suitable for the individual learner; there is no single legal definition of full-time education in Wales, and a provider's capacity is not the same as a learner's assessed needs. For current information use [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}), [EOTAS offered, but your child cannot access it]({% post_url 2026-12-21-eotas-offered-but-child-cannot-access-it-wales %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026).
 
 ## What Support Can Families Expect — and What Are the Limits?
 

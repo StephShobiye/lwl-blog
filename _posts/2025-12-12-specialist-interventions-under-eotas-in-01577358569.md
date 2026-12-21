@@ -3,7 +3,10 @@ layout: post
 title: "Specialist Interventions Under EOTAS in Wales Part 2: How to Access Support, What is State Provided, and What Requires Tribunal"
 date: 2025-12-12
 permalink: /2025/12/specialist-interventions-under-eotas-in_01577358569.html
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. Do not rely on the older claims about state-funded or private interventions, Tribunal powers, outcomes or approval rates below. Entitlement depends on the individual child's statutory needs and the decision being challenged. Not every EOTAS or healthcare dispute is appealable to the Education Tribunal. For current information use [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}), [our current ALN challenge guide]({% post_url 2026-03-28-challenge-aln-decision-wales %}), the [Education Tribunal for Wales appeals guidance](https://educationtribunal.gov.wales/appeals) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026). Seek appropriate specialist advice.
 
 # Specialist Interventions Under EOTAS in Wales Part 2: How to Access Support, What is State Provided, and What Requires Tribunal
 

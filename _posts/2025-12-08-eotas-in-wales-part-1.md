@@ -5,13 +5,16 @@ date: 2025-12-08
 permalink: /2025/12/eotas-in-wales-part-1/
 redirect_from:
   - /2025/12/eotas-in-wales-part-1.html
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. Do not rely on the older legal statements, eligibility thresholds, examples of tuition hours or assumptions about typical provision below. The relevant Welsh duty is [section 19A of the Education Act 1996](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html); an IDP is not a prerequisite for EOTAS, and arrangements must reflect individual circumstances. Please use [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026) for the current position.
 
 EOTAS in Wales – Part 1  
 Published 8 December 2025  
 
 This is Part 1 of a 5-part series on EOTAS in Wales.  
-➡️ Next: [Part 2 – How EOTAS Decisions Are Made](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2.html)
+➡️ Next: [Part 2 – How EOTAS Decisions Are Made](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2/)
 
 ➡️ New to EOTAS? Start here:  
 [EOTAS explained in Wales: what it is, what it isn’t, and what to ask for](https://blog.learnwithoutlimitscic.org/2026/02/22/eotas-explained/)
@@ -288,16 +291,13 @@ Kind regards,
 
 ---
 
-## ✦ Upcoming free session
+## Events
 
-If you’d like live support or want to ask questions directly, join our **EOTAS in Wales: Online Parent Clinic** this Monday (free).  
-
-👉 Register on Eventbrite  
-https://www.eventbrite.com/e/eotas-in-wales-online-parent-clinic-learn-without-limits-cic-tickets-1977554212885?aff=oddtdtcreator
+The original December 2025 clinic has passed. See our [current events page](https://learnwithoutlimitscic.org/events.en.html) for upcoming sessions.
 
 ---
 
-For the next stage, read [EOTAS in Wales – Part 2](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2.html).
+For the next stage, read [EOTAS in Wales – Part 2](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2/).
 
 ---
 
@@ -305,8 +305,8 @@ For the next stage, read [EOTAS in Wales – Part 2](https://blog.learnwithoutli
 
 - [EOTAS explained in Wales: what it is, what it isn’t, and what to ask for](https://blog.learnwithoutlimitscic.org/2026/02/22/eotas-explained/)
 - [EOTAS in Wales – Part 1]({% post_url 2025-12-08-eotas-in-wales-part-1 %})
-- [EOTAS in Wales – Part 2](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2.html)
-- [EOTAS in Wales – Part 3](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-3.html)
+- [EOTAS in Wales – Part 2](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-2/)
+- [EOTAS in Wales – Part 3](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-3/)
 - [Specialist Interventions Under EOTAS in Wales – Part 1](https://blog.learnwithoutlimitscic.org/2025/12/specialist-interventions-under-eotas-in.html)
 - [Specialist Interventions Under EOTAS in Wales – Part 2](https://blog.learnwithoutlimitscic.org/2025/12/specialist-interventions-under-eotas-in_01577358569.html)
 

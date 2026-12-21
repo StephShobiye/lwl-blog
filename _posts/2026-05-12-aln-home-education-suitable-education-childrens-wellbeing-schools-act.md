@@ -11,7 +11,10 @@ categories:
   - Policy
   - Safeguarding
 excerpt: "A Wales-focused guide for ALN families on home education, suitable education, IDPs, ALP, EOTAS, health, social care and the Children’s Wellbeing and Schools Act."
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Targeted EOTAS guidance update: 21 December 2026.** Rechecked the EOTAS and home education distinction against the Welsh Government guidance updated 1 December 2026. The remainder of this earlier policy article has not received a full new legislative review.
 
 *This is Part 3 of our five-part weekly series: **The Children’s Wellbeing and Schools Act in Wales: A Five-Part Guide for ALN and Electively Home Educating Families**.*
 
@@ -43,7 +46,7 @@ That is the first key point.
 
 The second key point is that **EHE and EOTAS are not the same thing**.
 
-EHE is parent-chosen home education. EOTAS is education provision provided or commissioned by the local authority for learners who, for whatever reason, cannot attend a mainstream or special school [5].
+EHE is parent-chosen home education. EOTAS is education provision provided or commissioned by the local authority for learners who cannot attend a mainstream or special school. The 1 December 2026 guidance distinguishes formal EOTAS from external provision arranged by a school; an IDP is not a prerequisite for EOTAS [5].
 
 The third key point is that a child being physically at home does not automatically mean the parent has freely chosen EHE.
 
@@ -692,7 +695,7 @@ The practical operation of the children not in school measures in Wales will dep
 
 [4] Welsh Government, [Additional learning needs (ALN) and elective home education](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), 27 March 2026.
 
-[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), 27 March 2026.
+[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), first published 27 March 2026, updated 1 December 2026. [Online]. Accessed: 21 December 2026.
 
 [6] Education Act 1996, section 7, [Duty of parents to secure education of children of compulsory school age](https://www.legislation.gov.uk/ukpga/1996/56/section/7).
 

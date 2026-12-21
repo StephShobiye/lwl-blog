@@ -2,9 +2,11 @@
 layout: post
 title: 'IDP Series: When an IDP Should Move From the School to the Local Authority'
 date: 2025-11-27 08:38:00 +0000
-last_modified_at: 2025-11-27 08:38:28 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2025/11/idp-series-when-idp-should-move-from.html
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. Important correction: an EOTAS arrangement does not automatically transfer IDP maintenance to the authority. The responsible body depends on the learner's registration and the particular arrangement. The general education duty and the ALP and IDP duties must be considered separately. Do not rely on the older list of automatic triggers or Code citations. Read [IDP in Wales explained]({% post_url 2026-03-21-idp-in-wales %}), [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026).
 
 <p>&nbsp;</p><h1 data-end="595" data-start="527">When an IDP Should Move From the School to the Local Authority<br /><br /><br /></h1><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoE9u3T8weIJrMVg1IIIhKWzPosg0ohuXR13pfDxiJN1LgVrD9Ftunlar6ECy_w7AxHRNo3NNVfjRwFo84jmTIImOQqV-q-t5RGGZuJR5KutikvFmHdKRZdP-SpC7g92umoJDFRILfFCXILcaNXH6aSRkBbgq5hqPYOjX3_H8q81aAk447GR7IlyNhtFeX/s1536/ChatGPT%20Image%20Nov%2025,%202025,%2012_01_13%20PM.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1536" data-original-width="1024" height="400" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoE9u3T8weIJrMVg1IIIhKWzPosg0ohuXR13pfDxiJN1LgVrD9Ftunlar6ECy_w7AxHRNo3NNVfjRwFo84jmTIImOQqV-q-t5RGGZuJR5KutikvFmHdKRZdP-SpC7g92umoJDFRILfFCXILcaNXH6aSRkBbgq5hqPYOjX3_H8q81aAk447GR7IlyNhtFeX/w266-h400/ChatGPT%20Image%20Nov%2025,%202025,%2012_01_13%20PM.png" width="266" /></a></div><br /><br /><br />
 <p data-end="655" data-start="596">A Clear Explanation of the ALN Code for Families in Wales</p>

@@ -2,7 +2,7 @@
 layout: post
 title: "Types of Educational Provision in Wales for ALN Pupils"
 date: 2026-07-21 14:15:00 +0100
-last_modified_at: 2026-07-21 14:15:00 +0100
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/07/types-educational-provision-wales-aln-pupils.html
 categories:
   - ALN
@@ -13,6 +13,8 @@ categories:
   - Parent Guides
 excerpt: "Parents are often told about mainstream, specialist facilities, special schools, PRUs, EOTAS, flexi-schooling and home education without anyone explaining how the routes differ. This Wales-focused guide maps the main types of educational provision for ALN pupils up to the end of compulsory school age."
 ---
+
+**Targeted EOTAS guidance update: 21 December 2026.** Rechecked the EOTAS section, IDP responsibilities and access arrangements against the 1 December 2026 Welsh Government update; other parts of this wider provision map retain their original review dates.
 
 
 Parents are often told about different types of educational provision without anyone stopping to explain what the labels actually mean.
@@ -666,11 +668,11 @@ It is a local authority arrangement.
 
 It may involve different settings, services or packages.
 
-Welsh Government guidance says EOTAS is education provision provided or commissioned by the local authority for learners who cannot attend a mainstream or special school. It also says maintained schools may have powers to fund or refer pupils to external provision, but this does not itself constitute formal EOTAS.
+Welsh Government guidance, updated 1 December 2026 [5], says EOTAS is education provision provided or commissioned by the local authority for learners who cannot attend a mainstream or special school. It also says maintained schools may have powers to fund or refer pupils to external provision, but this does not itself constitute formal EOTAS.
 
 That distinction matters.
 
-A school can fund or refer a pupil to external provision, but that does not automatically make it formal EOTAS.
+A school can fund or refer a pupil to external provision, but that does not automatically make it formal EOTAS. An IDP is not required for EOTAS. Where an IDP exists, check who maintains it: a child retained on a school's roll may have a school-maintained IDP unless the local authority takes over; a PRU management committee may maintain the IDP for its registered pupil. For a dual-registered school/PRU pupil, the local authority maintains the IDP [5].
 
 EOTAS may include:
 
@@ -714,7 +716,7 @@ Parents should check:
 
 EOTAS can be essential for children who cannot attend school.
 
-It can also fail if it becomes too thin, too late, too isolated or too poorly reviewed.
+It can also fail if it becomes too thin, too late, too isolated or too poorly reviewed. The authority is responsible for assuring the quality of EOTAS, including commissioned arrangements [5]. If your child cannot access an agreed package, read [EOTAS offered, but your child cannot access it: what to ask next]({% post_url 2026-12-21-eotas-offered-but-child-cannot-access-it-wales %}).
 
 For a fuller comparison, see [EOTAS vs Home Education in Wales](https://blog.learnwithoutlimitscic.org/2026/03/eotas-vs-home-education-wales.html).
 
@@ -1082,7 +1084,7 @@ Because good decisions start with understanding the landscape.
 
 [4] [Estyn, “Supplementary guidance: additional learning needs,” Estyn. Accessed: Jul. 21, 2026.](https://estyn.gov.wales/app/uploads/2024/11/Supplementary-guidance-additional-learning-needs.pdf)
 
-[5] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
+[5] [Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” GOV.WALES, updated Dec. 1, 2026. Accessed: Dec. 21, 2026.](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
 
 [6] [Ministry of Defence, “Guide to expenses and allowances for service personnel,” GOV.UK. Accessed: Jul. 21, 2026.](https://www.gov.uk/government/publications/guide-to-expenses-and-allowances-for-service-personnel/guide-to-expenses-and-allowances-for-service-personnel)
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Sensory Needs, EHE and EOTAS in Wales: When Educational Environments Become Unsustainable"
 date: 2026-05-24 17:45:00 +0000
-last_modified_at: 2026-05-24 17:45:00 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/05/sensory-needs-ehe-eotas-wales.html
 categories:
   - ALN
@@ -13,6 +13,8 @@ categories:
   - Wales
 excerpt: "A Wales-focused parent guide explaining how sensory needs can interact with attendance, EBSA, EHE and EOTAS, and how earlier pattern spotting, home-school recording and sensory-aware support can help prevent educational breakdown."
 ---
+
+**Targeted EOTAS guidance update: 21 December 2026.** Rechecked the EOTAS section against the Welsh Government guidance updated 1 December 2026; updated the legal reference and links to current LWL guidance. The rest of the sensory article has not received a full new clinical review.
 
 *A Wales-focused parent guide explaining how sensory needs can interact with attendance, EBSA, EHE and EOTAS, and how earlier pattern spotting, home-school recording and sensory-aware support can help prevent educational breakdown.*
 
@@ -359,7 +361,7 @@ Related reading:
 
 EOTAS is different from elective home education.
 
-Education Otherwise Than At School involves education arranged by the local authority where education is being provided otherwise than at school. Welsh Government's March 2026 ALN and EOTAS guidance explains how the ALN Act and ALN Code apply to learners receiving EOTAS [4].
+Education Otherwise Than At School involves education arranged by the local authority where education is being provided otherwise than at school. Welsh Government's ALN and EOTAS guidance, updated 1 December 2026, explains how the ALN Act and ALN Code apply to learners receiving EOTAS. An IDP is not a prerequisite for EOTAS. School-arranged external provision is not itself formal local authority EOTAS. Where an IDP exists, the responsible body should consider reviewing it before or shortly after the move [4].
 
 In some cases, sensory and regulation needs may form part of the evidence considered when discussing whether:
 
@@ -392,8 +394,9 @@ In practice, however, families often report significant confusion around:
 
 Related reading:
 
-- [EOTAS in Wales - Part 1]({% post_url 2025-12-08-eotas-in-wales-part-1 %})
-- [How to Request EOTAS in Wales](https://blog.learnwithoutlimitscic.org/2025/12/eotas-in-wales-part-3/)
+- [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %})
+- [Waiting for an EOTAS decision in Wales]({% post_url 2026-11-21-waiting-for-eotas-decision-wales %})
+- [EOTAS offered, but your child cannot access it: what to ask next]({% post_url 2026-12-21-eotas-offered-but-child-cannot-access-it-wales %})
 - [EOTAS vs Home Education in Wales](https://blog.learnwithoutlimitscic.org/2026/03/eotas-vs-home-education-wales.html)
 
 ## Sensory distress is also a safeguarding and family-sustainability issue
@@ -543,9 +546,9 @@ Because prevention is always easier than rebuilding trust after breakdown.
 
 [2] Welsh Government, ["The Additional Learning Needs Code"](https://www.gov.wales/additional-learning-needs-code), 26 Mar. 2021. Accessed: May 2026.
 
-[3] Welsh Government, ["Additional learning needs (ALN) and elective home education"](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), 27 Mar. 2026. Accessed: May 2026.
+[3] Welsh Government, ["Additional learning needs (ALN) and elective home education"](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), 27 Mar. 2026. Accessed: Dec. 21, 2026.
 
-[4] Welsh Government, ["Additional learning needs (ALN) and education otherwise than at school (EOTAS)"](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), 27 Mar. 2026. Accessed: May 2026.
+[4] Welsh Government, ["Additional learning needs (ALN) and education otherwise than at school (EOTAS)"](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), first published 27 Mar. 2026, updated 1 Dec. 2026. Accessed: Dec. 21, 2026.
 
 [5] National Institute for Health and Care Excellence, ["Autism spectrum disorder in under 19s: support and management"](https://www.nice.org.uk/guidance/cg170/chapter/recommendations), Clinical guideline CG170. Accessed: May 2026.
 
@@ -553,4 +556,4 @@ Because prevention is always easier than rebuilding trust after breakdown.
 
 [7] Welsh Government, ["Supporting learners with healthcare needs"](https://www.gov.wales/supporting-learners-healthcare-needs), 30 Jun. 2017. Accessed: May 2026.
 
-[8] Education Act 1996, ["Section 19"](https://www.legislation.gov.uk/ukpga/1996/56/section/19). Accessed: May 2026.
+[8] UK Parliament, [“Education Act 1996, section 19A: Wales”](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html), as amended. [Online]. Accessed: Dec. 21, 2026.

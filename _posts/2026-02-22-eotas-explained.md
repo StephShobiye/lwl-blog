@@ -2,14 +2,14 @@
 layout: post
 title: "EOTAS explained in Wales: what it is, what it isn’t, and what to ask for"
 date: 2026-02-22
-last_modified_at: 2026-11-21 08:38:54 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/02/22/eotas-explained/
 description: "Understand EOTAS in Wales, local authority responsibilities, how it differs from home education, the role of IDPs and what families can ask for."
 author: Learn Without Limits CIC
 lang: en
 ---
 
-**Last reviewed: 21 November 2026.** Corrected the legal references, clarified the relationship between EOTAS and IDPs, and checked the guidance and links.
+**Last reviewed and updated: 21 December 2026.** Rechecked the Welsh Government guidance updated 1 December 2026; clarified the distinction from school-commissioned provision, IDP maintenance, quality assurance and post-compulsory-school-age arrangements. Added our guide to making an agreed EOTAS package accessible.
 
 EOTAS means Education Otherwise Than At School. In Wales, it describes education arranged by a local authority for learners who cannot attend school. It can involve tuition, a pupil referral unit or other suitable provision. It is different from a parent choosing to home educate. [[1]](#ref-1)
 
@@ -32,9 +32,9 @@ These provisions address different questions. The general duty to arrange suitab
 
 ## Does a child need an IDP to receive EOTAS?
 
-No. Welsh Government’s March 2026 guidance expressly says an IDP is not required for EOTAS. Where a learner has ALN, the ALN framework also applies. [[1]](#ref-1)
+No. Welsh Government’s guidance, updated 1 December 2026, expressly says an IDP is not required for EOTAS. Where a learner has ALN, the ALN framework also applies. [[1]](#ref-1)
 
-If there is an IDP, check who maintains it and who secures each part of the provision. Broadly, the body maintaining the plan must secure its ALP, with separate duties for relevant NHS treatment or services identified through the statutory arrangements. A change of setting may mean the plan needs reviewing. [[4]](#ref-4)
+If there is an IDP, check who maintains it and who secures each part of the provision. Broadly, the body maintaining the plan must secure its ALP, with separate duties for relevant NHS treatment or services identified through the statutory arrangements. A change of setting may mean the plan needs reviewing. The December guidance recommends that the responsible body consider a review before or shortly after EOTAS starts. A learner who remains registered at a school may retain a school-maintained IDP unless the local authority takes responsibility; a PRU management committee may maintain an IDP for a pupil registered there, and the local authority maintains a dual-registered school/PRU pupil’s IDP. Check the individual arrangement. [[1]](#ref-1), [[4]](#ref-4)
 
 Our [IDP overview for families in Wales](https://blog.learnwithoutlimitscic.org/idp-in-wales-explained/) explains the plan and responsibilities. If support is missing, see [what to do when your child’s IDP support is not happening](https://blog.learnwithoutlimitscic.org/2026/11/20/idp-support-not-happening-wales/).
 
@@ -50,11 +50,11 @@ For absence reporting, medical-evidence requests and current attendance codes, r
 
 ## What might provision look like?
 
-Welsh Government describes different arrangements, including individual or group tuition, community-based learning, online provision and vocational routes. Provision may be temporary or longer term. [[1]](#ref-1)
+Welsh Government describes different arrangements, including individual or group tuition, community-based learning, online provision and vocational routes. Provision may be temporary or longer term. School-funded or school-referred external provision is not necessarily formal local authority EOTAS. [[1]](#ref-1)
 
 Ask how the proposed arrangement fits your child. Consider teaching, communication, timing, the learning environment and practical access. An offer on paper needs checking against what the learner can actually use.
 
-If therapy or specialist input is proposed, ask what it is intended to achieve, who will arrange it and whether it forms part of ALP or a separate health service. EOTAS does not automatically create entitlement to every intervention a family requests.
+If therapy or specialist input is proposed, ask what it is intended to achieve, who will arrange it and whether it forms part of ALP or a separate health service. EOTAS does not automatically create entitlement to every intervention a family requests. Local authorities are responsible for quality assurance, including provision they commission from external providers. The December guidance says a commissioning and referral framework will be published in 2027; this is not yet published guidance. [[1]](#ref-1)
 
 ## Is EOTAS the same as elective home education?
 
@@ -64,7 +64,7 @@ If your child is at home because education has broken down, ask the school and a
 
 ## What changes after compulsory school age?
 
-The section 19A duty described above applies to children of compulsory school age. Welsh Government explains that local authorities have a power to arrange EOTAS for young people above that age but under 18. Other ALN duties may apply to older learners under their own conditions. Do not assume the same EOTAS entitlement continues to age 25. [[1]](#ref-1), [[2]](#ref-2)
+The section 19A duty described above applies to children of compulsory school age. Welsh Government explains that local authorities have a power to arrange EOTAS for young people above that age but under 18. Other ALN duties may apply to older learners under their own conditions. The EOTAS power does not extend to adults simply because they may still have an IDP up to age 25. [[1]](#ref-1), [[2]](#ref-2)
 
 ## What should you ask for?
 
@@ -84,6 +84,8 @@ If a longer-term decision is pending, ask separately what education will be prov
 
 Our [guide to education while waiting for an EOTAS decision in Wales](https://blog.learnwithoutlimitscic.org/2026/11/21/waiting-for-eotas-decision-wales/) explains interim arrangements, questions to ask and next steps if education is missing.
 
+If a package has been offered but your child cannot access it, see [EOTAS offered, but your child cannot access it: what to ask next]({% post_url 2026-12-21-eotas-offered-but-child-cannot-access-it-wales %}).
+
 ## Further guidance and support
 
 - [Attendance guidance for families in Wales](https://blog.learnwithoutlimitscic.org/2026/01/attendance-guidance-for-families-in.html)
@@ -94,9 +96,9 @@ Families can share experiences in our [online parent peer support group](https:/
 
 ## References
 
-All online sources accessed 21 November 2026.
+Sources originally accessed 21 November 2026 and rechecked 21 December 2026.
 
-[1] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” 27 March 2026, non-statutory guidance. [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html).
+[1] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” first published 27 March 2026, updated 1 December 2026, non-statutory guidance. [Online]. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html).
 {: #ref-1 }
 
 [2] UK Parliament, “Education Act 1996, section 19A: Exceptional provision of education in pupil referral units or elsewhere: Wales,” as amended, especially subsections (1), (4) and (5). [Online]. Available: [https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html).

@@ -3,7 +3,10 @@ layout: post
 title: "How to Request EOTAS in Wales (Step-by-Step) + What to Do If Refused"
 date: 2025-12-10
 permalink: /2025/12/eotas-in-wales-part-3/
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This is a legacy guide originally published in 2025. It is retained at its original URL but has **not** been approved as current guidance following the December 2026 review. Do not rely on the older procedural instructions, claimed prerequisites or appeal routes below. An IDP is not required to receive EOTAS; legal duties under [section 19A of the Education Act 1996](https://www.legislation.gov.uk/ukpga/1996/56/section/19A/data.html) are not dependent on a written parental request or an automatic sequence of failed reduced timetables. School-arranged external provision differs from formal local authority EOTAS. Whether a decision can be appealed depends on the particular decision and applicable deadlines. Read [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}), [Waiting for an EOTAS decision]({% post_url 2026-11-21-waiting-for-eotas-decision-wales %}), [our current ALN challenge guide]({% post_url 2026-03-28-challenge-aln-decision-wales %}) and [Welsh Government's current EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026).
 
 ⭐ *EOTAS in Wales – Part 3*  
 Published 10 December 2025
@@ -263,7 +266,7 @@ It is important to know:
 ❌ Schools must not suggest deregistration as a shortcut  
 ✔ The LA must consider EOTAS before deregistration is ever raised  
 
-👉 [How to Deregister from a Welsh School: A Step by Step Guide for ALN Families](https://learnwithoutlimitscic.org/2025/11/how-to-deregister-from-welsh-school.html)
+👉 [How to Deregister from a Welsh School: A Step by Step Guide for ALN Families]({% post_url 2025-11-09-how-to-deregister-from-welsh-school %})
 
 ## ⭐ Template Letter: Request for EOTAS Consideration
 
