@@ -2,6 +2,7 @@
 layout: post
 title: "The Children’s Wellbeing and Schools Act: What Welsh ALN and Electively Home Educating Parents Need to Understand First"
 date: 2026-05-03
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /childrens-wellbeing-schools-act-wales-aln-home-education/
 categories:
   - ALN
@@ -12,6 +13,8 @@ categories:
   - Safeguarding
 excerpt: "A plain English guide for Welsh ALN and electively home educating parents on what the Children’s Wellbeing and Schools Act 2026 means for children not in school, ALN rights, EHE, EOTAS and future Welsh guidance."
 ---
+
+**EOTAS reference checked — 21 December 2026.** The Welsh Government EOTAS guidance cited below was updated on 1 December 2026. The distinction between parent-led elective home education and local-authority-arranged EOTAS remains correct. For the current EOTAS duties and IDP arrangements, see [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}). This was a targeted EOTAS reference check, not a review of the wider legislation discussed in this article.
 
 *This is the first article in our five-part weekly series: **The Children’s Wellbeing and Schools Act in Wales: A Five-Part Guide for ALN and Electively Home Educating Families**.*
 
@@ -373,7 +376,7 @@ The practical operation of the children not in school measures in Wales will dep
 
 [4] Welsh Government, [Additional learning needs (ALN) and elective home education](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), 27 March 2026.
 
-[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), 27 March 2026.
+[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), updated 1 December 2026.
 
 [6] Social Services and Well-being (Wales) Act 2014, anaw 4. Available: [https://www.legislation.gov.uk/anaw/2014/4/contents](https://www.legislation.gov.uk/anaw/2014/4/contents)
 

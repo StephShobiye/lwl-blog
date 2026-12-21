@@ -2,9 +2,11 @@
 layout: post
 title: Common Terminology & the Law in Wales (2025 Edition)
 date: 2025-11-09 10:58:00 +0000
-last_modified_at: 2025-11-09 10:58:10 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2025/11/common-terminology-law-in-wales-2025.html
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This older article is retained at its original URL but has **not** been approved as current guidance. The EOTAS definition and post-16 terminology below require correction. The local authority duty to arrange suitable education for eligible compulsory-school-age children is distinct from its power to arrange EOTAS for young people under 18 after compulsory school age. EOTAS is not an automatic entitlement to a particular placement or arrangement. Please refer to [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}), [IDP in Wales explained]({% post_url 2026-03-21-idp-in-wales %}), [current flexi-schooling guide]({% post_url 2026-07-21-flexi-schooling-wales-2026-update-aln-families %}) and [Welsh Government's EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026).
 
 <p>&nbsp;</p><h1>Common Terminology &amp; the Law in Wales (2025 Edition)<br /><br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/a/AVvXsEim8qGSeEVIHko4VIccG32wLZqBhL7a9vg04DEI6VX7sE0OO5PWPDGYvV6BCwEAbDUrGc7FIjPq7PISoX69ZIm5OZysdu5ezaP4lnGDkWbow8YCZ61UTvcAom3WLltpsl0JbOIlqWyajwMFDOGSP71LKQAPcBmF8pgky45_gYx9iljU61zaaIsqh0VVKSZ2" style="margin-left: 1em; margin-right: 1em;"><img alt="" data-original-height="1536" data-original-width="1024" height="400" src="https://blogger.googleusercontent.com/img/a/AVvXsEim8qGSeEVIHko4VIccG32wLZqBhL7a9vg04DEI6VX7sE0OO5PWPDGYvV6BCwEAbDUrGc7FIjPq7PISoX69ZIm5OZysdu5ezaP4lnGDkWbow8YCZ61UTvcAom3WLltpsl0JbOIlqWyajwMFDOGSP71LKQAPcBmF8pgky45_gYx9iljU61zaaIsqh0VVKSZ2=w267-h400" width="267" /></a></div><br /><br /></h1>
 <p><strong><a data-preview="" href="https://www.google.com/search?ved=1t:260882&amp;q=Learn+Without+Limits+CIC&amp;bbid=6470633950786405900&amp;bpid=6366106718549182575" target="_blank">Learn Without Limits CIC</a></strong></p>

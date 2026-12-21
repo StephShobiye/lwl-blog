@@ -2,8 +2,10 @@
 layout: post
 title: 🌿 LONG COVID IN WELSH CHILDREN — PART 1 March
 date: 2026-01-24 17:27:00 +0000
-last_modified_at: 2026-01-24 17:27:14 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This older article is retained at its original URL but has **not** been approved as current guidance. This article's clinical evidence, older links and descriptions of attendance, flexi-schooling, IDP responsibilities and education for medical needs need a full review. Under current Welsh EOTAS guidance, local authority education duties and IDP maintenance duties are distinct; EOTAS does not automatically transfer an IDP. Read [supporting learners with medical needs]({% post_url 2026-02-18-supporting-learners-with-medical-needs %}), [attendance guidance]({% post_url 2026-01-08-attendance-guidance-for-families-in %}), [current flexi-schooling guide]({% post_url 2026-07-21-flexi-schooling-wales-2026-update-aln-families %}), [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}) and [Welsh Government's EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026) for current education guidance. Seek individual clinical advice about symptoms and treatment.
 
 <h1 data-end="533" data-start="485">🌿 <strong data-end="531" data-start="490">LONG COVID IN WELSH CHILDREN — PART 1</strong></h1><h2 data-end="627" data-start="534"><strong data-end="625" data-start="537">How Long Covid affects daily life, school attendance and your childs rights in Wales</strong></h2><p data-end="662" data-start="628"><em data-end="662" data-start="628">A Learn Without Limits CIC Guide</em></p><hr data-end="667" data-start="664" /><p data-end="951" data-start="669">Across Wales more and more parents are telling us the same story.<br data-end="737" data-start="734" />
 Their child caught Covid a long time ago but has never fully recovered.<br data-end="811" data-start="808" />

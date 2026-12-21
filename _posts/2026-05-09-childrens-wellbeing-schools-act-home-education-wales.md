@@ -2,6 +2,7 @@
 layout: post
 title: "What the Children’s Wellbeing and Schools Act Actually Changes for Home-Educating Families in Wales"
 date: 2026-05-09
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /childrens-wellbeing-schools-act-home-education-wales/
 categories:
   - ALN
@@ -12,6 +13,8 @@ categories:
   - Safeguarding
 excerpt: "A plain English guide for Welsh home-educating families on what the Children’s Wellbeing and Schools Act 2026 changes, what remains the same, and what details are still to come in Wales."
 ---
+
+**EOTAS reference checked — 21 December 2026.** The Welsh Government EOTAS guidance cited below was updated on 1 December 2026. The distinction between parent-led elective home education and local-authority-arranged EOTAS remains correct. For the current EOTAS duties and IDP arrangements, see [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}). This was a targeted EOTAS reference check, not a review of the wider legislation discussed in this article.
 
 *This is Part 2 of our five-part weekly series: **The Children’s Wellbeing and Schools Act in Wales: A Five-Part Guide for ALN and Electively Home Educating Families**.*
 
@@ -579,7 +582,7 @@ The practical operation of the children not in school measures in Wales will dep
 
 [4] Welsh Government, [Additional learning needs (ALN) and elective home education](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html), 27 March 2026.
 
-[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), 27 March 2026.
+[5] Welsh Government, [Additional learning needs (ALN) and education otherwise than at school (EOTAS)](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), updated 1 December 2026.
 
 [6] Welsh Government, [A guide for parents about rights under the additional learning needs (ALN) system](https://www.gov.wales/guide-parents-about-rights-under-additional-learning-needs-aln-system-html).
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Privacy, the Children Not in School Register, and Domestic-Abuse Safety in Wales"
 date: 2026-05-17 08:00:00 +0000
-last_modified_at: 2026-05-17 08:00:00 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2026/05/privacy-children-not-in-school-register-wales.html
 categories:
   - ALN
@@ -13,6 +13,8 @@ categories:
   - Wales
 excerpt: "A Wales-focused guide to privacy, children not in school registers, domestic-abuse safety and ALN family partnership under the Children’s Wellbeing and Schools Act 2026."
 ---
+
+**EOTAS reference checked — 21 December 2026.** The Welsh Government EOTAS guidance cited below was updated on 1 December 2026. The distinction between parent-led elective home education and local-authority-arranged EOTAS remains correct. For the current EOTAS duties and IDP arrangements, see [EOTAS explained in Wales]({% post_url 2026-02-22-eotas-explained %}). This was a targeted EOTAS reference check, not a review of the wider legislation discussed in this article.
 
 *Part 4 of our series on the Children’s Wellbeing and Schools Act 2026 and what it may mean for ALN and home-educating families in Wales.*
 
@@ -123,7 +125,7 @@ That is a significant point.
 
 The Children’s Wellbeing and Schools Act does not automatically remove ALN rights simply because a child is not attending school.
 
-Welsh Government has also published separate March 2026 guidance on [ALN and Education Otherwise Than At School](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), which explains how the ALN Act and ALN Code apply to learners receiving EOTAS.[4]
+Welsh Government has also published separate guidance (updated 1 December 2026) on [ALN and Education Otherwise Than At School](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html), which explains how the ALN Act and ALN Code apply to learners receiving EOTAS.[4]
 
 However, the practical challenge may increasingly become:
 
@@ -514,7 +516,7 @@ They are about helping safeguarding, education and family partnership work bette
 
 [3] Welsh Government, “Additional learning needs (ALN) and elective home education,” 27 Mar. 2026. Available: [https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html](https://www.gov.wales/additional-learning-needs-aln-and-elective-home-education-html)
 
-[4] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” 27 Mar. 2026. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
+[4] Welsh Government, “Additional learning needs (ALN) and education otherwise than at school (EOTAS),” updated 1 Dec. 2026. Available: [https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html)
 
 [5] UK Parliament, “ECHR Memorandum for the Children’s Wellbeing and Schools Bill.” Available: [https://publications.parliament.uk/pa/bills/cbill/59-01/0151/echr_memo.pdf](https://publications.parliament.uk/pa/bills/cbill/59-01/0151/echr_memo.pdf)
 

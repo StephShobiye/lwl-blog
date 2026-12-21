@@ -2,9 +2,11 @@
 layout: post
 title: Navigating the Post-16 Pathway in Wales
 date: 2025-11-03 11:44:00 +0000
-last_modified_at: 2025-11-03 11:44:05 +0000
+last_modified_at: 2026-12-21 15:00:00 +0000
 permalink: /2025/11/navigating-post-16-pathway-in-wales.html
 ---
+
+**Editorial notice — 21 December 2026: full rewrite pending.** This older article is retained at its original URL but has **not** been approved as current guidance. The older statements about automatic continuity of IDPs and access to EOTAS after compulsory school age require revision. EOTAS is a duty for eligible children of compulsory school age and a discretionary power for eligible young people over that age but under 18; an IDP does not create an automatic EOTAS entitlement into adulthood. The historical app launch information also needs review. Please use our [post-16 educational provision]({% post_url 2026-07-21-post-16-educational-provision-wales-aln-young-people %}), [IDP in Wales explained]({% post_url 2026-03-21-idp-in-wales %}) and [Welsh Government's EOTAS guidance](https://www.gov.wales/additional-learning-needs-aln-and-education-otherwise-school-eotas-html) (updated 1 December 2026) instead.
 
 <p>&nbsp;</p><h1 data-end="411" data-start="281">🎓 <strong data-end="411" data-start="286">Navigating the Post-16 Pathway in Wales: What Every Parent and Carer Needs to Know (and How the New LWL Toolkit Can Help)</strong></h1>
 <hr data-end="416" data-start="413" />
