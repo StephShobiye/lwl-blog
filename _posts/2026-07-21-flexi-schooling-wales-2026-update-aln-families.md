@@ -2,7 +2,7 @@
 layout: post
 title: "Flexi-Schooling in Wales: 2026 Update for ALN Families"
 date: 2026-07-21 10:30:00 +0100
-last_modified_at: 2026-12-21 15:00:00 +0000
+last_modified_at: 2026-12-22 21:00:00 +0000
 permalink: /2026/07/flexi-schooling-wales-2026-update-aln-families.html
 categories:
   - ALN
@@ -16,6 +16,7 @@ excerpt: "Flexi-schooling is one of the topics families search for most often in
 
 **Targeted EOTAS guidance update: 21 December 2026.** Rechecked the distinction between flexi-schooling, school-arranged external provision and local authority EOTAS, and the IDP position, against 1 December 2026 guidance. This is a targeted EOTAS update, not a full new review of the article.
 
+**Targeted attendance guidance and related article update: 22 December 2026.** Updated the attendance-coding section to reflect the published Welsh Government guidance and added a link to our new practical guide for agreed flexi-schooling arrangements.
 
 This article follows on from our earlier guide, [Flexi-Schooling in Wales: A Complete Guide for Parents](https://blog.learnwithoutlimitscic.org/2025/12/flexi-schooling-in-wales-complete-guide.html).
 
@@ -39,6 +40,8 @@ They are asking deeper questions:
 - When should I say no?
 
 This article is for families in Wales who need a clearer answer.
+
+If your request has already been agreed, our practical follow-up, [My child's flexi-schooling request has been approved. What happens next?]({% post_url 2026-12-22-flexi-schooling-approved-what-next-wales %}), explains how to plan the timetable, qualifications, home-learning responsibilities and review arrangements.
 
 It is general information, not legal advice, safeguarding advice, attendance advice or Tribunal representation.
 
@@ -342,11 +345,7 @@ The goal should be better access to education.
 
 Attendance coding matters because it affects the child’s record, the school’s data and how the arrangement is understood later.
 
-Welsh Government elective home education guidance says that under the current All Wales School Attendance Framework, flexi-school learners are recorded under attendance code C, which counts as authorised absence [1].
-
-Welsh Government has also consulted on revised attendance codes. In that consultation, proposed code C3 is described as authorised absence where the headteacher has agreed to a parental request for flexi-schooling [6].
-
-That proposed change is useful because it recognises that flexi-schooling needs more precise recording.
+Welsh Government’s published July 2026 attendance-code guidance identifies code C3 for agreed flexi-schooling, recorded as authorised absence [\[6\]](#ref-6). The earlier elective home education guidance refers to the previous code C [1]. The July 2026 guidance now provides the more specific code.
 
 Parents do not need to become attendance-code experts.
 
@@ -571,7 +570,7 @@ That is the standard families deserve.
 
 [5] [Welsh Government, “Children’s Wellbeing and Schools Act 2026 and elective home education,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/childrens-wellbeing-and-schools-act-2026-and-elective-home-education-html)
 
-[6] [Welsh Government, “Review of School Attendance codes,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/review-school-attendance-codes-html)
+<span id="ref-6"></span>[6] [Welsh Government, “School attendance codes: guidance,” GOV.WALES, Jul. 20, 2026. Accessed: Dec. 22, 2026.](https://www.gov.wales/school-attendance-codes-guidance-html)
 
 [7] [Welsh Government, “Toolkit for parents and carers of children with additional learning needs,” GOV.WALES. Accessed: Jul. 21, 2026.](https://www.gov.wales/toolkit-parents-and-carers-children-additional-learning-needs-html)
 
