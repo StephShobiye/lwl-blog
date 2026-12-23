@@ -22,6 +22,9 @@ Since then, Wales has introduced a new Additional Learning Needs (ALN) system, r
 
 This article examines whether the published guidance has kept pace with those changes. It is not an argument against managed moves or a criticism of any political party. It is an invitation to politicians, policymakers, families and professionals to work together to make an established approach clearer, safer and more effective.
 
+
+For families considering a proposed school move, our companion [practical guide to managed moves in Wales](https://blog.learnwithoutlimitscic.org/2026/12/23/managed-move-wales-parent-guide/) explains consent, school suitability, planning and where to seek advice.
+
 ## In this article
 {: #contents}
 
